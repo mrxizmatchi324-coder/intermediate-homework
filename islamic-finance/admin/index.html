@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="uz" dir="ltr" data-theme="light" data-app="admin">
 <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="theme-color" content="#47204A"><meta name="robots" content="noindex">
-<title>Mezon Academy · Administrator</title>
+<title>Al Muamalat · Administrator</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=IBM+Plex+Sans+Arabic:wght@400;600;700&family=Amiri&display=swap" rel="stylesheet">
 <style>:root,[data-theme=light]{--bg:#F3F6F5;--card:#fff;--text:#16211F;--muted:#55635F;--line:#DCE4E1;--soft:#E9F1EE;--ink:#0E5E57;--ink2:#E2F1EC;--inkt:#fff;--acc:#B07A12;--acct:#1E1500;--good:#2E8A57;--goods:#E3F3EA;--bad:#B83A2E;--bads:#FBE8E5;--warn:#FFF4E2;--warnl:#C9741A;--head:#0E4F49}
 [data-theme=warm]{--bg:#F4ECDC;--card:#FFFAF0;--text:#33291C;--muted:#6B5D48;--line:#E4D6BC;--soft:#EFE5D0;--ink:#7A4A1E;--ink2:#F3E2C8;--inkt:#fff;--acc:#A4650C;--acct:#2A1700;--good:#4E8A3E;--goods:#E7F0DC;--bad:#A83A22;--bads:#F7E0D8;--warn:#FBEBD3;--warnl:#C46A1C;--head:#5A351A}
@@ -176,6 +176,31 @@ button{color:inherit}p{margin:.4rem 0}fieldset{border:0;padding:0;margin:.6rem 0
 .acts b{display:block}
 @media(max-width:560px){.tbl.resp td[data-l]:not(:first-child)::before{content:attr(data-l) ": ";color:var(--muted);font-size:.8rem;font-weight:400}.goal span{background:var(--card);padding-inline-start:.3rem}}
 .rk.top{position:static;display:block;background:none;padding:0;color:var(--acc)}.chips+.chips{margin-top:0}.lb+.muted{margin-top:.6rem}.timerc .btn{flex:none;max-width:60%}
+.dnote{font-size:.78rem;color:var(--muted);margin:1.4rem 0 0;text-align:center}
+/* ===== simpler layout ===== */
+main{max-width:1000px}.pill{white-space:nowrap}
+.mebtn{display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:#fff;color:var(--head);font-weight:800;font-size:.85rem;text-decoration:none}.mebtn.on{outline:3px solid var(--acc)}
+.side .mel{margin-top:auto;border-top:1px solid var(--line);border-radius:0;padding-top:.8rem}.side .mel .av{width:1.9rem;height:1.9rem;font-size:.7rem}
+.card{border-radius:18px;padding:1.1rem 1.2rem}.now{border:2px solid var(--ink)}.now h3{font-size:1.35rem;margin:.2rem 0}
+.kicker{text-transform:none;letter-spacing:0;font-size:.85rem}
+.stp{list-style:none;padding:0;margin:1rem 0;display:flex}.stp li{flex:1;position:relative;text-align:center;min-width:0}.stp li+li::before{content:"";position:absolute;top:1.05rem;inset-inline-end:50%;width:100%;height:3px;background:var(--line)}.stp li.ok+li::before{background:var(--good)}.stp a{position:relative;display:flex;flex-direction:column;align-items:center;gap:.3rem;text-decoration:none;color:var(--muted);font-size:.84rem;z-index:1}.stp i{display:grid;place-items:center;width:2.2rem;height:2.2rem;border-radius:50%;background:var(--card);border:2.5px solid var(--line);font-style:normal;font-weight:800;font-size:.95rem}.stp .ok i{background:var(--good);border-color:var(--good);color:#fff}.stp .cur i{border-color:var(--ink);color:var(--ink);background:var(--ink2)}.stp .ok.cur i{background:var(--good);color:#fff;outline:3px solid var(--ink2)}.stp .cur a{color:var(--ink);font-weight:700}[data-theme=dark] .stp .ok i{color:#0b1918}
+.pair{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:.8rem;margin:.8rem 0}.pair .card{margin:0}.mini{display:flex;flex-direction:column;gap:.25rem;text-align:start;align-items:flex-start;font:inherit}.mini:hover{border-color:var(--ink)}.lg2{font-size:1.12rem;line-height:1.35}
+.strip{display:grid;grid-template-columns:repeat(3,1fr);background:var(--card);border:1px solid var(--line);border-radius:18px;margin:.8rem 0;overflow:hidden}.strip a{padding:.8rem .5rem;text-align:center;text-decoration:none;color:var(--muted);font-size:.8rem;border-inline-start:1px solid var(--line)}.strip a:first-child{border:0}.strip b{display:block;font-size:1.4rem;color:var(--ink);font-variant-numeric:tabular-nums}
+.msgc{background:var(--soft);border-color:transparent;box-shadow:none}
+.hwr{display:flex;align-items:center;gap:.9rem;margin:.5rem 0}.hwr .grow>*{display:block}.hwr .segs{width:64px;flex:none;margin:0}.hwr .code{flex:none;min-width:3.4rem;text-align:center}.hwr:hover{border-color:var(--ink)}
+.fold>summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:.6rem;color:var(--text);font-size:1rem}.fold>summary::-webkit-details-marker{display:none}.fold>summary::after{content:"⌄";margin-inline-start:auto;font-size:1.3rem;line-height:1;color:var(--muted);transform:translateY(-.2rem)}.fold[open]>summary::after{transform:rotate(180deg) translateY(-.1rem)}.fold[open]>summary{margin-bottom:.7rem}.fold .card{box-shadow:none}.fold section{margin-top:1.2rem}details.fold:not(.card){margin-top:.8rem}
+.rlist{display:grid;gap:.5rem}.rl{margin:0;padding:.8rem 1rem}.rl>summary{list-style:none;cursor:pointer;display:flex;gap:.8rem;align-items:center;color:var(--text);font-size:1rem}.rl>summary::-webkit-details-marker{display:none}.rl>summary i{flex:none;display:grid;place-items:center;width:1.9rem;height:1.9rem;border-radius:50%;background:var(--ink2);color:var(--ink);font-style:normal;font-weight:800;font-size:.85rem}.rl.got>summary i{background:var(--good);color:#fff}.rl[open]>p{padding-inline-start:2.7rem}.rl[open]>.row,.rl .ent{margin-inline-start:2.7rem}.rl .ent{margin-bottom:.5rem}@media(max-width:560px){.rl[open]>p,.rl[open]>.row,.rl .ent{padding-inline-start:0;margin-inline-start:0}}
+.sub{display:flex;gap:.3rem;background:var(--soft);border-radius:14px;padding:.3rem;margin:.2rem 0 1rem}.sub a{flex:1;text-align:center;padding:.55rem .4rem;border-radius:11px;text-decoration:none;color:var(--muted);font-size:.92rem}.sub a.on{background:var(--card);color:var(--ink);font-weight:700;box-shadow:0 1px 3px rgba(0,0,0,.1)}
+.wz{display:flex;gap:.4rem;margin:.6rem 0 1rem}.wz i{flex:1;height:6px;border-radius:3px;background:var(--line)}.wz i.on{background:var(--ink)}.book h3{margin:1rem 0 .4rem}.lens{display:grid;grid-template-columns:1fr 1fr;gap:.6rem}.lens button{border:1.5px solid var(--line);background:var(--card);border-radius:14px;padding:.8rem;text-align:start;font:inherit}.lens b{display:block;font-size:1.1rem}.lens span{font-size:.84rem;color:var(--muted)}.lens .on{border-color:var(--ink);background:var(--ink2);box-shadow:inset 0 0 0 1px var(--ink)}
+.sumr{display:grid;grid-template-columns:auto 1fr;gap:.5rem 1.2rem;margin:.6rem 0 1rem;background:var(--soft);border-radius:14px;padding:.9rem 1rem}.sumr dt{color:var(--muted);font-size:.88rem}.sumr dd{margin:0;font-weight:600}
+.how{background:var(--ink2);border-color:transparent}.how ol{margin:.4rem 0 0;padding-inline-start:1.3em}.how li{margin:.35rem 0}.how h3{margin:0}.lrow .ic{color:var(--ink)}.lrow{padding:.7rem 0}.adv{background:var(--ink2);border-color:transparent}.adv p{font-size:1.08rem;margin:.2rem 0}
+.sug button{font-size:.95rem;padding:.65rem .8rem}.badge{vertical-align:middle}
+@media(min-width:900px){.t4{grid-template-columns:repeat(4,1fr)}}
+@media(max-width:560px){.pill{font-size:.75rem}.stp a{font-size:.74rem}.bot a{font-size:.66rem}.card{padding:1rem}.strip a{font-size:.74rem}}
+.bot a span{white-space:normal;text-align:center;line-height:1.15;overflow:visible}.bot a{justify-content:flex-start}
+.side .mel .av{flex:none}.cols .rkrow{flex-wrap:wrap;padding:.6rem 0}.cols .rkrow .srow{flex-basis:100%}.cols .rkrow>.btn,.cols .rkrow>.status{margin-inline-start:2.9rem}
+.swl{padding:0;list-style:none}.swl li{margin:.6rem 0}.swl .code{white-space:nowrap}
+@media(max-width:560px){.m22{grid-template-columns:4.2rem minmax(0,1fr) minmax(0,1fr);font-size:.78rem}.cell{padding:.5rem .4rem}.m22>*{overflow-wrap:break-word}}
 </style></head>
 <body><div id="app"></div>
 <script>const APP="admin";const T=[];
@@ -185,7 +210,7 @@ name:{en:"Riba and the basics of contracts",uz:"Ribo va shartnoma asoslari",ru:"
 short:{en:"Riba",uz:"Ribo",ru:"Риба",ar:"الربا"},
 overview:{
 en:"Riba is any increase that has no countervalue. It has two kinds: Riba al-Nasi'ah (extra charged for time on a loan or debt) and Riba al-Fadl (an unequal or deferred exchange of ribawi items). This topic also covers the three elements of a valid contract, valid / void / voidable contracts and the binding promise.",
-uz:"Ribo — evazsiz (qarshisida tovar, xizmat yoki mehnat bo‘lmagan) har qanday ortiqchalik. U ikki turga bo‘linadi: ribo an-nasi’a (qarz yoki nasiya uchun muddat evaziga olinadigan ortiqcha) va ribo al-fadl (riboviy mollarni teng bo‘lmagan miqdorda yoki kechiktirib ayirboshlash). Mavzuda haqiqiy shartnomaning uch rukni, sahih / botil / fosid shartnomalar va majburiy va’da ham o‘rganiladi.",
+uz:"Ribo — evaziga hech narsa berilmaydigan ortiqcha. Uning ikki turi bor: ribo an-nasi’a (qarzda muddat evaziga olinadigan ortiqcha) va ribo al-fadl (riboviy mollarni teng bo‘lmagan miqdorda yoki kechiktirib almashtirish). Bu mavzuda to‘g‘ri shartnomaning uch rukni, sahih, botil va fosid shartnomalar hamda majburiy va’da ham o‘rganiladi.",
 ru:"Риба — любое увеличение, за которым не стоит встречное возмещение. Её два вида: риба ан-насиа (надбавка за время по займу или долгу) и риба аль-фадль (неравный или отсроченный обмен рибавийных товаров). Тема также охватывает три элемента действительного договора, действительные / ничтожные / порочные договоры и обязывающее обещание.",
 ar:"الربا هو كل زيادة لا يقابلها عوض. وهو نوعان: ربا النسيئة (زيادة مقابل الأجل في القرض أو الدين)، وربا الفضل (مبادلة الأموال الربوية متفاضلةً أو مؤجلةً). ويتناول الموضوع أيضًا أركان العقد الصحيح الثلاثة، والعقد الصحيح والباطل والفاسد، والوعد الملزم."},
 rules:[
@@ -307,7 +332,7 @@ name:{en:"SS 31 · Controls on Gharar",uz:"SS 31 · G‘arar nazorati",ru:"SS 31
 short:{en:"Gharar",uz:"G‘arar",ru:"Гарар",ar:"الغرر"},
 overview:{
 en:"Gharar is uncertainty about whether the result of a contract will happen. It can be excessive, medium or minor. Only excessive Gharar spoils a contract, and only when four conditions are met together: an exchange contract, excessive degree, the main subject matter, and no recognised need.",
-uz:"G‘arar — shartnoma natijasi yuzaga kelish-kelmasligining noma’lumligi. U katta, o‘rtacha yoki kichik bo‘ladi. Faqat katta g‘arar shartnomani buzadi, shunda ham to‘rt shart birga bajarilsa: evazli shartnoma, katta daraja, asosiy predmet va tan olingan zaruratning yo‘qligi.",
+uz:"G‘arar — shartnoma nima bilan tugashi noma’lum bo‘lishi. U katta, o‘rtacha yoki kichik bo‘ladi. Shartnomani faqat katta g‘arar buzadi, shunda ham to‘rtta shart bir vaqtda bajarilsa: shartnoma evazli (masalan, savdo), g‘arar katta, u asosiy narsaga tegishli va bunga haqiqiy zarurat yo‘q.",
 ru:"Гарар — неопределённость в том, наступит ли результат договора. Он бывает чрезмерным, средним или незначительным. Договор портит только чрезмерный гарар, и лишь при одновременном выполнении четырёх условий: возмездный договор, чрезмерная степень, основной предмет и отсутствие признанной нужды.",
 ar:"الغرر حالة جهالة في حصول نتيجة العقد. وهو فاحش ومتوسط ويسير. ولا يفسد العقد إلا الفاحش، وبشروط أربعة مجتمعة: أن يكون في عقد معاوضة، وأن يكون فاحشًا، وأن يكون في المعقود عليه أصالة، وألا تدعو إليه حاجة معتبرة."},
 rules:[
@@ -434,9 +459,9 @@ id:"ss25", code:"SS 25", part:"A", weight:"7%", page:75, visual:"combo",
 name:{en:"SS 25 · Combination of Contracts",uz:"SS 25 · Shartnomalarni birlashtirish",ru:"SS 25 · Объединение договоров",ar:"المعيار 25 · الجمع بين العقود"},
 short:{en:"Combination",uz:"Birlashtirish",ru:"Объединение",ar:"الجمع بين العقود"},
 overview:{
-en:"Modern products (Murabahah to the purchase orderer, Ijarah Muntahia Bittamleek, diminishing Musharakah) are built from several contracts and promises. Combining contracts is allowed in principle, if each contract is valid on its own and no red line is crossed: no sale + loan, no trick for Riba, no contradictory contracts.",
-uz:"Zamonaviy mahsulotlar (buyurtma bo‘yicha murobaha, mulkka aylanuvchi ijara, kamayib boruvchi musharaka) bir nechta shartnoma va va’dadan tuziladi. Shartnomalarni birlashtirish asl qoidaga ko‘ra joiz: har bir shartnoma alohida olganda to‘g‘ri bo‘lsa va qizil chiziqlar buzilmasa — savdo + qarz yo‘q, riboga hiyla yo‘q, bir-biriga zid shartnomalar yo‘q.",
-ru:"Современные продукты (мурабаха по заказу клиента, иджара с переходом собственности, убывающая мушарака) собраны из нескольких договоров и обещаний. Объединение договоров в принципе допустимо, если каждый договор действителен сам по себе и не нарушены красные линии: никакой продажи + займа, никаких уловок ради рибы, никаких противоречащих договоров.",
+en:"Modern products (Murabahah to the purchase orderer, Ijarah Muntahia Bittamleek, diminishing Musharakah) are built from several contracts and promises. Combining contracts is allowed in principle, if each contract is valid on its own and none of the four bans is broken: no sale + loan, no trick for Riba, no contradictory contracts.",
+uz:"Zamonaviy moliya mahsulotlari, masalan buyurtma bo‘yicha murobaha yoki mulkka aylanuvchi ijara, bir nechta shartnoma va va’dadan tuziladi. Shartnomalarni birlashtirish joiz, agar ularning har biri alohida ham to‘g‘ri bo‘lsa va to‘rtta taqiq buzilmasa: savdoni qarzga bog‘lash, ribo uchun hiyla, riboga bahona va bir-biriga zid shartnomalar.",
+ru:"Современные продукты (мурабаха по заказу клиента, иджара с переходом собственности, убывающая мушарака) собраны из нескольких договоров и обещаний. Объединение договоров в принципе допустимо, если каждый договор действителен сам по себе и не нарушены четыре запрета: никакой продажи + займа, никаких уловок ради рибы, никаких противоречащих договоров.",
 ar:"المنتجات المعاصرة (المرابحة للآمر بالشراء، والإجارة المنتهية بالتمليك، والمشاركة المتناقصة) مركّبة من عقود ووعود. والجمع بين العقود جائز في الأصل إذا كان كل عقد جائزًا بمفرده ولم يتجاوز الضوابط: فلا بيع وسلف، ولا حيلة ربوية، ولا عقود متضادة."},
 rules:[
 {ref:"SS 25 2/1",t:{
@@ -455,19 +480,19 @@ uz:"Hukm: bir to‘plamda bir nechta shartnomani birlashtirish JOIZ — har bir 
 ru:"Правило: объединять договоры в один набор ДОПУСТИМО, если каждый договор допустим сам по себе и ни один не поставлен условием другого, если только нет особого запрета.",
 ar:"الحكم: يجوز الجمع بين أكثر من عقد في منظومة واحدة إذا كان كل عقد جائزًا بمفرده ولم يُشترط عقد في آخر، ما لم يرد دليل خاص بالمنع."}},
 {ref:"SS 25 4/1",t:{
-en:"Red line 1: never combine what Shari'ah expressly bans, above all a SALE + a LOAN. A loan must bring no benefit, and a linked sale would carry one.",
-uz:"1-qizil chiziq: Islom moliyasida aniq taqiqlanganini birlashtirmaslik, avvalo SAVDO + QARZ. Qarz manfaat keltirmasligi kerak, unga bog‘langan savdo esa manfaat olib keladi.",
-ru:"Красная линия 1: не объединять то, что прямо запрещено, прежде всего ПРОДАЖУ + ЗАЁМ. Заём не должен приносить выгоды, а связанная продажа её принесёт.",
+en:"Ban 1: never combine what Shari'ah expressly bans, above all a SALE + a LOAN. A loan must bring no benefit, and a linked sale would carry one.",
+uz:"1-taqiq: Islom moliyasida aniq taqiqlanganini birlashtirmaslik, avvalo SAVDO + QARZ. Qarz manfaat keltirmasligi kerak, unga bog‘langan savdo esa manfaat olib keladi.",
+ru:"Запрет 1: не объединять то, что прямо запрещено, прежде всего ПРОДАЖУ + ЗАЁМ. Заём не должен приносить выгоды, а связанная продажа её принесёт.",
 ar:"الضابط الأول: ألا يكون الجمع محل نهي شرعي، وأشهره الجمع بين البيع والسلف؛ لأن القرض لا يجوز أن يجرّ نفعًا والبيع المقترن به يجرّه."}},
 {ref:"SS 25 4/2–4/3",t:{
-en:"Red lines 2 and 3: the combination must not be a TRICK for Riba (Bay' al-'Inah, Riba al-Fadl) nor an EXCUSE for it (a loan with free housing or a gift for the lender, or extra repayment).",
-uz:"2- va 3-qizil chiziq: birlashtirish riboga HIYLA (bay’ al-iyna, ribo al-fadl) ham, BAHONA ham bo‘lmasligi kerak (qarz beruvchiga bepul turar joy yoki hadya sharti bilan qarz, ortiqcha qaytarish).",
-ru:"Красные линии 2 и 3: объединение не должно быть УЛОВКОЙ ради рибы (бай аль-‘ина, риба аль-фадль) или ПРЕДЛОГОМ для неё (заём с бесплатным жильём или подарком кредитору, возврат с излишком).",
+en:"Bans 2 and 3: the combination must not be a TRICK for Riba (Bay' al-'Inah, Riba al-Fadl) nor an EXCUSE for it (a loan with free housing or a gift for the lender, or extra repayment).",
+uz:"2- va 3-taqiq: birlashtirish riboga HIYLA (bay’ al-iyna, ribo al-fadl) ham, BAHONA ham bo‘lmasligi kerak (qarz beruvchiga bepul turar joy yoki hadya sharti bilan qarz, ortiqcha qaytarish).",
+ru:"Запреты 2 и 3: объединение не должно быть УЛОВКОЙ ради рибы (бай аль-‘ина, риба аль-фадль) или ПРЕДЛОГОМ для неё (заём с бесплатным жильём или подарком кредитору, возврат с излишком).",
 ar:"الضابطان الثاني والثالث: ألا يكون الجمع حيلة ربوية (بيع العينة، ربا الفضل) ولا ذريعة إلى الربا (قرض مع سكنى دار المقترض أو هدية للمقرض أو زيادة في الوفاء)."}},
 {ref:"SS 25 4/4",t:{
-en:"Red line 4: no CONTRADICTORY contracts: gifting an asset and selling/leasing it at the same time; Mudarabah + lending the capital to the Mudarib; Sarf + Ju'alah; Salam + Ju'alah for one value; lease + sale of the same asset (traditional hire purchase).",
-uz:"4-qizil chiziq: bir-biriga ZID shartnomalar yo‘q: aktivni bir vaqtda hadya qilish va sotish/ijaraga berish; mudoraba + mudoraba sarmoyasini mudoribga qarz berish; sarf + ju’ala; bir qiymatga salam + ju’ala; bir aktivni ijara + savdo (an’anaviy lizing).",
-ru:"Красная линия 4: никаких ПРОТИВОРЕЧАЩИХ договоров: одновременно подарить актив и продать/сдать его; мудараба + заём капитала мудари́бу; сарф + джуаля; салам + джуаля на одну стоимость; аренда + продажа того же актива (традиционный лизинг-выкуп).",
+en:"Ban 4: no CONTRADICTORY contracts: gifting an asset and selling/leasing it at the same time; Mudarabah + lending the capital to the Mudarib; Sarf + Ju'alah; Salam + Ju'alah for one value; lease + sale of the same asset (traditional hire purchase).",
+uz:"4-taqiq: bir-biriga ZID shartnomalar yo‘q: aktivni bir vaqtda hadya qilish va sotish/ijaraga berish; mudoraba + mudoraba sarmoyasini mudoribga qarz berish; sarf + ju’ala; bir qiymatga salam + ju’ala; bir aktivni ijara + savdo (an’anaviy lizing).",
+ru:"Запрет 4: никаких ПРОТИВОРЕЧАЩИХ договоров: одновременно подарить актив и продать/сдать его; мудараба + заём капитала мудари́бу; сарф + джуаля; салам + джуаля на одну стоимость; аренда + продажа того же актива (традиционный лизинг-выкуп).",
 ar:"الضابط الرابع: ألا تتضاد العقود: كهبة العين وبيعها أو إجارتها معًا، والمضاربة مع إقراض رأس مالها للمضارب، والصرف مع الجعالة، والسلم مع الجعالة بعوض واحد، والإجارة مع البيع (الإيجار الساتر للبيع)."}},
 {ref:"SS 25 5/1–5/2",t:{
 en:"Concessions: a SUBSIDIARY or implicit contract inside a set may be relieved from Gharar, Jahalah, exchange (Sarf) rules, debt-for-debt and even formal offer and acceptance, judged by custom and cleared by the SSB. The same contract alone would not get this relief.",
@@ -562,7 +587,7 @@ name:{en:"SS 1 · Trading in Currencies (Sarf)",uz:"SS 1 · Valyuta savdosi (sar
 short:{en:"Sarf",uz:"Sarf",ru:"Сарф",ar:"الصرف"},
 overview:{
 en:"Currencies are ribawi. Trading them is allowed only hand to hand: both sides must be possessed, actually or constructively, before the parties part. The same currency must be equal. Forwards, futures, binding bilateral promises and margin FX are prohibited, even for hedging.",
-uz:"Valyutalar riboviy mol hisoblanadi. Ularni faqat qo‘lma-qo‘l savdo qilish mumkin: taraflar ajralishidan oldin ikkala evaz haqiqiy yoki hukmiy qabz qilinishi shart. Bir xil valyuta teng bo‘lishi kerak. Forvard, fyuchers, ikki taraflama majburiy va’da va marja savdosi taqiqlangan — hatto xatardan himoyalanish uchun ham.",
+uz:"Valyutani faqat qo‘lma-qo‘l almashtirish mumkin: taraflar ajralishidan oldin ikkalasi ham pulini olgan bo‘lishi kerak. Bir xil valyuta teng miqdorda almashtiriladi. Forvard, fyuchers, ikki tarafni ham majburlaydigan va’da va marja savdosi taqiqlangan, hatto kurs o‘zgarishidan himoyalanish uchun bo‘lsa ham.",
 ru:"Валюты — рибавийные ценности. Торговать ими можно только «из рук в руки»: обе стороны должны получить встречное возмещение (фактически или конструктивно) до расставания. Одна и та же валюта — только в равных суммах. Форварды, фьючерсы, обязывающие двусторонние обещания и маржинальная торговля запрещены, даже ради хеджирования.",
 ar:"العملات أموال ربوية، ولا تجوز المتاجرة فيها إلا يدًا بيد: يجب قبض البدلين حقيقةً أو حكمًا قبل التفرق، والتماثل في العملة الواحدة. وتحرم العقود الآجلة والمستقبليات والمواعدة الملزمة للطرفين والمتاجرة بالهامش ولو بقصد التحوط."},
 rules:[
@@ -687,7 +712,7 @@ name:{en:"SS 8 · Murabahah",uz:"SS 8 · Murobaha",ru:"SS 8 · Мурабаха"
 short:{en:"Murabahah",uz:"Murobaha",ru:"Мурабаха",ar:"المرابحة"},
 overview:{
 en:"Murabahah is a sale at cost plus a disclosed profit. In Murabahah to the purchase orderer, the client promises to buy; the bank buys the item from a third party, owns it and carries its risk, then sells it to the client at cost + mark-up, usually in instalments. The bank's profit is lawful only because it owned the item and bore the risk before selling.",
-uz:"Murobaha — tannarx ustiga oshkor qilingan foyda bilan sotish. Buyurtma bo‘yicha murobahada mijoz sotib olishga va’da beradi; bank tovarni uchinchi shaxsdan sotib olib, unga egalik qiladi va xatarini o‘z zimmasiga oladi, keyin mijozga tannarx + ustama bilan, odatda bo‘lib to‘lashga sotadi. Bank foydasi aynan tovarga egalik qilgani va sotishdan oldin xatarini ko‘targani uchun halol.",
+uz:"Murobaha — tannarx va foydani ochiq aytib sotish. Mijoz tovarni sotib olishga va’da beradi. Bank uni uchinchi shaxsdan sotib oladi, unga egalik qiladi va xatarini o‘z zimmasiga oladi. Keyin mijozga tannarx ustiga foyda qo‘shib, odatda bo‘lib to‘lashga sotadi. Bu foyda halol, chunki bank tovarga egalik qilgan va xatarini ko‘targan.",
 ru:"Мурабаха — продажа по себестоимости плюс раскрытая прибыль. В мурабахе по заказу клиента клиент обещает купить; банк покупает товар у третьего лица, владеет им и несёт его риск, затем продаёт клиенту по себестоимости + наценка, обычно в рассрочку. Прибыль банка законна только потому, что до продажи он владел товаром и нёс риск.",
 ar:"المرابحة بيع بمثل الثمن الأول مع ربح معلوم. وفي المرابحة للآمر بالشراء يعد العميل بالشراء، فيشتري البنك السلعة من طرف ثالث ويتملكها ويتحمل ضمانها، ثم يبيعها للعميل بالتكلفة مع الربح غالبًا بالتقسيط. وإنما حلّ ربح البنك لأنه ملك السلعة وتحمّل مخاطرها قبل بيعها."},
 rules:[
@@ -834,12 +859,12 @@ why:{en:"False. Renewing a Murabahah on the same commodity with the same client 
 const K=`app|CPSS Homework|CPSS uy vazifasi|CPSS Домашнее задание|واجبات CPSS
 login_sub|AAOIFI Shari'ah Standards · demo course|AAOIFI standartlari · demo kurs|Стандарты AAOIFI · демо-курс|معايير أيوفي الشرعية · دورة تجريبية
 language|Language|Til|Язык|اللغة
-full_name|Full name|To‘liq ism|Полное имя|الاسم الكامل
-name_ph|First and last name|Ism va familiya|Имя и фамилия|الاسم واللقب
+full_name|Full name|Ism va familiya|Имя и фамилия|الاسم الكامل
+name_ph|First and last name|Ism va familiyangiz|Имя и фамилия|الاسم واسم العائلة
 password|Password|Parol|Пароль|كلمة المرور
 show_pw|Show password|Parolni ko‘rsatish|Показать пароль|إظهار كلمة المرور
 login|Log in|Kirish|Войти|دخول
-login_err|Name or password is incorrect.|Ism yoki parol noto‘g‘ri.|Неверное имя или пароль.|الاسم أو كلمة المرور غير صحيحة.
+login_err|Wrong name or password. Please try again.|Ism yoki parol noto‘g‘ri. Qayta urinib ko‘ring.|Неверное имя или пароль. Попробуйте ещё раз.|الاسم أو كلمة المرور غير صحيحة. حاول مرة أخرى.
 login_note|Your progress is saved on this device.|Natijalaringiz shu qurilmada saqlanadi.|Прогресс сохраняется на этом устройстве.|يُحفظ تقدمك على هذا الجهاز.
 wel_t|Welcome, {name}!|Xush kelibsiz, {name}!|Добро пожаловать, {name}!|مرحبًا {name}!
 wel_p|Start clean, or load a sample week of progress to see every feature.|Toza boshlang yoki barcha imkoniyatlarni ko‘rish uchun namunaviy bir haftalik natijani yuklang.|Начните с нуля или загрузите пример недели занятий, чтобы увидеть все функции.|ابدأ من الصفر أو حمّل أسبوعًا تجريبيًا لرؤية جميع الميزات.
@@ -849,259 +874,258 @@ wel_note|You can change this later in Settings.|Buni keyin Sozlamalarda o‘zgar
 demo_loaded|Sample progress loaded|Namunaviy natija yuklandi|Пример загружен|تم تحميل التقدم التجريبي
 demo_confirm|Replace your progress with sample data?|Natijalaringiz namunaviy ma’lumot bilan almashtirilsinmi?|Заменить прогресс примером?|استبدال تقدمك ببيانات تجريبية؟
 back|Back|Orqaga|Назад|رجوع
-display|Display|Ko‘rinish|Вид|العرض
+display|Appearance|Ko‘rinish|Оформление|المظهر
 nav|Main menu|Asosiy menyu|Главное меню|القائمة الرئيسية
 nav_home|Home|Bosh sahifa|Главная|الرئيسية
 nav_review|Review|Takrorlash|Повторение|المراجعة
-nav_stats|Progress|Tahlil|Анализ|التحليل
-nav_leader|Leaderboard|Reyting|Рейтинг|الترتيب
+nav_stats|Overview|Umumiy|Обзор|ملخص
+nav_leader|Ranking|Reyting|Рейтинг|الترتيب
 nav_more|More|Yana|Ещё|المزيد
-nav_glossary|Glossary|Lug‘at|Глоссарий|المصطلحات
+nav_glossary|Glossary|Atamalar lug‘ati|Словарь терминов|قاموس المصطلحات
 nav_reports|Reports|Hisobotlar|Отчёты|التقارير
 nav_teacher|Teacher panel (demo)|O‘qituvchi paneli (demo)|Панель учителя (демо)|لوحة المعلم (تجريبي)
 nav_settings|Settings|Sozlamalar|Настройки|الإعدادات
 logout|Log out|Chiqish|Выйти|خروج
-tr_active|Study timer is running|Vaqt hisoblanmoqda|Таймер идёт|المؤقت يعمل
-tr_paused|Paused: no activity for 2 minutes|To‘xtatildi: 2 daqiqa faollik yo‘q|Пауза: нет активности 2 минуты|متوقف: لا نشاط منذ دقيقتين
+tr_active|Study time is being counted|O‘qish vaqtingiz hisoblanmoqda|Время учёбы считается|يُحتسب وقت دراستك الآن
+tr_paused|Paused. You have been away for 2 minutes.|To‘xtab turibdi: 2 daqiqadan beri harakat yo‘q.|Пауза: 2 минуты нет активности.|توقف مؤقتًا: لا نشاط منذ دقيقتين.
 hello|Assalamu alaykum, {name}!|Assalomu alaykum, {name}!|Ассаляму алейкум, {name}!|السلام عليكم يا {name}!
-hero_p|Learn the rule, recall it, test it. Short daily sessions work best.|Qoidani o‘rgan, esla, sinab ko‘r. Har kuni qisqa mashg‘ulot eng samarali.|Изучи правило, вспомни, проверь себя. Лучше понемногу каждый день.|تعلّم القاعدة ثم استرجعها ثم اختبر نفسك؛ القليل اليومي أنفع.
-today_hw|Current homework|Joriy uy vazifasi|Текущее задание|الواجب الحالي
-due|Due|Muddat|Срок|الموعد
-overdue|overdue|muddati o‘tgan|просрочено|متأخر
-continue|Continue|Davom etish|Продолжить|متابعة
-min_today|min today|daqiqa bugun|мин сегодня|دقيقة اليوم
-streak_days|day streak|kun ketma-ket|дней подряд|أيام متتالية
-xp_week|points this week|ball shu hafta|баллов за неделю|نقاط هذا الأسبوع
-mastery|Mastery|O‘zlashtirish|Освоение|الإتقان
-rev_due|{n} questions to review|{n} ta savol takrorlanishi kerak|{n} вопросов на повторение|{n} أسئلة للمراجعة
-rev_why|Mistakes come back at spaced intervals until you know them.|Xatolar o‘zlashtirilguncha oraliq bilan qaytadi.|Ошибки возвращаются через интервалы, пока не усвоите.|تعود الأخطاء على فترات حتى تتقنها.
+hero_p|Do the current task first. The other topics are below.|Avval hozirgi vazifani bajaring. Qolgan mavzular pastda.|Сначала выполните текущее задание. Остальные темы ниже.|ابدأ بالواجب الحالي، وبقية المواضيع أدناه.
+today_hw|Your next step|Hozir bajariladigan vazifa|Что сделать сейчас|مهمتك الآن
+due|Due|Topshirish muddati|Сдать до|موعد التسليم
+overdue|late|kechikyapsiz|срок прошёл|فات الموعد
+continue|Continue|Davom ettirish|Продолжить|متابعة
+min_today|minutes today|daqiqa, bugun|минут сегодня|دقيقة اليوم
+streak_days|days in a row|kun ketma-ket|дней подряд|أيام متتالية
+xp_week|points this week|ball, shu hafta|баллов за неделю|نقطة هذا الأسبوع
+mastery|Learned|O‘zlashtirildi|Усвоено|نسبة الإتقان
+rev_due|{n} mistakes to practise again|{n} ta xatoni qayta ishlash kerak|Ошибок для повторения: {n}|{n} أخطاء تحتاج مراجعة
+rev_why|Each mistake comes back until you remember the answer.|Javobni eslab qolguningizcha har bir xato qayta so‘raladi.|Каждая ошибка возвращается, пока вы её не запомните.|يتكرر كل خطأ حتى تحفظ إجابته.
 topics|Standards|Standartlar|Стандарты|المعايير
 part|Part|Qism|Часть|الجزء
-weight|Weight|Ulush|Вес|الوزن
-steps_done|{n}/4 steps|{n}/4 bosqich|{n}/4 этапа|{n}/4 مراحل
-st_done|Completed|Bajarildi|Выполнено|مكتمل
-st_prog|In progress|Jarayonda|В процессе|قيد التنفيذ
+weight|Share of the exam|Imtihondagi ulushi|Доля в экзамене|نسبته في الاختبار
+steps_done|{n} of 4 steps done|4 bosqichdan {n} tasi bajarildi|Выполнено шагов: {n} из 4|أُنجزت {n} من 4 خطوات
+st_done|Done|Bajarildi|Выполнено|مكتمل
+st_prog|In progress|Bajarilmoqda|В процессе|قيد الإنجاز
 st_new|Not started|Boshlanmagan|Не начато|لم يبدأ
-st_over|Overdue|Muddati o‘tgan|Просрочено|متأخر
-step_learn|Learn|O‘rganish|Изучение|التعلم
-step_cards|Flashcards|Kartochkalar|Карточки|البطاقات
+st_over|Late|Kechikkan|Просрочено|متأخر
+step_learn|Learn|O‘rganish|Теория|الشرح
+step_cards|Cards|Kartochkalar|Карточки|البطاقات
 step_practice|Practice|Mashq|Практика|التدريب
 step_test|Test|Test|Тест|الاختبار
 step_reports|Reports|Hisobotlar|Отчёты|التقارير
-step_review|Review|Takrorlash|Повторение|المراجعة
-study_text|Study text|O‘quv matni|Учебник|الكتاب
-video_t|Lesson recording|Dars yozuvi|Запись урока|تسجيل الدرس
+step_review|Mistakes|Xatolar ustida ishlash|Работа над ошибками|مراجعة الأخطاء
+study_text|Study text|O‘quv qo‘llanma|Учебник|الكتاب الدراسي
+video_t|Lesson recording|Dars videosi|Запись урока|تسجيل الدرس
 video_ready|The teacher has added the recording.|O‘qituvchi yozuvni qo‘shdi.|Учитель добавил запись.|أضاف المعلم التسجيل.
-video_wait|The recording appears here after the live lesson.|Yozuv jonli darsdan so‘ng shu yerda chiqadi.|Запись появится здесь после урока.|يظهر التسجيل هنا بعد الدرس المباشر.
+video_wait|The recording will appear here after the lesson.|Dars tugagach, video shu yerga joylanadi.|Запись появится здесь после урока.|سيظهر التسجيل هنا بعد انتهاء الدرس.
 watch|Watch|Ko‘rish|Смотреть|مشاهدة
-key_rules|Key rules|Asosiy qoidalar|Ключевые правила|القواعد الأساسية
-understood|{n}/{m} understood|{n}/{m} tushunildi|{n}/{m} понятно|{n}/{m} مفهومة
-got_it|Understood|Tushundim|Понятно|فهمت
-mark_got|Mark as understood|Tushundim deb belgilash|Отметить|تحديد كمفهوم
-show_en|Show the English wording|Inglizcha matnni ko‘rsatish|Показать английский текст|عرض النص الإنجليزي
-visual|Visual guide|Vizual tushuntirish|Наглядная схема|شرح مرئي
-example|Real-life case|Hayotiy misol|Пример из жизни|مثال واقعي
-traps|Exam traps|Imtihon tuzoqlari|Ловушки экзамена|فخاخ الاختبار
-next_cards|Next: Flashcards|Keyingi: Kartochkalar|Далее: Карточки|التالي: البطاقات
-next_practice|Next: Practice|Keyingi: Mashq|Далее: Практика|التالي: التدريب
-next_test|Next: Test|Keyingi: Test|Далее: Тест|التالي: الاختبار
-cards_done|Round complete|Raund tugadi|Раунд завершён|انتهت الجولة
-cards_known|cards you knew|bilgan kartochkalar|знакомых карточек|بطاقات عرفتها
-cards_again|Repeat "not yet"|«Hali emas»larni takrorlash|Повторить «ещё нет»|إعادة «ليس بعد»
-cards_restart|All cards again|Barchasini qayta|Все заново|كل البطاقات
-card_n|Card {i} of {n}|{n} tadan {i}-kartochka|Карточка {i} из {n}|بطاقة {i} من {n}
-tap_flip|tap to flip|aylantirish uchun bosing|нажмите, чтобы перевернуть|اضغط للقلب
-not_yet|Not yet|Hali emas|Ещё нет|ليس بعد
-knew_it|I knew it|Bilardim|Знал|عرفتها
-cards_seen|{n}/{m} cards rated|{n}/{m} kartochka baholandi|оценено {n}/{m}|{n}/{m} بطاقات
+key_rules|Main rules|Asosiy qoidalar|Главные правила|أهم القواعد
+understood|{n} of {m} clear|{m} tadan {n} tasi tushunarli|Понятно: {n} из {m}|فُهمت {n} من {m}
+got_it|Clear|Tushundim|Понятно|فهمتها
+mark_got|It is clear to me|Menga tushunarli|Мне понятно|أصبحت واضحة
+show_en|English text|Inglizcha matn|Текст на английском|النص الإنجليزي
+visual|See it in a picture|Chizmada ko‘ring|Смотрите на схеме|شاهدها في رسم
+example|Real-life example|Hayotiy misol|Пример из жизни|مثال من الواقع
+traps|Common exam mistakes|Imtihonda ko‘p uchraydigan xatolar|Частые ошибки на экзамене|أخطاء شائعة في الاختبار
+next_cards|Next: cards|Keyingi bosqich: kartochkalar|Дальше: карточки|التالي: البطاقات
+next_practice|Next: practice|Keyingi bosqich: mashq|Дальше: практика|التالي: التدريب
+next_test|Next: test|Keyingi bosqich: test|Дальше: тест|التالي: الاختبار
+cards_done|All cards seen|Kartochkalar tugadi|Карточки закончились|انتهت البطاقات
+cards_known|cards you knew|tasini bildingiz|вы знали|بطاقات كنت تعرفها
+cards_again|Repeat the ones I didn't know|Bilmaganlarimni takrorlash|Повторить те, что не знал(а)|إعادة ما لم أعرفه
+cards_restart|Start all again|Boshidan boshlash|Начать заново|البدء من جديد
+card_n|Card {i} of {n}|{i}-kartochka, jami {n} ta|Карточка {i} из {n}|البطاقة {i} من {n}
+tap_flip|tap to see the meaning|ma’nosini ko‘rish uchun bosing|нажмите, чтобы увидеть значение|اضغط لرؤية المعنى
+not_yet|I didn't know|Bilmadim|Не знал(а)|لم أعرفها
+knew_it|I knew it|Bildim|Знал(а)|عرفتها
+cards_seen|{n} of {m} cards done|{m} tadan {n} ta kartochka ko‘rildi|Просмотрено {n} из {m}|أُنجزت {n} من {m}
 true|True|To‘g‘ri|Верно|صحيح
 false|False|Noto‘g‘ri|Неверно|خطأ
-show_tr|Translate|Tarjima|Перевод|ترجمة
-show_en|Show the English wording|Inglizcha matnni ko‘rsatish|Показать английский текст|عرض النص الإنجليزي
-hide_tr|Hide translation|Tarjimani yashirish|Скрыть перевод|إخفاء الترجمة
-src_teacher|Teacher's quiz|O‘qituvchi testi|Тест учителя|اختبار المعلم
-src_mock|AAOIFI mock|AAOIFI mock|Пробник AAOIFI|نموذج أيوفي
-src_text|Study text|O‘quv matni|Учебник|الكتاب
-src_review|Revision set|Takrorlash to‘plami|Набор повторения|مجموعة المراجعة
-src_new|New case|Yangi holat|Новый кейс|حالة جديدة
+show_tr|Show translation|Tarjimasini ko‘rish|Показать перевод|عرض الترجمة
+hide_tr|Hide translation|Tarjimani yopish|Скрыть перевод|إخفاء الترجمة
+src_teacher|From the teacher's quiz|O‘qituvchi testidan|Из теста преподавателя|من اختبار المعلم
+src_mock|From the AAOIFI mock exam|AAOIFI sinov imtihonidan|Из пробного экзамена AAOIFI|من نموذج أيوفي التجريبي
+src_text|From the study text|O‘quv qo‘llanmadan|Из учебника|من الكتاب الدراسي
+src_review|From the revision set|Takrorlash savollaridan|Из набора для повторения|من أسئلة المراجعة
+src_new|New question|Yangi savol|Новый вопрос|سؤال جديد
 tag_def|Definitions|Ta’riflar|Определения|التعريفات
-tag_rule|Rulings|Hukmlar|Правила|الأحكام
-tag_case|Cases|Holatlar|Кейсы|الحالات
-tag_calc|Calculations|Hisob-kitob|Расчёты|الحسابات
-tag_trap|NOT / EXCEPT traps|«EMAS» tuzoqlari|Ловушки «НЕ»|فخاخ النفي
-fb_ok|Correct.|To‘g‘ri.|Верно.|صحيح.
-fb_lucky|Correct, but you were not sure. Read why:|To‘g‘ri, lekin ishonchingiz komil emas edi. Sababini o‘qing:|Верно, но вы не были уверены. Прочтите почему:|صحيح لكنك لم تكن متأكدًا. اقرأ السبب:
-fb_no|Not quite. The answer is {a}.|Unchalik emas. Javob: {a}.|Не совсем. Ответ: {a}.|ليس تمامًا. الجواب: {a}.
-fb_conf_wrong|You were sure, but this is wrong: a misconception to fix.|Ishonchingiz komil edi, lekin xato — tuzatish kerak bo‘lgan noto‘g‘ri tushuncha.|Вы были уверены, но это ошибка — заблуждение, которое нужно исправить.|كنت متأكدًا لكن الإجابة خاطئة: مفهوم يحتاج تصحيحًا.
-see_rule|Rule|Qoida|Правило|القاعدة
-pr_done|Practice complete|Mashq tugadi|Практика завершена|انتهى التدريب
-pr_done_p|correct on the latest attempt|so‘nggi urinishda to‘g‘ri|верно в последней попытке|صحيحة في آخر محاولة
-pr_restart|Start again|Qaytadan|Сначала|من جديد
-pr_wrong|Redo my mistakes|Xatolarni qayta ishlash|Исправить ошибки|إعادة أخطائي
-q_n|Question {i} of {n}|{n} tadan {i}-savol|Вопрос {i} из {n}|سؤال {i} من {n}
-answered|{n} answered|{n} ta javob|отвечено {n}|أُجيب {n}
-conf_q|How sure are you?|Qanchalik ishonchingiz komil?|Насколько вы уверены?|ما مدى ثقتك؟
-check_sure|Check · I'm sure|Tekshirish · ishonchim komil|Проверить · уверен|تحقق · متأكد
-check_unsure|Check · not sure|Tekshirish · ishonchim yo‘q|Проверить · не уверен|تحقق · غير متأكد
+tag_rule|Rules|Qoidalar|Правила|القواعد
+tag_case|Situations|Vaziyatli savollar|Ситуации|مواقف عملية
+tag_calc|Calculations|Hisob-kitob|Расчёты|مسائل حسابية
+tag_trap|"Which is NOT correct" questions|«Qaysi biri noto‘g‘ri» savollari|Вопросы «что НЕверно»|أسئلة «ما غير الصحيح»
+fb_ok|Correct!|To‘g‘ri!|Верно!|إجابة صحيحة!
+fb_lucky|Correct, although you were not sure. Here is why:|To‘g‘ri, garchi ikkilangan bo‘lsangiz ham. Sababi:|Верно, хотя вы сомневались. Вот почему:|صحيحة رغم ترددك. إليك السبب:
+fb_no|Not this one. The correct answer is {a}.|Noto‘g‘ri. To‘g‘ri javob: {a}.|Неверно. Правильный ответ: {a}.|غير صحيحة. الإجابة الصحيحة: {a}.
+fb_conf_wrong|You were sure, but this is wrong. Read the explanation carefully.|Ishonchingiz komil edi, lekin javob noto‘g‘ri. Izohni diqqat bilan o‘qing.|Вы были уверены, но ответ неверный. Внимательно прочитайте объяснение.|كنت متأكدًا لكن الإجابة خاطئة. اقرأ الشرح بعناية.
+see_rule|Open rule|Qoidani ochish:|Открыть правило|افتح القاعدة
+pr_done|Practice finished|Mashq tugadi|Практика завершена|انتهى التدريب
+pr_done_p|correct answers|ta to‘g‘ri javob|верных ответов|إجابات صحيحة
+pr_restart|Start again|Boshidan boshlash|Начать заново|البدء من جديد
+pr_wrong|Only my mistakes|Faqat xatolarimni|Только мои ошибки|أخطائي فقط
+q_n|Question {i} of {n}|{i}-savol, jami {n} ta|Вопрос {i} из {n}|السؤال {i} من {n}
+answered|{n} answered|{n} tasiga javob berildi|отвечено: {n}|أُجيب عن {n}
+conf_q|Are you sure about your answer?|Javobingizga ishonchingiz komilmi?|Вы уверены в ответе?|هل أنت متأكد من إجابتك؟
+check_sure|Yes, check it|Ha, tekshirish|Да, проверить|نعم، تحقق
+check_unsure|Not sure, check it|Ikkilanyapman, tekshirish|Не уверен(а), проверить|لست متأكدًا، تحقق
 next|Next|Keyingi|Далее|التالي
 prev|Back|Oldingi|Назад|السابق
-finish|Finish test|Testni yakunlash|Завершить тест|إنهاء الاختبار
-test_t|Topic test|Mavzu testi|Тест по теме|اختبار الموضوع
-test_r1|{n} questions in random order|{n} ta savol tasodifiy tartibda|{n} вопросов в случайном порядке|{n} سؤالًا بترتيب عشوائي
-test_r2|Pass mark {p}% (as in CPSS)|O‘tish bali {p}% (CPSS kabi)|Проходной балл {p}% (как в CPSS)|درجة النجاح {p}% (كما في CPSS)
-test_r3|No hints; answers are shown at the end|Yordamsiz; javoblar oxirida ko‘rsatiladi|Без подсказок; ответы в конце|بلا تلميحات؛ تظهر الإجابات في النهاية
-test_r4|A PDF report for the teacher is created automatically|O‘qituvchi uchun PDF hisobot avtomatik tuziladi|Отчёт PDF для учителя создаётся автоматически|يُنشأ تقرير PDF للمعلم تلقائيًا
-test_start|Start test|Testni boshlash|Начать тест|بدء الاختبار
-test_retake|Retake test|Testni qayta topshirish|Пересдать|إعادة الاختبار
-test_other|A test in {c} is open; starting this one discards it.|{c} testi ochiq; bu testni boshlash uni bekor qiladi.|Открыт тест по {c}; новый тест его отменит.|اختبار {c} مفتوح وسيُلغى.
+finish|Finish the test|Testni tugatish|Завершить тест|إنهاء الاختبار
+test_t|Topic test|Mavzu bo‘yicha test|Тест по теме|اختبار الموضوع
+test_r1|{n} questions|{n} ta savol|Вопросов: {n}|عدد الأسئلة: {n}
+test_r2|You need {p}% to pass, as in the CPSS exam|O‘tish uchun kamida {p}% to‘plang, CPSS imtihonidagi kabi|Чтобы сдать, нужно {p}%, как на экзамене CPSS|تحتاج إلى {p}% للنجاح كما في اختبار CPSS
+test_r3|You see the answers at the end|To‘g‘ri javoblar test oxirida ko‘rsatiladi|Ответы будут показаны в конце|تظهر الإجابات في النهاية
+test_r4|Your teachers get the result right away|Natija o‘qituvchilaringizga darhol yuboriladi|Преподаватели сразу получат результат|تصل النتيجة إلى معلميك فورًا
+test_start|Start the test|Testni boshlash|Начать тест|بدء الاختبار
+test_retake|Take the test again|Testni qayta topshirish|Пройти тест ещё раз|إعادة الاختبار
+test_other|You have an unfinished {c} test. If you start this one, it will be deleted.|{c} testi tugallanmagan. Bu testni boshlasangiz, u o‘chib ketadi.|Тест {c} не завершён. Если начать этот, он удалится.|اختبار {c} غير مكتمل، وسيُحذف إذا بدأت هذا.
 test_discard|Discard the open test?|Ochiq test bekor qilinsinmi?|Отменить открытый тест?|إلغاء الاختبار المفتوح؟
-last_try|Last attempt|So‘nggi urinish|Последняя попытка|آخر محاولة
-attempts|Attempts|Urinishlar|Попытки|المحاولات
-attempt|Attempt|Urinish|Попытка|المحاولة
+last_try|Last result|Oxirgi natija|Последний результат|آخر نتيجة
+attempts|Earlier results|Oldingi natijalar|Прошлые результаты|النتائج السابقة
+attempt|attempt|urinish|попытка|المحاولة
 date|Date|Sana|Дата|التاريخ
 score|Score|Natija|Балл|النتيجة
 time|Time|Vaqt|Время|الوقت
 report|Report|Hisobot|Отчёт|التقرير
-conf_short|Confidence:|Ishonch:|Уверенность:|الثقة:
-sure|sure|ishonchim komil|уверен|متأكد
-unsure|not sure|ishonchim yo‘q|не уверен|غير متأكد
-unanswered|{n} unanswered. Finish anyway?|{n} ta javobsiz. Baribir yakunlansinmi?|Без ответа: {n}. Завершить?|{n} بلا إجابة. إنهاء؟
+conf_short|Your answer:|Javobingiz:|Ваш ответ:|إجابتك:
+sure|I am sure|Ishonchim komil|Уверен(а)|متأكد
+unsure|Not sure|Ikkilanyapman|Не уверен(а)|لست متأكدًا
+unanswered|{n} questions have no answer. Finish anyway?|{n} ta savol javobsiz qoldi. Baribir tugatasizmi?|Вопросов без ответа: {n}. Всё равно завершить?|بقيت {n} أسئلة بلا إجابة. هل تريد الإنهاء؟
 result|Result|Natija|Результат|النتيجة
-passed|Passed: homework complete|O‘tdi: uy vazifasi bajarildi|Сдано: задание выполнено|ناجح: اكتمل الواجب
-not_passed|Below {p}%: review your mistakes and retake|{p}% dan past: xatolarni ko‘rib, qayta topshiring|Ниже {p}%: разберите ошибки и пересдайте|أقل من {p}%: راجع أخطاءك وأعد الاختبار
-open_report|Open report|Hisobotni ochish|Открыть отчёт|فتح التقرير
+passed|Well done! The homework is complete.|Barakalla! Uy vazifasi bajarildi.|Отлично! Задание выполнено.|أحسنت! اكتمل الواجب.
+not_passed|Less than {p}%. Look at your mistakes and try again.|{p}% dan kam. Xatolaringizni ko‘rib chiqing va qayta topshiring.|Меньше {p}%. Разберите ошибки и попробуйте снова.|أقل من {p}%. راجع أخطاءك ثم أعد الاختبار.
+open_report|See the full report|To‘liq hisobotni ko‘rish|Смотреть полный отчёт|عرض التقرير الكامل
 close|Close|Yopish|Закрыть|إغلاق
 review_answers|Your answers|Javoblaringiz|Ваши ответы|إجاباتك
-no_reports|No reports yet. Finish the topic test to create one.|Hali hisobot yo‘q. Mavzu testini topshiring.|Отчётов нет. Пройдите тест по теме.|لا تقارير بعد. أنهِ اختبار الموضوع.
-rep_sent|Sent to teacher|O‘qituvchiga yuborildi|Отправлено учителю|أُرسل للمعلم
-rep_reviewed|Reviewed|Ko‘rib chiqildi|Проверено|تمت المراجعة
-dl_pdf|Download PDF|PDF yuklab olish|Скачать PDF|تنزيل PDF
+no_reports|No reports yet. A report appears after you take a test.|Hozircha hisobot yo‘q. Test topshirganingizdan keyin paydo bo‘ladi.|Отчётов пока нет. Они появятся после теста.|لا توجد تقارير بعد. تظهر بعد أداء الاختبار.
+rep_sent|Sent to teacher|O‘qituvchiga yuborilgan|Отправлен преподавателю|أُرسل إلى المعلم
+rep_reviewed|Checked|Tekshirilgan|Проверен|تمت مراجعته
+dl_pdf|Download PDF|PDF shaklida yuklab olish|Скачать PDF|تنزيل PDF
 print|Print|Chop etish|Печать|طباعة
 send_teacher|Send to teacher|O‘qituvchiga yuborish|Отправить учителю|إرسال للمعلم
 sent_ok|Sent to the teacher panel (demo, this device)|O‘qituvchi paneliga yuborildi (demo, shu qurilma)|Отправлено в панель учителя (демо)|أُرسل إلى لوحة المعلم (تجريبي)
 pdf_hint|If the download is blocked, use Print → Save as PDF.|Yuklab olish bloklansa: Chop etish → PDF sifatida saqlash.|Если загрузка заблокирована: Печать → Сохранить как PDF.|إن مُنع التنزيل: طباعة ← حفظ PDF.
 pdf_making|Creating PDF…|PDF tayyorlanmoqda…|Создаём PDF…|جارٍ إنشاء PDF…
 pdf_fallback|Opening Print: choose "Save as PDF"|Chop etish ochilmoqda: «PDF sifatida saqlash»ni tanlang|Печать: выберите «Сохранить как PDF»|اختر «حفظ PDF» من الطباعة
-rep_title|Homework report · Shari'ah Standards|Uy vazifasi hisoboti · Islomiy moliya standartlari|Отчёт о домашнем задании|تقرير الواجب · المعايير الشرعية
+rep_title|Homework report|Uy vazifasi bo‘yicha hisobot|Отчёт о домашнем задании|تقرير الواجب
 rep_no|No.|№|№|رقم
 student|Student|O‘quvchi|Студент|الطالب
 topic|Topic|Mavzu|Тема|الموضوع
 syllabus|Syllabus|Dastur|Программа|المنهج
-rep_pass|PASSED · admitted to the next lesson|O‘TDI · keyingi darsga ruxsat|СДАНО · допуск к следующему уроку|ناجح · مسموح له بالدرس التالي
-rep_fail|BELOW {p}% · retake required|{p}% DAN PAST · qayta topshirish kerak|НИЖЕ {p}% · нужна пересдача|أقل من {p}% · يلزم الإعادة
-rep_testtime|Test time|Test vaqti|Время теста|مدة الاختبار
-rep_topictime|time on topic|mavzuga sarflangan vaqt|время на тему|الوقت على الموضوع
-rep_prep|Preparation|Tayyorgarlik|Подготовка|التحضير
-known|known|bilindi|знает|معروفة
+rep_pass|PASSED. May join the next lesson.|O‘TDI. Keyingi darsga qatnashishi mumkin.|СДАНО. Допущен(а) к следующему уроку.|ناجح. يمكنه حضور الدرس القادم.
+rep_fail|BELOW {p}%. The test must be taken again.|{p}% DAN KAM. Testni qayta topshirish kerak.|НИЖЕ {p}%. Нужно пройти тест ещё раз.|أقل من {p}%. يلزم إعادة الاختبار.
+rep_testtime|Time spent on the test|Testga ketgan vaqt|Время на тест|مدة الاختبار
+rep_topictime|total time on the topic|mavzuga jami ketgan vaqt|всего на тему|مجموع الوقت على الموضوع
+rep_prep|How the student prepared|Testga qanday tayyorlangan|Как готовился студент|كيف استعد الطالب
+known|known|bilgan|знает|معروفة
 correct_l|correct|to‘g‘ri|верно|صحيحة
-rep_skills|Result by skill|Ko‘nikma bo‘yicha natija|По навыкам|حسب المهارة
-rep_conf|Confidence check|Ishonch tahlili|Анализ уверенности|تحليل الثقة
-cal_ss|Sure & right|Ishongan va to‘g‘ri|Уверен и верно|متأكد وصحيح
-cal_sw|Sure & wrong|Ishongan, lekin xato|Уверен, но ошибка|متأكد وخطأ
-cal_us|Unsure & right|Ishonmagan, lekin to‘g‘ri|Не уверен, но верно|غير متأكد وصحيح
-cal_uw|Unsure & wrong|Ishonmagan va xato|Не уверен и ошибка|غير متأكد وخطأ
-cal_ss_m|solid knowledge|mustahkam bilim|прочные знания|معرفة راسخة
-cal_sw_m|misconceptions: fix first|noto‘g‘ri tushuncha: birinchi tuzating|заблуждения: исправить в первую очередь|مفاهيم خاطئة: أصلحها أولًا
-cal_us_m|fragile: review again|mo‘rt bilim: yana takrorlang|хрупкие знания: повторить|معرفة هشة: راجعها
-cal_uw_m|gaps: reread the rule|bo‘shliq: qoidani qayta o‘qing|пробелы: перечитать правило|فجوات: أعد قراءة القاعدة
-strengths|Strengths|Kuchli tomonlar|Сильные стороны|نقاط القوة
-weaknesses|To work on|Ustida ishlash kerak|Над чем работать|ما يحتاج عملًا
-none_weak|No weak rules found.|Zaif qoidalar topilmadi.|Слабых правил нет.|لا قواعد ضعيفة.
-rep_mistakes|Mistakes with the correct answer|Xatolar va to‘g‘ri javob|Ошибки и верные ответы|الأخطاء مع الإجابة الصحيحة
-your_ans|Answer|Javob|Ответ|الإجابة
-correct_ans|Correct|To‘g‘risi|Верно|الصحيح
-no_answer|no answer|javob yo‘q|нет ответа|بلا إجابة
-no_mistakes|No mistakes. Excellent!|Xato yo‘q. A’lo!|Ошибок нет. Отлично!|لا أخطاء. ممتاز!
-recommend|Recommendation|Tavsiya|Рекомендация|التوصية
-rec_pass|Topic mastered. Keep it fresh in the Review section.|Mavzu o‘zlashtirildi. Takrorlash bo‘limida yangilab turing.|Тема освоена. Поддерживайте в разделе «Повторение».|أُتقن الموضوع؛ حافظ عليه في المراجعة.
-rec_pass_weak|Passed. Reread the rules listed under "To work on" before the next lesson.|O‘tdi. Keyingi darsgacha «Ustida ishlash kerak» qoidalarini qayta o‘qing.|Сдано. Перечитайте правила из списка «Над чем работать».|ناجح. أعد قراءة القواعد المذكورة قبل الدرس القادم.
-rec_fail|Reread the weak rules, redo practice mistakes, then retake the test.|Zaif qoidalarni qayta o‘qing, mashq xatolarini qayta ishlang, so‘ng testni qayta topshiring.|Перечитайте слабые правила, исправьте ошибки и пересдайте тест.|أعد قراءة القواعد الضعيفة وأصلح أخطاءك ثم أعد الاختبار.
-teacher_comment|Teacher's comment|O‘qituvchi izohi|Комментарий учителя|تعليق المعلم
+rep_skills|Result by question type|Savol turlari bo‘yicha natija|Результат по типам вопросов|النتيجة حسب نوع السؤال
+rep_conf|Was the student sure?|Javobiga qanchalik ishongan|Насколько уверенно отвечал|مدى تأكده من الإجابات
+cal_ss|Sure and correct|Ishongan, javobi to‘g‘ri|Уверен, верно|متأكد وإجابته صحيحة
+cal_sw|Sure but wrong|Ishongan, javobi xato|Уверен, но ошибся|متأكد وإجابته خاطئة
+cal_us|Not sure but correct|Ikkilangan, javobi to‘g‘ri|Сомневался, но верно|متردد وإجابته صحيحة
+cal_uw|Not sure and wrong|Ikkilangan, javobi xato|Сомневался и ошибся|متردد وإجابته خاطئة
+cal_ss_m|You know this well|Buni yaxshi bilasiz|Это вы знаете хорошо|تعرف هذا جيدًا
+cal_sw_m|Fix these first|Avval shularni tuzating|Исправьте это первым|ابدأ بتصحيح هذه
+cal_us_m|Repeat once more|Yana bir marta takrorlang|Повторите ещё раз|راجعها مرة أخرى
+cal_uw_m|Read the rule again|Qoidani qayta o‘qing|Перечитайте правило|أعد قراءة القاعدة
+strengths|You know well|Yaxshi bilasiz|Знаете хорошо|تعرفه جيدًا
+weaknesses|Needs more work|Ustida ishlash kerak|Над чем поработать|يحتاج إلى مزيد من العمل
+none_weak|No weak topics for now.|Hozircha qiynalayotgan joyingiz yo‘q.|Слабых мест пока нет.|لا توجد نقاط ضعف حاليًا.
+rep_mistakes|Mistakes and correct answers|Xatolar va to‘g‘ri javoblar|Ошибки и правильные ответы|الأخطاء والإجابات الصحيحة
+your_ans|Student's answer|O‘quvchining javobi|Ответ студента|إجابة الطالب
+correct_ans|Correct answer|To‘g‘ri javob|Правильный ответ|الإجابة الصحيحة
+no_answer|not answered|javob bermagan|нет ответа|لم يُجب
+no_mistakes|No mistakes. Excellent!|Birorta ham xato yo‘q. Ajoyib!|Ни одной ошибки. Отлично!|بلا أخطاء. ممتاز!
+recommend|What to do next|Keyin nima qilish kerak|Что делать дальше|الخطوة التالية
+rec_pass|The topic is learned well. Repeat it from time to time.|Mavzu yaxshi o‘zlashtirilgan. Vaqti-vaqti bilan takrorlab turing.|Тема усвоена хорошо. Время от времени повторяйте.|أتقنت الموضوع. راجعه من حين لآخر.
+rec_pass_weak|Passed. Before the next lesson, read the rules listed under "Needs more work" again.|O‘tdi. Keyingi darsgacha «Ustida ishlash kerak» bo‘limidagi qoidalarni qayta o‘qing.|Сдано. До следующего урока перечитайте правила из раздела «Над чем поработать».|ناجح. أعد قراءة القواعد التي تحتاج إلى عمل قبل الدرس القادم.
+rec_fail|Read the weak rules again, practise your mistakes, then take the test again.|Qiynalgan qoidalaringizni qayta o‘qing, xatolar ustida ishlang, so‘ng testni qayta topshiring.|Перечитайте трудные правила, поработайте над ошибками и пройдите тест ещё раз.|أعد قراءة القواعد الصعبة وتدرّب على أخطائك ثم أعد الاختبار.
+teacher_comment|Teacher's comment|O‘qituvchining izohi|Комментарий преподавателя|تعليق المعلم
 teacher_sign|Teacher's signature|O‘qituvchi imzosi|Подпись учителя|توقيع المعلم
-rep_foot|Generated by the CPSS homework app. Rules cited from AAOIFI Shari'ah Standards and the CPSS study text. Not a fatwa.|CPSS uy vazifasi ilovasida yaratildi. Qoidalar AAOIFI standartlari va CPSS o‘quv matnidan. Fatvo emas.|Создано приложением CPSS. Правила из стандартов AAOIFI и учебника CPSS. Не является фетвой.|أُنشئ بتطبيق واجبات CPSS. القواعد من معايير أيوفي ومقرر CPSS، وليس فتوى.
+rep_foot|Based on the AAOIFI standards and the CPSS study text. This is not a fatwa.|AAOIFI standartlari va CPSS o‘quv qo‘llanmasi asosida tuzilgan. Fatvo hisoblanmaydi.|Составлено по стандартам AAOIFI и учебнику CPSS. Не является фетвой.|أُعدّ وفق معايير أيوفي وكتاب CPSS، ولا يُعدّ فتوى.
 not_found|Not found|Topilmadi|Не найдено|غير موجود
-rv_t|Spaced review|Oraliqli takrorlash|Интервальное повторение|المراجعة المتباعدة
-rv_p|Every mistake returns here: today, then after 1, 3, 7 and 14 days.|Har bir xato shu yerga qaytadi: bugun, so‘ng 1, 3, 7 va 14 kundan keyin.|Каждая ошибка возвращается: сегодня, затем через 1, 3, 7 и 14 дней.|كل خطأ يعود هنا: اليوم ثم بعد 1 و3 و7 و14 يومًا.
-rv_due|due now|hozir|сейчас|مستحقة الآن
-rv_total|{n} in the notebook|daftarda {n} ta|в тетради {n}|{n} في الدفتر
-rv_start|Start review|Takrorlashni boshlash|Начать|ابدأ المراجعة
-rv_none|All caught up for today.|Bugungi takrorlash tugadi.|На сегодня всё.|أنهيت مراجعة اليوم.
-rv_done|Review done|Takrorlash tugadi|Повторение завершено|انتهت المراجعة
-rv_done_p|{n} questions reviewed.|{n} ta savol takrorlandi.|Повторено вопросов: {n}.|روجع {n} سؤالًا.
-notebook|Error notebook|Xatolar daftari|Тетрадь ошибок|دفتر الأخطاء
-box|Box|Quti|Ячейка|المستوى
-due_now|due now|hozir|сейчас|الآن
-due_in|in {n} d|{n} kundan so‘ng|через {n} д|بعد {n} يوم
+rv_t|Work on mistakes|Xatolar ustida ishlash|Работа над ошибками|مراجعة الأخطاء
+rv_p|Questions you got wrong come back after 1, 3, 7 and 14 days, so you remember them for the exam.|Xato qilgan savollaringiz 1, 3, 7 va 14 kundan keyin qayta so‘raladi. Shunda imtihongacha esda qoladi.|Вопросы с ошибками возвращаются через 1, 3, 7 и 14 дней, чтобы вы помнили их на экзамене.|تعود الأسئلة التي أخطأت فيها بعد 1 و3 و7 و14 يومًا لتتذكرها في الاختبار.
+rv_due|for today|bugun uchun|на сегодня|لليوم
+rv_total|{n} in total|jami {n} ta|всего {n}|المجموع {n}
+rv_start|Start|Boshlash|Начать|ابدأ
+rv_none|Nothing to repeat today. Well done!|Bugun takrorlanadigan savol yo‘q. Barakalla!|На сегодня повторять нечего. Отлично!|لا شيء للمراجعة اليوم. أحسنت!
+rv_done|Finished!|Tugatdingiz!|Готово!|انتهيت!
+rv_done_p|You answered {n} questions.|{n} ta savolga javob berdingiz.|Вы ответили на вопросы: {n}.|أجبت عن {n} أسئلة.
+notebook|My mistakes|Xatolarim|Мои ошибки|أخطائي
+box|Level|Bosqich|Уровень|المستوى
+due_now|today|bugun|сегодня|اليوم
+due_in|in {n} days|{n} kundan keyin|через {n} дн.|بعد {n} أيام
 st_empty|No data yet: start a topic, or load sample progress in Settings.|Hali ma’lumot yo‘q: mavzuni boshlang yoki Sozlamalarda namunaviy natijani yuklang.|Данных пока нет: начните тему или загрузите пример в настройках.|لا بيانات بعد: ابدأ موضوعًا أو حمّل بيانات تجريبية.
-week_time|this week|shu hafta|за неделю|هذا الأسبوع
-accuracy|Accuracy|Aniqlik|Точность|الدقة
-st_week|Study time, last 7 days|O‘qish vaqti, so‘nggi 7 kun|Время занятий, 7 дней|وقت الدراسة، آخر 7 أيام
-st_week_p|Minutes of active study. Idle or hidden time is not counted. Daily goal: {g} min.|Faol o‘qish daqiqalari. Faolsiz yoki yopiq vaqt hisoblanmaydi. Kunlik maqsad: {g} daq.|Минуты активной учёбы; простой не считается. Цель: {g} мин.|دقائق الدراسة الفعلية، ولا يُحسب الخمول. الهدف: {g} دقيقة.
+week_time|studied in 7 days|so‘nggi 7 kunda o‘qidingiz|учёбы за 7 дней|دراسة خلال 7 أيام
+accuracy|Correct answers|To‘g‘ri javoblar|Верных ответов|الإجابات الصحيحة
+st_week|Study time in the last 7 days|So‘nggi 7 kundagi o‘qish vaqti|Время учёбы за 7 дней|وقت الدراسة في آخر 7 أيام
+st_week_p|In minutes. Only the time you really study is counted. Daily goal: {g} minutes.|Daqiqalarda. Faqat haqiqatda o‘qigan vaqtingiz hisoblanadi. Kunlik maqsad: {g} daqiqa.|В минутах. Считается только реальное время учёбы. Цель на день: {g} минут.|بالدقائق، ويُحتسب وقت الدراسة الفعلي فقط. الهدف اليومي: {g} دقيقة.
 goal|Goal|Maqsad|Цель|الهدف
-st_topics|Mastery by standard|Standartlar bo‘yicha o‘zlashtirish|Освоение по стандартам|الإتقان حسب المعيار
-best_test|best test|eng yaxshi test|лучший тест|أفضل اختبار
-st_skills|Accuracy by question type|Savol turi bo‘yicha aniqlik|Точность по типам вопросов|الدقة حسب نوع السؤال
-st_skills_p|Shows whether you lose marks on definitions, rulings, cases, numbers or NOT-questions.|Ball ta’rif, hukm, holat, hisob yoki «EMAS» savollarida yo‘qotilayotganini ko‘rsatadi.|Где теряются баллы: определения, правила, кейсы, расчёты или «НЕ».|أين تفقد الدرجات: التعريفات أم الأحكام أم الحالات أم الحساب أم النفي.
-st_conf|Confidence map|Ishonch xaritasi|Карта уверенности|خريطة الثقة
-st_conf_p|Your "sure / not sure" choices compared with the result.|«Ishonchim komil / yo‘q» tanlovlaringiz natija bilan solishtirilgan.|Ваш выбор «уверен / не уверен» в сравнении с результатом.|اختياراتك «متأكد / غير متأكد» مقارنة بالنتيجة.
-need_more|Answer more questions to see this.|Buni ko‘rish uchun ko‘proq savolga javob bering.|Ответьте на больше вопросов.|أجب عن أسئلة أكثر.
-reread|reread|qayta o‘qish|перечитать|أعد القراءة
-next_step|Recommended next step|Tavsiya etilgan keyingi qadam|Следующий шаг|الخطوة التالية
-adv_review|Clear {n} review questions first: it takes 5 minutes.|Avval {n} ta takrorlash savolini yeching: 5 daqiqa.|Сначала {n} вопросов повторения: 5 минут.|ابدأ بـ{n} أسئلة مراجعة: 5 دقائق.
-adv_all|All topics complete. Keep reviewing and try a full mock.|Barcha mavzular bajarildi. Takrorlashda davom eting.|Все темы пройдены. Продолжайте повторение.|اكتملت المواضيع. واصل المراجعة.
-adv_learn|Go through the key rules of {c}.|{c} asosiy qoidalarini o‘rganing.|Изучите правила {c}.|راجع قواعد {c}.
-adv_practice|Finish the practice questions of {c}.|{c} mashq savollarini tugating.|Завершите практику по {c}.|أكمل تدريب {c}.
-adv_test|Take the {c} test (pass mark {p}%).|{c} testini topshiring (o‘tish bali {p}%).|Сдайте тест {c} (порог {p}%).|أدِّ اختبار {c} (النجاح {p}%).
-lb_note|Weekly points reward effort and accuracy, and reset every Monday. "Around me" shows the top 3 and your neighbours.|Haftalik ball mehnat va aniqlik uchun beriladi, har dushanba yangilanadi. «Atrofimda» — top-3 va qo‘shnilaringiz.|Недельные баллы — за усилия и точность, обнуляются по понедельникам. «Рядом со мной» — топ-3 и соседи.|النقاط الأسبوعية للجهد والدقة وتتجدد كل إثنين.
+st_topics|Progress by topic|Mavzular bo‘yicha natija|Результат по темам|التقدم حسب الموضوع
+best_test|best test|eng yaxshi test natijasi|лучший тест|أفضل نتيجة
+st_skills|Which questions are harder for you|Qaysi savollarda qiynalasiz|Какие вопросы даются труднее|أي الأسئلة أصعب عليك
+st_skills_p|Share of correct answers by question type.|Savol turlari bo‘yicha to‘g‘ri javoblar ulushi.|Доля верных ответов по типам вопросов.|نسبة الإجابات الصحيحة حسب نوع السؤال.
+st_conf|When you are sure and when you are not|Qachon ishonasiz, qachon ikkilanasiz|Когда вы уверены, а когда нет|متى تكون متأكدًا ومتى تتردد
+st_conf_p|Number of answers in each case.|Har bir holatdagi javoblar soni.|Число ответов в каждом случае.|عدد الإجابات في كل حالة.
+need_more|Not enough answers yet to show this.|Buni ko‘rsatish uchun javoblar hali kam.|Пока мало ответов, чтобы это показать.|لا تكفي الإجابات بعد لعرض ذلك.
+reread|read again|qayta o‘qish|перечитать|أعد القراءة
+next_step|Advice for you|Sizga maslahat|Совет для вас|نصيحة لك
+adv_review|Start with your {n} mistakes. It takes about 5 minutes.|Avval {n} ta xato ustida ishlang. 5 daqiqacha vaqt oladi.|Начните с ваших ошибок ({n}). Это займёт около 5 минут.|ابدأ بمراجعة أخطائك ({n}). يستغرق ذلك نحو 5 دقائق.
+adv_all|All topics are done. Keep repeating before the exam.|Barcha mavzular tugadi. Imtihongacha takrorlab turing.|Все темы пройдены. Повторяйте до экзамена.|أنهيت كل المواضيع. واصل المراجعة حتى الاختبار.
+adv_learn|Read the main rules of {c}.|{c} bo‘yicha asosiy qoidalarni o‘qib chiqing.|Прочитайте главные правила {c}.|اقرأ أهم قواعد {c}.
+adv_practice|Finish the practice for {c}.|{c} bo‘yicha mashqni oxiriga yetkazing.|Завершите практику по {c}.|أكمل تدريب {c}.
+adv_test|Take the {c} test.|{c} testini topshiring.|Пройдите тест {c}.|أدِّ اختبار {c}.
+lb_note|You get points for studying and for correct answers. Points start from zero every Monday.|Ball o‘qigan vaqtingiz va to‘g‘ri javoblaringiz uchun beriladi. Har dushanba hisob noldan boshlanadi.|Баллы даются за учёбу и верные ответы. Каждый понедельник счёт начинается с нуля.|تحصل على نقاط مقابل الدراسة والإجابات الصحيحة، ويبدأ العد من الصفر كل يوم إثنين.
 lb_week|This week|Shu hafta|Неделя|الأسبوع
-lb_all|All time|Umumiy|Всё время|الكل
+lb_all|All time|Boshidan beri|За всё время|منذ البداية
 lb_xp|Points|Ball|Баллы|النقاط
 lb_min|Study time|Vaqt|Время|الوقت
-lb_acc|Accuracy|Aniqlik|Точность|الدقة
-lb_near|Around me|Atrofimda|Рядом|حولي
-lb_full|Full list|To‘liq|Весь список|الكل
-lb_demo|Classmates are demo data; online they will be live.|Guruhdoshlar — demo ma’lumot; onlayn versiyada jonli bo‘ladi.|Одногруппники — демо; онлайн будут реальные.|الزملاء بيانات تجريبية.
+lb_acc|Correct answers|To‘g‘ri javoblar|Верные ответы|الإجابات الصحيحة
+lb_near|Near me|Menga yaqinlar|Рядом со мной|القريبون مني
+lb_full|Whole group|Butun guruh|Вся группа|كل المجموعة
+lb_demo|The other students are demo data.|Boshqa o‘quvchilar namuna sifatida kiritilgan.|Остальные студенты добавлены для примера.|بقية الطلاب أمثلة تجريبية.
 xp|pts|ball|балл|نقطة
 you|you|siz|вы|أنت
 about_t|About this demo|Demo haqida|О демо|عن العرض
 about_p|5 standards from the course: Riba, SS 31, SS 25, SS 1, SS 8. Content is taken from the AAOIFI standards, the CPSS study text, the teacher's presentations and quizzes, and the AAOIFI mock.|Kursdan 5 ta mavzu: Ribo, SS 31, SS 25, SS 1, SS 8. Mazmun AAOIFI standartlari, CPSS o‘quv matni, o‘qituvchi taqdimotlari va testlari hamda AAOIFI mockidan olingan.|5 тем курса: Риба, SS 31, SS 25, SS 1, SS 8. Материал — стандарты AAOIFI, учебник CPSS, презентации и тесты учителя, пробник AAOIFI.|خمسة مواضيع: الربا والمعايير 31 و25 و1 و8، من معايير أيوفي ومقرر CPSS وعروض المعلم ونموذج أيوفي.
 about_src|Each question shows its source and the clause.|Har bir savolda manba va band ko‘rsatilgan.|У каждого вопроса указан источник и пункт.|لكل سؤال مصدره والبند.
-search|Search terms|Atamalarni qidirish|Поиск терминов|بحث
-terms|terms|atama|терминов|مصطلح
+search|Search for a term|Atamani qidiring|Найти термин|ابحث عن مصطلح
+terms|terms|ta atama|терминов|مصطلحًا
 tc_note|Demo of the teacher's view. Later it becomes a separate online login.|O‘qituvchi ko‘rinishi demosi. Keyin alohida onlayn kirish bo‘ladi.|Демо вида учителя; позже — отдельный вход онлайн.|عرض تجريبي للوحة المعلم.
 tc_inbox|Reports received|Kelgan hisobotlar|Полученные отчёты|التقارير الواردة
 tc_empty|No reports yet.|Hisobot yo‘q.|Отчётов нет.|لا تقارير.
 mark_rev|Mark reviewed|Ko‘rildi deb belgilash|Отметить|تحديد كمراجع
 tc_class|Class homework status|Guruh uy vazifasi holati|Статус группы|حالة واجبات الفصل
 tc_legend|✓ completed · ● in progress · ! overdue · – not started|✓ bajarildi · ● jarayonda · ! muddati o‘tgan · – boshlanmagan|✓ выполнено · ● в процессе · ! просрочено · – не начато|✓ مكتمل · ● جارٍ · ! متأخر · – لم يبدأ
-tc_next|Next lesson|Keyingi dars|След. урок|الدرس التالي
-tc_adm|Admitted|Ruxsat|Допущен|مسموح
-tc_notyet|Not yet|Hali yo‘q|Нет|ليس بعد
+tc_next|Next lesson|Keyingi darsga|К след. уроку|للدرس القادم
+tc_adm|Ready|Tayyor|Готов|جاهز
+tc_notyet|Not ready|Tayyor emas|Не готов|غير جاهز
 tc_avg|Class average test score|Guruh o‘rtacha test natijasi|Средний балл группы|متوسط الفصل
 tc_focus|focus in class|darsda e’tibor bering|уделить внимание|ركّز عليه
 tc_setup|Course setup|Kurs sozlamalari|Настройки курса|إعداد الدورة
 tc_provider|Course name on reports|Hisobotdagi kurs nomi|Название курса в отчётах|اسم الدورة في التقارير
-tc_video|Lesson video link|Dars video havolasi|Ссылка на видео|رابط الفيديو
-tc_due|Due date|Muddat|Срок|الموعد
+tc_video|Link to the lesson video|Dars videosi havolasi|Ссылка на видео урока|رابط فيديو الدرس
+tc_due|Homework due date|Vazifa topshirish muddati|Срок сдачи задания|موعد تسليم الواجب
 tc_saved|Changes save automatically.|O‘zgarishlar avtomatik saqlanadi.|Сохраняется автоматически.|يُحفظ تلقائيًا.
-saved|Saved|Saqlandi|Сохранено|حُفظ
-q_lang|Question language|Savol tili|Язык вопросов|لغة الأسئلة
-q_exam|English, as in the exam (+ translation)|Ingliz tilida, imtihondagidek (+ tarjima)|Английский, как на экзамене (+ перевод)|الإنجليزية كالاختبار (+ ترجمة)
-q_mine|My language|O‘z tilimda|Мой язык|لغتي
-q_lang_p|CPSS is taken in English or Arabic, so practising in the exam language helps.|CPSS ingliz yoki arab tilida topshiriladi, shuning uchun imtihon tilida mashq qilish foydali.|CPSS сдаётся на английском или арабском — тренируйтесь на языке экзамена.|يُعقد CPSS بالإنجليزية أو العربية فتدرّب بلغة الاختبار.
-theme|Theme|Mavzu ranglari|Тема|السمة
-th_light|Light|Yorug‘|Светлая|فاتح
-th_warm|Warm (eye-friendly)|Iliq (ko‘zga qulay)|Тёплая|دافئ
-th_dark|Dark|Tungi|Тёмная|داكن
-text_size|Text size|Matn o‘lchami|Размер текста|حجم الخط
-daily_goal|Daily goal|Kunlik maqsad|Цель на день|الهدف اليومي
+saved|Saved|Saqlandi|Сохранено|تم الحفظ
+q_lang|Language of the questions|Savollar qaysi tilda|Язык вопросов|لغة الأسئلة
+q_exam|English, with translation|Inglizcha, tarjimasi bilan|Английский с переводом|الإنجليزية مع الترجمة
+q_mine|My language|Mening tilimda|На моём языке|بلغتي
+q_lang_p|The CPSS exam is in English or Arabic, so it helps to practise in English.|CPSS imtihoni ingliz yoki arab tilida bo‘ladi, shuning uchun inglizcha mashq qilgan foydali.|Экзамен CPSS проходит на английском или арабском, поэтому полезно тренироваться на английском.|اختبار CPSS بالإنجليزية أو العربية، لذلك يفيدك التدرب بالإنجليزية.
+theme|Colours|Ranglar|Цвета|الألوان
+th_light|Light|Yorug‘|Светлые|فاتح
+th_warm|Warm, easy on the eyes|Iliq, ko‘zni toliqtirmaydi|Тёплые, не утомляют глаза|دافئ ومريح للعين
+th_dark|Dark|To‘q|Тёмные|داكن
+text_size|Text size|Harflar o‘lchami|Размер букв|حجم الخط
+daily_goal|How long I want to study each day|Kuniga qancha o‘qimoqchiman|Сколько заниматься в день|كم أريد أن أدرس يوميًا
 data|Progress data|Natija ma’lumotlari|Данные|البيانات
 data_p|Stored on this device. Export to move it to another phone.|Shu qurilmada saqlanadi. Boshqa telefonga o‘tkazish uchun eksport qiling.|Хранится на устройстве. Экспортируйте для переноса.|محفوظة على الجهاز؛ صدّرها للنقل.
 export|Export|Eksport|Экспорт|تصدير
 import|Import|Import|Импорт|استيراد
 imported|Progress imported|Natija import qilindi|Импортировано|تم الاستيراد
 import_err|This file is not a progress file|Bu fayl natija fayli emas|Это не файл прогресса|ليس ملف تقدم
-reset|Reset progress|Natijani tozalash|Сбросить|إعادة الضبط
+reset|Restore the demo|Demoni boshlang‘ich holatga qaytarish|Вернуть демо в начальное состояние|إعادة العرض إلى البداية
 reset_confirm|Delete all progress on this device?|Shu qurilmadagi barcha natija o‘chirilsinmi?|Удалить весь прогресс?|حذف كل التقدم؟
 done|Done|Tayyor|Готово|تم
 yes|Yes|Ha|Да|نعم
@@ -1144,11 +1168,11 @@ v_nocond|No condition|Shartsiz|Без условия|بلا شرط
 v_cond|With condition|Shart bilan|С условием|مع شرط
 v_f1|Independent contracts: allowed|Mustaqil shartnomalar: joiz|Независимые договоры: допустимо|عقود مستقلة: جائز
 v_f3|Planned set (Murabahah, IMBT): allowed|Rejalangan to‘plam (murobaha, IMBT): joiz|Запланированный набор: допустимо|منظومة مخططة: جائز
-v_f2|Allowed unless a red line is crossed|Qizil chiziq buzilmasa, joiz|Допустимо без красных линий|جائز ما لم يخالف الضوابط
+v_f2|Allowed if no ban is broken|Taqiqlar buzilmasa, joiz|Допустимо, если запреты не нарушены|جائز ما لم يخالف الضوابط
 v_f2b|Muwata'ah written into the contract binds as a condition|Shartnomaga yozilgan muvato‘ah shart kabi majburiy|Муватаа в договоре обязывает как условие|المواطأة المنصوصة ملزمة كالشرط
-v_redlines|Four red lines (SS 25 §4)|To‘rt qizil chiziq (SS 25 §4)|Четыре красные линии|الضوابط الأربعة
+v_redlines|Four bans (SS 25 §4)|To‘rtta taqiq (SS 25 §4)|Четыре запрета (SS 25 §4)|أربعة ضوابط (المعيار 25 §4)
 v_rl1|Sale + loan|Savdo + qarz|Продажа + заём|بيع وسلف
-v_rl1e|expressly banned|aniq taqiqlangan|прямо запрещено|منهي عنه
+v_rl1e|clearly forbidden|ochiq taqiqlangan|прямо запрещено|منهي عنه صراحةً
 v_rl2|Trick for Riba|Ribo hiylasi|Уловка для рибы|حيلة ربوية
 v_rl2e|'Inah, Riba al-Fadl|iyna, ribo al-fadl|‘ина, риба аль-фадль|العينة، ربا الفضل
 v_rl3|Excuse for Riba|Riboga bahona|Предлог для рибы|ذريعة ربوية
@@ -1156,7 +1180,7 @@ v_rl3e|loan + gift or free housing|qarz + hadya yoki bepul uy|заём + под�
 v_rl4|Contradiction|Ziddiyat|Противоречие|التضاد
 v_rl4e|gift + sale; Mudarabah + loan|hadya + savdo; mudoraba + qarz|дарение + продажа|هبة وبيع
 v_s1|Offer & acceptance|Ijob va qabul|Оферта и акцепт|الإيجاب والقبول
-v_s2|Both sides possess (actual or constructive)|Ikkala taraf qabz qiladi|Обе стороны получают|تقابض الطرفين
+v_s2|Both sides receive the money|Ikkala taraf pulini qabul qilib oladi|Обе стороны получают деньги|يقبض الطرفان
 v_s3|Then the parties part|So‘ng taraflar ajraladi|Затем расходятся|ثم التفرق
 v_p1|Unilateral binding promise|Bir taraflama majburiy va’da|Одностороннее обещание|وعد ملزم من طرف
 v_p1e|allowed (2/9/1)|joiz (2/9/1)|допустимо|جائز
@@ -1164,7 +1188,7 @@ v_p2|Bilateral binding promise|Ikki taraflama majburiy va’da|Двусторо�
 v_p2e|forbidden, even for hedging|taqiqlangan, himoya uchun ham|запрещено|محرمة ولو للتحوط
 v_p3|Forward / futures|Forvard / fyuchers|Форвард / фьючерс|العقود الآجلة
 v_p3e|forbidden (2/2–2/3)|taqiqlangan (2/2–2/3)|запрещено|محرمة
-v_partial|Partial possession calculator (2/6/2)|Qisman qabz kalkulyatori (2/6/2)|Калькулятор частичного владения|حاسبة القبض الجزئي
+v_partial|If only part is handed over: calculator (2/6/2)|Faqat bir qismi topshirilsa: kalkulyator (2/6/2)|Если передана только часть: калькулятор (2/6/2)|إذا قُبض جزء فقط: حاسبة (2/6/2)
 v_agreeA|Agreed USD|Kelishilgan USD|Сумма USD|الدولار المتفق
 v_agreeB|Agreed EUR|Kelishilgan EUR|Сумма EUR|اليورو المتفق
 v_paidnow|USD handed over now|Hozir topshirilgan USD|USD передано сейчас|الدولار المسلّم الآن
@@ -1185,26 +1209,26 @@ v_m6e|no extra for delay; rebate if not stipulated|kechikish uchun ustama yo‘q
 v_risk_sup|Supplier's risk|Sotuvchi xatari|Риск поставщика|ضمان المورد
 v_risk_bank|Bank's risk|Bank xatari|Риск банка|ضمان المؤسسة
 v_risk_cli|Client's risk|Mijoz xatari|Риск клиента|ضمان العميل
-v_hjcalc|Hamish Jiddiyyah calculator (2/5/4)|Hamish jiddiyya kalkulyatori (2/5/4)|Калькулятор хамиш джиддийя|حاسبة هامش الجدية
-v_cost|Bank's cost|Bank tannarxi|Себестоимость|التكلفة
-v_resale|Resale to a third party|Uchinchi shaxsga sotildi|Перепродажа|البيع للغير
-v_deposit|Deposit (HJ)|Garov (HJ)|Депозит|الهامش
-v_markup|Planned mark-up|Rejadagi ustama|Плановая наценка|الربح المخطط
-v_damage|Actual damage|Haqiqiy zarar|Фактический ущерб|الضرر الفعلي
-v_keep|Bank keeps|Bank ushlaydi|Банк удерживает|تحتفظ المؤسسة
-v_refund|Refund to client|Mijozga qaytariladi|Возврат клиенту|يُرد للعميل
+v_hjcalc|How much of the deposit does the bank keep? (2/5/4)|Garov pulining qanchasi bankda qoladi? (2/5/4)|Сколько из задатка оставит банк? (2/5/4)|كم يحتفظ البنك من هامش الجدية؟ (2/5/4)
+v_cost|What the bank paid|Bank to‘lagan narx|Сколько заплатил банк|ما دفعه البنك
+v_resale|Sold to someone else for|Boshqa odamga sotilgan narx|Продано другому за|ثمن البيع لغيره
+v_deposit|Client's deposit (Hamish Jiddiyyah)|Mijoz garovi (hamish jiddiyya)|Задаток клиента (хамиш джиддийя)|هامش الجدية
+v_markup|Profit the bank planned|Bank rejalashtirgan foyda|Прибыль, на которую рассчитывал банк|الربح الذي خطط له البنك
+v_damage|Real loss|Haqiqiy zarar|Реальный убыток|الضرر الفعلي
+v_keep|The bank keeps|Bankda qoladi|Банк оставляет|يحتفظ البنك بـ
+v_refund|Returned to the client|Mijozga qaytariladi|Вернётся клиенту|يُرد إلى العميل
 v_extra|Bank may still claim|Bank qo‘shimcha talab qilishi mumkin|Банк может взыскать|يحق للمؤسسة المطالبة
-v_nomarkup|The lost mark-up ({m}) cannot be claimed|Boy berilgan ustama ({m}) talab qilinmaydi|Упущенную наценку ({m}) взыскать нельзя|لا يُطالب بالربح الفائت ({m})
+v_nomarkup|The planned profit ({m}) may not be claimed|Rejadagi foydani ({m}) talab qilib bo‘lmaydi|Запланированную прибыль ({m}) требовать нельзя|لا يجوز المطالبة بالربح المخطط ({m})
 app_student|Student app|O‘quvchi ilovasi|Приложение студента|تطبيق الطالب
-app_teacher|Teacher app · lecturer|O‘qituvchi ilovasi · ma’ruzachi|Приложение преподавателя · лектор|تطبيق المعلم · المحاضر
+app_teacher|Main teacher|Asosiy o‘qituvchi|Основной преподаватель|المعلم الرئيسي
 app_teach|Teacher app|O‘qituvchi ilovasi|Приложение преподавателя|تطبيق المعلم
-app_assistant|Teacher app · support teacher|O‘qituvchi ilovasi · yordamchi|Приложение преподавателя · ассистент|تطبيق المعلم · المعلم المساند
+app_assistant|Support teacher|Yordamchi o‘qituvchi|Ассистент преподавателя|المعلم المساعد
 app_admin|Administrator app|Administrator ilovasi|Приложение администратора|تطبيق الإدارة
 role_admin|Administrator|Administrator|Администратор|المدير
-lecturer|Lecturer|Ma’ruzachi|Лектор|المحاضر
-assistant|Support teacher|Yordamchi o‘qituvchi|Ассистент|المعلم المساند
-demo_acc|Demo accounts: tap to log in|Demo hisoblar: kirish uchun bosing|Демо-аккаунты: нажмите для входа|حسابات تجريبية: اضغط للدخول
-demo_only|In the full version this opens the live video room|To‘liq versiyada bu tugma jonli video darsni ochadi|В полной версии здесь откроется видеоурок|في النسخة الكاملة يفتح هذا غرفة الفيديو
+lecturer|Main teacher|Asosiy o‘qituvchi|Основной преподаватель|المعلم الرئيسي
+assistant|Support teacher|Yordamchi o‘qituvchi|Ассистент преподавателя|المعلم المساعد
+demo_acc|Demo accounts. Tap a name to log in.|Demo hisoblar. Kirish uchun ismni bosing.|Демо-аккаунты. Нажмите на имя, чтобы войти.|حسابات تجريبية. اضغط على الاسم للدخول.
+demo_only|This opens the live video lesson in the full version.|To‘liq versiyada bu yerda jonli video dars ochiladi.|В полной версии здесь откроется живой видеоурок.|يفتح هذا درس الفيديو المباشر في النسخة الكاملة.
 demo_data|Demo data|Namunaviy ma’lumot|Демо-данные|بيانات تجريبية
 today|Today|Bugun|Сегодня|اليوم
 tomorrow|Tomorrow|Ertaga|Завтра|غدًا
@@ -1215,8 +1239,8 @@ ago_h|{n} h ago|{n} soat oldin|{n} ч назад|قبل {n} س
 ago_d|{n} days ago|{n} kun oldin|{n} дн. назад|قبل {n} يوم
 som|so‘m|so‘m|сум|سوم
 mln|mln so‘m|mln so‘m|млн сум|مليون سوم
-notifications|Notifications|Bildirishnomalar|Уведомления|الإشعارات
-no_notes|Nothing new.|Yangilik yo‘q.|Ничего нового.|لا جديد.
+notifications|Messages|Xabarlar|Сообщения|الرسائل
+no_notes|No new messages.|Yangi xabar yo‘q.|Новых сообщений нет.|لا رسائل جديدة.
 cancel|Cancel|Bekor qilish|Отмена|إلغاء
 save|Save|Saqlash|Сохранить|حفظ
 send|Send|Yuborish|Отправить|إرسال
@@ -1228,298 +1252,340 @@ amount|Amount|Summa|Сумма|المبلغ
 lesson|Lesson|Dars|Урок|الدرس
 rule|Rule|Qoida|Правило|القاعدة
 nav_lessons|Lessons|Darslar|Уроки|الدروس
-nav_hw|Homework|Uy vazifasi|Задания|الواجبات
-nav_support|Support|Yordam|Поддержка|الدعم
+nav_hw|Homework|Uy vazifasi|Домашнее задание|الواجبات
+nav_support|Extra lesson|Qo‘shimcha dars|Доп. занятие|درس إضافي
 nav_pay|Payments|To‘lovlar|Оплата|المدفوعات
 nav_today|Today|Bugun|Сегодня|اليوم
 nav_groups|Groups|Guruhlar|Группы|المجموعات
-nav_check|Check homework|Vazifani tekshirish|Проверка|تصحيح الواجب
+nav_check|Homework|Uy vazifalari|Задания|الواجبات
 nav_q|Questions|Savollar|Вопросы|الأسئلة
-nav_sessions|Sessions|Uchrashuvlar|Встречи|الجلسات
-nav_hours|My hours|Ish vaqtim|Моё время|مواعيدي
+nav_sessions|Extra lessons|Qo‘shimcha darslar|Доп. занятия|الدروس الإضافية
+nav_hours|My free time|Bo‘sh vaqtim|Свободное время|أوقاتي المتاحة
 nav_students|Students|O‘quvchilar|Студенты|الطلاب
-nav_over|Overview|Umumiy|Обзор|نظرة عامة
-nav_people|People|Odamlar|Люди|الأشخاص
-nav_supq|Support quality|Yordam sifati|Качество поддержки|جودة الدعم
-nav_content|Course content|Kurs mazmuni|Содержание курса|محتوى الدورة
-nav_month|Report|Hisobot|Отчёт|التقرير
-week_time|last 7 days|so‘nggi 7 kun|за 7 дней|آخر 7 أيام
-step_support|Support|Yordam|Поддержка|الدعم
+nav_over|Overview|Umumiy holat|Обзор|نظرة عامة
+nav_people|People|O‘quvchi va ustozlar|Люди|الأشخاص
+nav_supq|Extra lessons|Qo‘shimcha darslar|Доп. занятия|الدروس الإضافية
+nav_content|Course content|Kurs mazmuni|Материалы курса|محتوى الدورة
+nav_month|Monthly report|Oylik hisobot|Отчёт за месяц|التقرير الشهري
+step_support|Extra lessons|Qo‘shimcha dars|Доп. занятия|دروس إضافية
 next_lesson|Next lesson|Keyingi dars|Следующий урок|الدرس القادم
-open_lesson|Open lesson|Darsni ochish|Открыть урок|فتح الدرس
-admitted|Admitted|Ruxsat bor|Допуск есть|مسموح
-need_hw|Finish {c} first|Avval {c} vazifasini tugating|Сначала завершите {c}|أكمل {c} أولًا
-announcement|Announcement|E’lon|Объявление|إعلان
-support_s|Support session|Yordamchi bilan uchrashuv|Встреча с ассистентом|جلسة دعم
-book_s|Book a session|Uchrashuv belgilash|Записаться|حجز جلسة
-book_now|Book|Band qilish|Записаться|احجز
-book_help|Get help with this topic|Shu mavzuda yordam olish|Помощь по этой теме|مساعدة في هذا الموضوع
-sup_p|One-to-one practice for 20 or 30 minutes|20 yoki 30 daqiqalik yakka mashg‘ulot|Индивидуальная практика 20 или 30 минут|تدريب فردي لمدة 20 أو 30 دقيقة
-auto_sent|Report sent to {a} and {b}|Hisobot {a} va {b}ga yuborildi|Отчёт отправлен: {a} и {b}|أُرسل التقرير إلى {a} و{b}
-ref_t|{by} recommends a support session|{by} yordamchi bilan mashg‘ulotni tavsiya qildi|{by} рекомендует встречу с ассистентом|{by} يوصي بجلسة دعم
-join|Join|Qo‘shilish|Войти|انضمام
-cancel_s|Cancel session|Uchrashuvni bekor qilish|Отменить встречу|إلغاء الجلسة
-ast_note|Teacher's note|O‘qituvchi xulosasi|Заметка преподавателя|ملاحظة المعلم
-practised|Practised questions|Yechilgan savollar|Решено вопросов|أسئلة التدريب
-rate_q|Rate the session:|Uchrashuvni baholang:|Оцените встречу:|قيّم الجلسة:
-bk_booked|Booked|Band qilingan|Назначена|محجوزة
-bk_wait|Time passed|Vaqti o‘tdi|Время прошло|انتهى الوقت
-bk_done|Completed|O‘tkazildi|Проведена|اكتملت
-bk_cancelled|Cancelled|Bekor qilindi|Отменена|ملغاة
-bk_noshow|Missed|Kelmadi|Пропуск|لم يحضر
-bk_len|Length|Davomiyligi|Длительность|المدة
-bk_20|Good for one rule or a few mistakes.|Bitta qoida yoki bir nechta xato uchun yetarli.|Подходит для одного правила или нескольких ошибок.|تناسب قاعدة واحدة أو بضعة أخطاء.
-bk_30|Good for a whole topic or a failed test.|Butun mavzu yoki o‘tilmagan test uchun mos.|Подходит для целой темы или несданного теста.|تناسب موضوعًا كاملًا أو اختبارًا لم يُجتز.
-bk_day|Day and time|Kun va vaqt|День и время|اليوم والوقت
-n_free|{n} free|{n} bo‘sh|{n} своб.|{n} متاح
-no_free|No free time on this day. Choose another day.|Bu kunda bo‘sh vaqt yo‘q. Boshqa kunni tanlang.|В этот день нет свободного времени.|لا وقت متاح في هذا اليوم.
-bk_topic|What to practise|Nimani mashq qilamiz|Что разобрать|ماذا نتدرب
-bk_weak|Suggested from your mistakes:|Xatolaringiz asosida tavsiya:|По вашим ошибкам:|مقترح من أخطائك:
-bk_q|Your question (optional)|Savolingiz (ixtiyoriy)|Ваш вопрос (необязательно)|سؤالك (اختياري)
-bk_q_ph|What is not clear?|Nima tushunarsiz?|Что непонятно?|ما غير الواضح؟
-bk_confirm|Book {d}, {t} · {n} min|Band qilish: {d}, {t} · {n} daq|Записаться: {d}, {t} · {n} мин|احجز {d}، {t} · {n} د
+open_lesson|Open the lesson|Darsni ochish|Открыть урок|فتح الدرس
+admitted|Homework done, you can join|Vazifa bajarilgan, qatnashishingiz mumkin|Задание выполнено, можно присоединиться|الواجب مكتمل ويمكنك الحضور
+need_hw|First finish the {c} homework|Avval {c} vazifasini bajaring|Сначала выполните задание {c}|أكمل واجب {c} أولًا
+announcement|Message from the teacher|O‘qituvchidan xabar|Сообщение от преподавателя|رسالة من المعلم
+support_s|Extra lesson|Qo‘shimcha dars|Дополнительное занятие|درس إضافي
+book_s|Book an extra lesson|Qo‘shimcha darsga yozilish|Записаться на доп. занятие|احجز درسًا إضافيًا
+book_now|Book|Yozilish|Записаться|احجز
+book_help|Book an extra lesson on this topic|Shu mavzudan qo‘shimcha darsga yozilish|Записаться на доп. занятие по теме|احجز درسًا إضافيًا في هذا الموضوع
+sup_p|20 or 30 minutes one to one with your support teacher|Yordamchi o‘qituvchi bilan yakkama-yakka 20 yoki 30 daqiqa|20 или 30 минут один на один с ассистентом|20 أو 30 دقيقة على انفراد مع المعلم المساعد
+auto_sent|The result was sent to {a} and {b}.|Natija {a} va {b}ga yuborildi.|Результат отправлен: {a}, {b}.|أُرسلت النتيجة إلى {a} و{b}.
+ref_t|{by} advises you to take an extra lesson|{by} sizga qo‘shimcha dars olishni maslahat berdi|{by} советует взять дополнительное занятие|ينصحك {by} بحضور درس إضافي
+join|Join|Darsga kirish|Войти на урок|دخول الدرس
+cancel_s|Cancel the lesson|Darsni bekor qilish|Отменить занятие|إلغاء الدرس
+ast_note|From your teacher|O‘qituvchingizdan|От преподавателя|من معلمك
+practised|Questions solved|Yechilgan savollar|Решено вопросов|الأسئلة المحلولة
+rate_q|Did you like the lesson?|Dars yoqdimi?|Понравилось занятие?|هل أعجبك الدرس؟
+bk_booked|Booked|Yozilgansiz|Вы записаны|محجوز
+bk_wait|Time has passed|Vaqti o‘tdi|Время прошло|انتهى الوقت
+bk_done|Held|O‘tildi|Проведено|تم
+bk_cancelled|Cancelled|Bekor qilingan|Отменено|ملغى
+bk_noshow|Missed|Qatnashmadi|Не пришёл|لم يحضر
+bk_len|How long?|Dars qancha davom etsin?|Сколько минут?|كم مدة الدرس؟
+bk_20|Enough for one rule or a few mistakes.|Bitta qoida yoki bir nechta xato uchun yetarli.|Достаточно для одного правила или нескольких ошибок.|تكفي لقاعدة واحدة أو بضعة أخطاء.
+bk_30|Good for a whole topic.|Butun mavzuni ko‘rib chiqish uchun qulay.|Подходит, чтобы разобрать всю тему.|مناسبة لمراجعة موضوع كامل.
+bk_day|When is it convenient?|Qaysi vaqt sizga qulay?|Когда вам удобно?|ما الوقت المناسب لك؟
+n_free|{n} free|{n} ta bo‘sh|свободно: {n}|{n} متاح
+no_free|No free time on this day. Choose another day.|Bu kuni bo‘sh vaqt yo‘q. Boshqa kunni tanlang.|В этот день свободного времени нет. Выберите другой.|لا وقت متاح في هذا اليوم. اختر يومًا آخر.
+bk_topic|What do you need help with?|Qaysi mavzuda yordam kerak?|С какой темой помочь?|في أي موضوع تحتاج مساعدة؟
+bk_weak|You made mistakes in these rules. Choose one or pick a topic below.|Mana bu qoidalarda xato qilgansiz. Birini tanlang yoki pastdan mavzu oling.|В этих правилах были ошибки. Выберите одно или тему ниже.|أخطأت في هذه القواعد. اختر إحداها أو اختر موضوعًا أدناه.
+bk_q|Anything to tell the teacher? (optional)|O‘qituvchiga aytadigan gapingiz bormi? (ixtiyoriy)|Что передать преподавателю? (необязательно)|هل تريد إخبار المعلم بشيء؟ (اختياري)
+bk_q_ph|For example: I don't understand minor and excessive Gharar|Masalan: kichik va katta g‘arar farqini tushunmadim|Например: не понимаю разницу между малым и чрезмерным гараром|مثال: لا أفهم الفرق بين الغرر اليسير والفاحش
+bk_confirm|Book the lesson|Darsga yozilish|Записаться на занятие|تأكيد الحجز
 bk_pick|Choose a time|Vaqtni tanlang|Выберите время|اختر الوقت
-bk_rule|Free cancellation up to {h} hours before the start.|Boshlanishidan {h} soat oldingacha bepul bekor qilish mumkin.|Бесплатная отмена не позднее чем за {h} ч.|الإلغاء مجاني حتى {h} ساعة قبل البدء.
-bk_ok|Session booked|Uchrashuv belgilandi|Встреча назначена|تم الحجز
-bk_ok_p|Your teacher already sees your weak rules and question.|O‘qituvchi zaif qoidalaringiz va savolingizni ko‘rib turibdi.|Преподаватель уже видит ваши слабые правила и вопрос.|يرى معلمك الآن نقاط ضعفك وسؤالك.
-quota_left|{n} of {q} sessions left this week|bu hafta {q} tadan {n} ta uchrashuv qoldi|на этой неделе осталось {n} из {q}|بقي {n} من {q} هذا الأسبوع
-quota_out|You have used this week's sessions. Choose a day next week or ask a question.|Bu haftalik uchrashuvlar tugadi. Keyingi haftadan kun tanlang yoki savol yozing.|Встречи этой недели закончились. Выберите следующую неделю или задайте вопрос.|استنفدت جلسات هذا الأسبوع. اختر الأسبوع القادم أو اطرح سؤالًا.
-slot_gone|This time has just been taken|Bu vaqt hozirgina band bo‘ldi|Это время только что заняли|حُجز هذا الوقت للتو
-cancel_q|Cancel this session?|Uchrashuv bekor qilinsinmi?|Отменить встречу?|إلغاء هذه الجلسة؟
-cancel_free|The session returns to your weekly limit.|Uchrashuv haftalik limitingizga qaytadi.|Встреча вернётся в недельный лимит.|تعود الجلسة إلى رصيدك الأسبوعي.
-cancel_late|Less than {h} hours remain, so it counts as used.|{h} soatdan kam qoldi, shuning uchun ishlatilgan hisoblanadi.|Осталось менее {h} ч, встреча будет засчитана.|بقي أقل من {h} ساعة فتُحسب مستخدمة.
-keep_it|Keep it|Qoldirish|Оставить|إبقاء
-cancelled_ok|Session cancelled|Uchrashuv bekor qilindi|Встреча отменена|أُلغيت الجلسة
-past_s|Past sessions|O‘tgan uchrashuvlar|Прошедшие встречи|الجلسات السابقة
-no_past|No past sessions yet.|Hali uchrashuv bo‘lmagan.|Встреч пока не было.|لا جلسات سابقة.
-ask_t|Ask a question|Savol berish|Задать вопрос|اطرح سؤالًا
-ask_p|Written answer from your support teacher|Yordamchi o‘qituvchidan yozma javob|Письменный ответ ассистента|جواب مكتوب من المعلم المساند
+bk_rule|You can cancel free of charge up to {h} hours before the lesson.|Dars boshlanishidan {h} soat oldingacha bemalol bekor qilishingiz mumkin.|Отменить без последствий можно за {h} ч. до начала.|يمكنك الإلغاء مجانًا قبل الدرس بـ{h} ساعة.
+bk_ok|You are booked!|Darsga yozildingiz!|Вы записаны!|تم حجز الدرس!
+bk_ok_p|Your teacher can already see which rules were difficult for you.|O‘qituvchingiz qaysi qoidalarda qiynalganingizni ko‘rib turibdi.|Преподаватель уже видит, какие правила вам трудны.|يرى معلمك الآن القواعد التي صعبت عليك.
+quota_left|{n} of {q} extra lessons left this week|bu hafta {q} ta darsdan {n} tasi qoldi|на этой неделе осталось занятий: {n} из {q}|بقي لك {n} من {q} دروس هذا الأسبوع
+quota_out|You have used this week's extra lessons. Choose a day next week or write your question.|Bu haftalik qo‘shimcha darslaringiz tugagan. Keyingi haftadan kun tanlang yoki savolingizni yozib yuboring.|Занятия на эту неделю закончились. Выберите день на следующей неделе или напишите вопрос.|انتهت دروسك الإضافية لهذا الأسبوع. اختر يومًا من الأسبوع القادم أو اكتب سؤالك.
+slot_gone|Someone has just taken this time. Choose another.|Bu vaqtni hozirgina boshqa o‘quvchi oldi. Boshqasini tanlang.|Это время только что заняли. Выберите другое.|حجز شخص آخر هذا الوقت للتو. اختر وقتًا آخر.
+cancel_q|Cancel the extra lesson?|Qo‘shimcha dars bekor qilinsinmi?|Отменить дополнительное занятие?|هل تريد إلغاء الدرس الإضافي؟
+cancel_free|You can book another one this week.|Shu hafta boshqa vaqtga yozilishingiz mumkin.|Вы сможете записаться на другое время на этой неделе.|يمكنك حجز وقت آخر هذا الأسبوع.
+cancel_late|Less than {h} hours are left, so this lesson counts as used.|Darsga {h} soatdan kam qoldi, shuning uchun u o‘tilgan hisoblanadi.|Осталось меньше {h} ч., поэтому занятие будет засчитано.|بقي أقل من {h} ساعة، لذلك يُحتسب الدرس مستخدمًا.
+keep_it|No, keep it|Yo‘q, qolsin|Нет, оставить|لا، أبقِه
+cancelled_ok|The lesson is cancelled|Dars bekor qilindi|Занятие отменено|أُلغي الدرس
+past_s|Earlier extra lessons|Oldingi qo‘shimcha darslar|Прошлые доп. занятия|الدروس الإضافية السابقة
+no_past|No extra lessons yet.|Hali qo‘shimcha dars bo‘lmagan.|Дополнительных занятий ещё не было.|لا دروس إضافية حتى الآن.
+ask_t|Ask in writing|Savolni yozib yuborish|Задать вопрос письменно|اسأل كتابةً
+ask_p|No time for a lesson? Write your question and the support teacher will answer.|Darsga vaqtingiz yo‘qmi? Savolingizni yozing, yordamchi o‘qituvchi javob beradi.|Нет времени на занятие? Напишите вопрос, и ассистент ответит.|لا وقت لديك للدرس؟ اكتب سؤالك وسيجيبك المعلم المساعد.
 your_q|Your question|Savolingiz|Ваш вопрос|سؤالك
 my_qs|My questions|Savollarim|Мои вопросы|أسئلتي
 ask_ok|Sent to {n}|{n}ga yuborildi|Отправлено: {n}|أُرسل إلى {n}
-qa_done|Answered|Javob berilgan|Есть ответ|أُجيب
-qa_wait|Waiting|Kutilmoqda|Ожидает|بالانتظار
-in_room|In the room|Xonada|В комнате|في الغرفة
-wait_room|Waiting for the teacher to start|O‘qituvchi boshlashini kutyapmiz|Ждём начала|بانتظار بدء المعلم
-video_demo|Video call opens here in the full version|To‘liq versiyada video qo‘ng‘iroq shu yerda ochiladi|В полной версии здесь будет видеосвязь|تظهر هنا مكالمة الفيديو في النسخة الكاملة
-live_q|Question from your teacher|O‘qituvchidan savol|Вопрос от преподавателя|سؤال من معلمك
-rm_pick|Choose an answer. Your teacher sees it at once.|Javobni tanlang. O‘qituvchi uni darhol ko‘radi.|Выберите ответ: преподаватель увидит его сразу.|اختر إجابة، ويراها معلمك فورًا.
-rm_sent|{n} sees your answer. Explain why you chose it.|{n} javobingizni ko‘rdi. Nega shuni tanlaganingizni tushuntiring.|{n} видит ваш ответ. Объясните свой выбор.|يرى {n} إجابتك. اشرح سبب اختيارك.
-rm_wait|Questions from your teacher will appear here.|O‘qituvchi yuborgan savollar shu yerda chiqadi.|Здесь появятся вопросы преподавателя.|تظهر هنا أسئلة معلمك.
-upcoming|Upcoming|Kelgusi|Предстоящие|القادمة
-past_l|Past lessons|O‘tgan darslar|Прошедшие уроки|الدروس السابقة
+qa_done|Answered|Javob berilgan|Есть ответ|تمت الإجابة
+qa_wait|Waiting for an answer|Javob kutilmoqda|Ждёт ответа|بانتظار الإجابة
+in_room|The lesson is on|Dars boshlandi|Занятие идёт|الدرس جارٍ
+wait_room|Your teacher will be here soon|O‘qituvchingiz hozir keladi|Преподаватель скоро подключится|سينضم معلمك قريبًا
+video_demo|In the full version you see and hear each other here.|To‘liq versiyada bu yerda bir-biringizni ko‘rib, gaplashasiz.|В полной версии здесь вы видите и слышите друг друга.|في النسخة الكاملة تتحدثان بالصوت والصورة هنا.
+live_q|A question from your teacher|O‘qituvchingizdan savol|Вопрос от преподавателя|سؤال من معلمك
+rm_pick|Choose an answer. Your teacher will see it right away.|Javobni tanlang. O‘qituvchingiz uni darhol ko‘radi.|Выберите ответ. Преподаватель сразу его увидит.|اختر إجابة وسيراها معلمك فورًا.
+rm_sent|{n} can see your answer. Explain why you chose it.|{n} javobingizni ko‘rdi. Nega shuni tanlaganingizni aytib bering.|{n} видит ваш ответ. Объясните, почему вы его выбрали.|يرى {n} إجابتك. اشرح سبب اختيارك.
+rm_wait|Your teacher will send practice questions here.|O‘qituvchingiz mashq savollarini shu yerga yuboradi.|Преподаватель отправит сюда вопросы для практики.|سيرسل معلمك أسئلة التدريب هنا.
+upcoming|Coming up|Yaqin kunlarda|Ближайшие|القادمة
+past_l|Earlier lessons|O‘tilgan darslar|Прошедшие уроки|الدروس السابقة
 attendance|Attendance|Davomat|Посещаемость|الحضور
-att_p|Present|Keldi|Был|حاضر
-att_l|Late|Kechikdi|Опоздал|متأخر
-att_a|Absent|Kelmadi|Не был|غائب
+att_p|Present|Keldi|Был(а)|حاضر
+att_l|Late|Kechikdi|Опоздал(а)|متأخر
+att_a|Absent|Kelmadi|Не был(а)|غائب
 live_t|Live lesson|Jonli dars|Живой урок|درس مباشر
-live_p|The link opens at lesson time.|Havola dars vaqtida ochiladi.|Ссылка откроется ко времени урока.|يُفتح الرابط وقت الدرس.
+live_p|You can join at lesson time.|Dars vaqtida shu yerdan kirasiz.|Войти можно будет во время урока.|يمكنك الدخول وقت الدرس.
 slides|Lesson slides|Dars slaydlari|Слайды урока|شرائح الدرس
-slides_n|slides|slayd|слайдов|شريحة
-intro_p|Introduction lesson: how AAOIFI works, exam format and course plan.|Kirish darsi: AAOIFI faoliyati, imtihon tartibi va kurs rejasi.|Вводный урок: AAOIFI, формат экзамена и план курса.|درس تمهيدي: عمل أيوفي وصيغة الاختبار وخطة الدورة.
-content_soon|Homework for this topic is added before the lesson.|Bu mavzu vazifasi darsdan oldin qo‘shiladi.|Задание появится перед уроком.|يُضاف الواجب قبل الدرس.
-sl_idea|The main idea|Asosiy g‘oya|Главная мысль|الفكرة الأساسية
-sl_check|Quick check|Tezkor savol|Быстрая проверка|سؤال سريع
-st_ahead|Study ahead|Oldindan o‘rganish|Наперёд|دراسة مسبقة
-st_fail|Below pass mark|O‘tish balidan past|Ниже порога|دون النجاح
+slides_n|slides|ta slayd|слайдов|شريحة
+intro_p|First lesson: what AAOIFI is, how the exam works and the course plan.|Birinchi dars: AAOIFI nima, imtihon qanday o‘tadi va kurs rejasi.|Первый урок: что такое AAOIFI, как проходит экзамен и план курса.|الدرس الأول: ما أيوفي وكيف يجري الاختبار وخطة الدورة.
+content_soon|The homework for this topic will be added before the lesson.|Bu mavzuning vazifasi darsgacha qo‘shiladi.|Задание по этой теме появится до урока.|سيُضاف واجب هذا الموضوع قبل الدرس.
+sl_idea|What this topic is about|Mavzuning mazmuni|О чём эта тема|فكرة الموضوع
+sl_check|Check yourself|O‘zingizni sinab ko‘ring|Проверьте себя|اختبر نفسك
+st_ahead|Next topics|Keyingi mavzu|Следующая тема|موضوع قادم
+st_fail|Below 70%|70% dan past|Ниже 70%|أقل من 70%
 part_n|Part {n} of 2|2 qismdan {n}-si|Часть {n} из 2|الدفعة {n} من 2
-paid_on|Paid {d} · {v}|{d} to‘langan · {v}|Оплачено {d} · {v}|دُفع {d} · {v}
+paid_on|Paid on {d} via {v}|{d} kuni {v} orqali to‘langan|Оплачено {d}, {v}|دُفع في {d} عبر {v}
 pay_paid|Paid|To‘langan|Оплачено|مدفوع
-pay_due|Not yet due|Muddati kelmagan|Срок не наступил|لم يحن
-pay_late|Overdue|Muddati o‘tgan|Просрочено|متأخر
-pay_with|Pay with (demo, no real payment):|To‘lash usuli (demo, haqiqiy to‘lov emas):|Оплатить через (демо, без списания):|ادفع عبر (تجريبي بلا دفع حقيقي):
-pay_note|No extra charge is added for late payment.|Kechikkan to‘lov uchun ustama qo‘shilmaydi.|За просрочку надбавка не начисляется.|لا تُضاف زيادة عند التأخر.
-pay_ok|Payment recorded (demo)|To‘lov qayd etildi (demo)|Платёж записан (демо)|سُجّل الدفع (تجريبي)
-zero|Start from zero|Noldan boshlash|Начать с нуля|البدء من الصفر
-reset|Reset demo data|Demo ma’lumotni tiklash|Сбросить демо|إعادة ضبط العرض
-reset_p|Returns all three apps to the starting example. Do this before a presentation.|Uchala ilovani boshlang‘ich namunaga qaytaradi. Taqdimotdan oldin bosing.|Возвращает все три приложения к исходному примеру. Сделайте это перед показом.|يعيد التطبيقات الثلاثة إلى المثال الأول. نفّذه قبل العرض.
-reset_ok|Demo data is ready|Demo ma’lumot tayyor|Демо-данные готовы|البيانات جاهزة
+pay_due|Not due yet|Vaqti kelmagan|Срок не наступил|لم يحن موعده
+pay_late|Late|Kechikkan|Просрочено|متأخر
+pay_with|How would you like to pay? (demo, no money is taken)|Qanday to‘laysiz? (demo, pul yechilmaydi)|Как хотите оплатить? (демо, деньги не списываются)|كيف تريد الدفع؟ (تجريبي ولا يُخصم أي مبلغ)
+pay_note|If a payment is late, nothing extra is charged.|To‘lov kechiksa, ustiga hech narsa qo‘shilmaydi.|При задержке оплаты сумма не увеличивается.|لا تُضاف أي زيادة عند تأخر الدفع.
+pay_ok|Payment received (demo)|To‘lov qabul qilindi (demo)|Оплата принята (демо)|تم استلام الدفعة (تجريبي)
+zero|Start with an empty account|Bo‘sh hisobdan boshlash|Начать с пустого аккаунта|البدء بحساب فارغ
+reset_p|All three apps return to the first example. Do this before each presentation.|Uchala ilova ham dastlabki namunaga qaytadi. Har bir taqdimotdan oldin bosing.|Все три приложения вернутся к исходному примеру. Делайте это перед каждым показом.|تعود التطبيقات الثلاثة إلى المثال الأول. افعل ذلك قبل كل عرض.
+reset_ok|The demo is ready|Demo tayyor|Демо готово|العرض جاهز
 k_students|Students|O‘quvchilar|Студенты|الطلاب
-k_hw|Homework completed|Bajarilgan vazifa|Выполнено заданий|الواجب المنجز
-k_inbox|Reports to check|Tekshirilmagan hisobot|Отчётов к проверке|تقارير للمراجعة
-k_upcoming|Upcoming|Rejadagi|Предстоит|قادمة
-k_done|Sessions held|O‘tkazilgan uchrashuv|Проведено встреч|جلسات منجزة
-k_rating|Average rating|O‘rtacha baho|Средняя оценка|متوسط التقييم
-k_openq|Open questions|Javobsiz savollar|Вопросов без ответа|أسئلة مفتوحة
-k_active|Active students|Faol o‘quvchilar|Активных студентов|طلاب نشطون
-k_pass|Tests passed|Topshirilgan testlar|Сдано тестов|اختبارات ناجحة
-k_sup|Support hours used|Band yordam soatlari|Занятость ассистентов|إشغال ساعات الدعم
-ready_hw|{c} homework done|{c} vazifasi bajarilgan|Задание {c} выполнено|واجب {c} منجز
+k_hw|Homework done|Bajarilgan uy vazifalari|Выполнено заданий|الواجبات المنجزة
+k_inbox|Waiting for your check|Tekshirishingiz kerak|Ждут проверки|بانتظار مراجعتك
+k_upcoming|Lessons ahead|Oldinda turgan darslar|Предстоит занятий|دروس قادمة
+k_done|Lessons held|O‘tilgan darslar|Проведено занятий|دروس أُنجزت
+k_rating|Students' rating|O‘quvchilar bahosi|Оценка студентов|تقييم الطلاب
+k_openq|Waiting for an answer|Javob kutayotgan savollar|Ждут ответа|أسئلة بانتظار الإجابة
+k_active|Students|O‘quvchilar|Студентов|الطلاب
+k_pass|Tests passed|Testdan o‘tganlar|Сдали тесты|نسبة النجاح
+k_sup|Support teachers' time used|Yordamchi o‘qituvchilar bandligi|Занятость ассистентов|انشغال المعلمين المساعدين
+ready_hw|{c} homework done|{c} vazifasini bajarganlar|Выполнили задание {c}|أنجزوا واجب {c}
 x_of|{a} of {b} students|{b} o‘quvchidan {a} tasi|{a} из {b} студентов|{a} من {b} طالبًا
-x_wrong|{w} of {n} wrong|{n} tadan {w} xato|{w} из {n} неверно|{w} من {n} خطأ
-present|Present slides|Slaydlarni ko‘rsatish|Показать слайды|عرض الشرائح
-attention|Need attention|E’tibor kerak|Требуют внимания|بحاجة إلى متابعة
-attention_p|Sorted by urgency. Send a student to the support teacher in one tap.|Shoshilinchligi bo‘yicha. Bir bosishda yordamchi o‘qituvchiga yuboring.|По срочности. Направьте студента к ассистенту одним нажатием.|مرتبون حسب الأولوية. أحل الطالب إلى المعلم المساند بضغطة.
-rk_overdue|{n} overdue|{n} ta kechikkan vazifa|просрочено: {n}|{n} متأخر
-rk_failed|{c}: {p}%|{c}: {p}%|{c}: {p}%|{c}: {p}%
-rk_inactive|{n} days inactive|{n} kun kirmagan|{n} дн. без входа|غائب {n} يوم
-rk_att|attendance {p}%|davomat {p}%|посещаемость {p}%|الحضور {p}%
-ref_do|Send to support|Yordamchiga yuborish|К ассистенту|إحالة للدعم
-ref_sent|Sent to support|Yordamchiga yuborilgan|У ассистента|أُحيل للدعم
-ref_ok|Sent to {n}|{n}ga yuborildi|Направлено: {n}|أُحيل إلى {n}
-ref_msg|Invite to book|Uchrashuvga chaqirish|Пригласить|دعوة للحجز
-refs_t|Sent by the lecturer|Ma’ruzachi yuborganlar|От лектора|محالون من المحاضر
-refs0|No new students.|Yangi o‘quvchi yo‘q.|Новых нет.|لا جديد.
+x_wrong|{w} of {n} answered wrong|{n} javobdan {w} tasi xato|Ошибок: {w} из {n}|{w} من {n} إجابات خاطئة
+present|Show the slides|Slaydlarni ochish|Открыть слайды|عرض الشرائح
+attention|Who needs help|Kimga yordam kerak|Кому нужна помощь|من يحتاج إلى مساعدة
+attention_p|You can send a student to the support teacher with one tap.|O‘quvchini bir bosishda yordamchi o‘qituvchiga yuborishingiz mumkin.|Студента можно направить к ассистенту одним нажатием.|يمكنك إحالة الطالب إلى المعلم المساعد بضغطة واحدة.
+rk_overdue|{n} late tasks|{n} ta vazifa kechikkan|просрочено заданий: {n}|{n} واجبات متأخرة
+rk_failed|{c} test: {p}%|{c} testi: {p}%|тест {c}: {p}%|اختبار {c}: {p}%
+rk_inactive|not seen for {n} days|{n} kundan beri kirmagan|не заходил(а) {n} дн.|لم يدخل منذ {n} أيام
+rk_att|attendance {p}%|davomati {p}%|посещаемость {p}%|الحضور {p}%
+ref_do|Send to support teacher|Yordamchiga yuborish|Направить к ассистенту|إحالة إلى المساعد
+ref_sent|Sent to support teacher|Yordamchiga yuborilgan|Направлен к ассистенту|أُحيل إلى المساعد
+ref_ok|{n} has been told|{n}ga xabar berildi|{n}: сообщение отправлено|أُبلغ {n}
+ref_msg|Invite to an extra lesson|Qo‘shimcha darsga taklif qilish|Пригласить на доп. занятие|دعوة إلى درس إضافي
+refs_t|Sent by the main teacher|Asosiy o‘qituvchi yuborganlar|Направлены основным преподавателем|أحالهم المعلم الرئيسي
+refs0|Nobody new for now.|Hozircha yangi o‘quvchi yo‘q.|Пока никого нового.|لا أحد جديد الآن.
 from_x|from {n}|{n}dan|от: {n}|من {n}
-invite_ok|Invitation sent|Taklif yuborildi|Приглашение отправлено|أُرسلت الدعوة
-reteach|Explain again|Qayta tushuntirish kerak|Объяснить ещё раз|يحتاج إعادة شرح
-reteach_p|Rules {g} gets wrong most often.|{g} guruhi eng ko‘p xato qilgan qoidalar.|Правила, где {g} ошибается чаще всего.|القواعد الأكثر خطأً في {g}.
-show_class|Open this rule on a slide|Shu qoidani slaydda ochish|Открыть правило на слайде|فتح القاعدة في شريحة
-inbox0|Everything is checked.|Hammasi tekshirilgan.|Всё проверено.|راجعت كل شيء.
+invite_ok|The invitation has been sent|Taklif yuborildi|Приглашение отправлено|أُرسلت الدعوة
+reteach|Worth explaining again|Yana bir bor tushuntirish kerak|Стоит объяснить ещё раз|يستحق الشرح مرة أخرى
+reteach_p|The rules {g} gets wrong most often.|{g} guruhi ko‘proq xato qilayotgan qoidalar.|Правила, в которых {g} чаще ошибается.|القواعد التي تخطئ فيها {g} أكثر من غيرها.
+show_class|Show on a slide|Slaydda ko‘rsatish|Показать на слайде|اعرضها في شريحة
+inbox0|Everything is checked. Thank you!|Hammasi tekshirilgan. Rahmat!|Всё проверено. Спасибо!|راجعت كل شيء. شكرًا!
 see_all|See all|Hammasini ko‘rish|Смотреть все|عرض الكل
-today_s|Today's sessions|Bugungi uchrashuvlar|Встречи сегодня|جلسات اليوم
-next_s|Next sessions|Keyingi uchrashuvlar|Ближайшие встречи|الجلسات القادمة
-no_s|No sessions booked.|Uchrashuv belgilanmagan.|Встреч нет.|لا جلسات محجوزة.
-q0|All questions are answered.|Barcha savollarga javob berilgan.|На все вопросы отвечено.|أُجيب عن كل الأسئلة.
+today_s|Today's extra lessons|Bugungi qo‘shimcha darslar|Доп. занятия сегодня|الدروس الإضافية اليوم
+next_s|Next extra lessons|Navbatdagi qo‘shimcha darslar|Ближайшие доп. занятия|الدروس الإضافية القادمة
+no_s|No extra lessons are booked.|Hozircha hech kim qo‘shimcha darsga yozilmagan.|На доп. занятия пока никто не записан.|لا دروس إضافية محجوزة.
+q0|All questions are answered.|Barcha savollarga javob berilgan.|На все вопросы есть ответы.|أُجيب عن كل الأسئلة.
 open_s|Open|Ochish|Открыть|فتح
-min_week|Min / week|Daq / hafta|Мин / нед.|د / أسبوع
-legend|A number is the best test score. ● in progress · ! overdue · – not started|Raqam — eng yaxshi test natijasi. ● jarayonda · ! muddati o‘tgan · – boshlanmagan|Число — лучший балл теста. ● в процессе · ! просрочено · – не начато|الرقم أفضل نتيجة. ● قيد التنفيذ · ! متأخر · – لم يبدأ
-ann_new|Message to the group|Guruhga xabar|Сообщение группе|رسالة إلى المجموعة
-ann_ph|For example: bring your questions about Sarf|Masalan: sarf bo‘yicha savollaringizni tayyorlang|Например: подготовьте вопросы по сарфу|مثال: حضّروا أسئلتكم عن الصرف
-ann_send|Send to {n} students|{n} o‘quvchiga yuborish|Отправить {n} студентам|إرسال إلى {n} طالبًا
+min_week|Minutes a week|Haftada, daqiqa|Минут в неделю|دقائق في الأسبوع
+legend|The number is the best test result. ● in progress · ! late · – not started|Raqam eng yaxshi test natijasini bildiradi. ● bajarilmoqda · ! kechikkan · – boshlanmagan|Число — лучший результат теста. ● в процессе · ! просрочено · – не начато|الرقم أفضل نتيجة في الاختبار. ● قيد الإنجاز · ! متأخر · – لم يبدأ
+ann_new|Write to the group|Guruhga xabar yozish|Написать группе|اكتب للمجموعة
+ann_ph|For example: please prepare your questions about currency trading|Masalan: valyuta savdosi bo‘yicha savollaringizni tayyorlab keling|Например: подготовьте вопросы о торговле валютой|مثال: حضّروا أسئلتكم عن تجارة العملات
+ann_send|Send to {n} students|{n} nafar o‘quvchiga yuborish|Отправить студентам ({n})|إرسال إلى {n} طالبًا
 ann_ok|Message sent|Xabar yuborildi|Отправлено|أُرسلت الرسالة
-week_study|Study this week|Shu hafta o‘qidi|Учёба за неделю|دراسة هذا الأسبوع
-last_seen|Last active|Oxirgi faollik|Был(а) активен|آخر نشاط
-no_rep_s|No tests yet.|Hali test topshirmagan.|Тестов пока нет.|لا اختبارات بعد.
-check_p|The app marks the answers. You add the comment and confirm.|Javoblarni ilova tekshiradi. Siz izoh yozib, tasdiqlaysiz.|Ответы проверяет приложение, вы пишете комментарий и подтверждаете.|يصحح التطبيق الإجابات، وتضيف أنت التعليق وتؤكد.
-hf_new|To check|Tekshirish kerak|К проверке|للمراجعة
-hf_fail|Below 70%|70% dan past|Ниже 70%|أقل من 70%
+week_study|Studied this week|Shu hafta o‘qigan vaqti|Учился на этой неделе|دراسته هذا الأسبوع
+last_seen|Last seen|Oxirgi marta kirgan|Последний вход|آخر دخول
+no_rep_s|Has not taken a test yet.|Hali test topshirmagan.|Тестов ещё не сдавал(а).|لم يؤدِّ أي اختبار بعد.
+check_p|The app has already marked the answers. Add a comment and send it.|Javoblarni ilova tekshirib bo‘lgan. Siz izoh yozib yuborsangiz kifoya.|Ответы уже проверены приложением. Вам остаётся написать комментарий.|صحح التطبيق الإجابات، وما عليك إلا كتابة تعليق وإرساله.
+hf_new|New|Yangi|Новые|جديدة
+hf_fail|Below 70%|70% dan kam|Ниже 70%|أقل من 70%
 hf_all|All|Hammasi|Все|الكل
-fbq1s|+ Well done|+ Barakalla|+ Молодец|+ أحسنت
-fbq1|Well done, the main rules are clear to you.|Barakalla, asosiy qoidalarni yaxshi tushungansiz.|Молодец, основные правила вам понятны.|أحسنت، القواعد الأساسية واضحة لديك.
-fbq2s|+ Reread the rules|+ Qoidani o‘qing|+ Перечитать|+ أعد القراءة
-fbq2|Please reread the rules listed under "To work on" and retake the test.|«Ustida ishlash kerak» ro‘yxatidagi qoidalarni qayta o‘qib, testni qayta topshiring.|Перечитайте правила из списка «Над чем работать» и пересдайте тест.|أعد قراءة القواعد التي تحتاج عملًا ثم أعد الاختبار.
-fbq3s|+ Book support|+ Uchrashuv|+ Встреча|+ جلسة دعم
-fbq3|Book 20 minutes with the support teacher on these mistakes.|Shu xatolar bo‘yicha yordamchi o‘qituvchi bilan 20 daqiqaga uchrashing.|Запишитесь к ассистенту на 20 минут по этим ошибкам.|احجز 20 دقيقة مع المعلم المساند لهذه الأخطاء.
-rev_send|Confirm and send to student|Tasdiqlash va o‘quvchiga yuborish|Подтвердить и отправить|تأكيد وإرسال للطالب
+fbq1s|Well done|Barakalla|Молодец|أحسنت
+fbq1|Well done! You understand the main rules.|Barakalla! Asosiy qoidalarni yaxshi tushunibsiz.|Молодец! Вы хорошо поняли главные правила.|أحسنت! فهمت القواعد الأساسية جيدًا.
+fbq2s|Read the rules again|Qoidani qayta o‘qing|Перечитайте правила|أعد قراءة القواعد
+fbq2|Please read the rules under "Needs more work" again and retake the test.|«Ustida ishlash kerak» bo‘limidagi qoidalarni qayta o‘qib, testni yana bir bor topshiring.|Перечитайте правила из раздела «Над чем поработать» и пройдите тест ещё раз.|أعد قراءة القواعد التي تحتاج إلى عمل ثم أعد الاختبار.
+fbq3s|Take an extra lesson|Qo‘shimcha dars oling|Запишитесь на доп. занятие|احجز درسًا إضافيًا
+fbq3|Book a 20-minute extra lesson and go through these mistakes together.|Yordamchi o‘qituvchi bilan 20 daqiqalik qo‘shimcha dars olib, shu xatolarni birga ko‘rib chiqing.|Запишитесь на 20-минутное дополнительное занятие и разберите эти ошибки вместе с ассистентом.|احجز درسًا إضافيًا لمدة 20 دقيقة لمراجعة هذه الأخطاء مع المعلم المساعد.
+rev_send|Send to the student|O‘quvchiga yuborish|Отправить студенту|إرسال إلى الطالب
 rev_ok|Sent to the student|O‘quvchiga yuborildi|Отправлено студенту|أُرسل إلى الطالب
-has_video|recording added|yozuv qo‘shilgan|есть запись|أُضيف التسجيل
-start_live|Start live lesson|Jonli darsni boshlash|Начать урок|بدء الدرس المباشر
-att_all|Mark the rest present|Qolganini «keldi» qilish|Остальные были|تحديد الباقي حاضرين
-vid_p|Paste a YouTube link. The whole group is notified and watches inside the app.|YouTube havolasini qo‘ying. Guruh xabar oladi va ilova ichida ko‘radi.|Вставьте ссылку YouTube: группа получит уведомление и посмотрит в приложении.|ألصق رابط يوتيوب، فيصل إشعار للمجموعة وتشاهده داخل التطبيق.
-due_p|By default homework is due when the next lesson starts.|Odatda vazifa muddati keyingi dars boshlanishigacha.|По умолчанию срок — начало следующего урока.|الموعد الافتراضي بداية الدرس التالي.
-reply_ph|Write an answer|Javob yozing|Напишите ответ|اكتب جوابًا
+has_video|video added|videosi bor|есть видео|أُضيف الفيديو
+start_live|Start the live lesson|Jonli darsni boshlash|Начать живой урок|بدء الدرس المباشر
+att_all|Mark the rest as present|Qolganlarni «keldi» deb belgilash|Отметить остальных: были|تحديد البقية حاضرين
+vid_p|Paste a YouTube link. The group gets a message and watches it in the app.|YouTube havolasini qo‘ying. Guruhga xabar boradi va videoni ilovada ko‘rishadi.|Вставьте ссылку на YouTube. Группа получит сообщение и посмотрит видео в приложении.|ألصق رابط يوتيوب، فتصل رسالة إلى المجموعة وتشاهده في التطبيق.
+due_p|If you change nothing, it is due before the next lesson.|O‘zgartirmasangiz, muddat keyingi dars boshlangunicha bo‘ladi.|Если ничего не менять, срок — до начала следующего урока.|إن لم تغيّره فالموعد قبل بداية الدرس التالي.
+reply_ph|Write your answer|Javobingizni yozing|Напишите ответ|اكتب إجابتك
 reply_ok|Answer sent|Javob yuborildi|Ответ отправлен|أُرسل الجواب
-hours_p|Tap a cell to open or close it. Students can book only open cells.|Katakni bosib oching yoki yoping. O‘quvchilar faqat ochiq vaqtni band qiladi.|Нажмите на ячейку, чтобы открыть или закрыть. Студенты видят только открытые.|اضغط الخانة لفتحها أو إغلاقها. يحجز الطلاب المفتوح فقط.
-hours_sum|{f} open · {b} booked|{f} ta ochiq · {b} ta band|открыто: {f} · занято: {b}|{f} متاحة · {b} محجوزة
-h_open|open|ochiq|открыто|متاح
-h_closed|closed|yopiq|закрыто|مغلق
-h_booked|booked|band|занято|محجوز
-prep_t|What to work on|Nima ustida ishlash|Над чем работать|ما نعمل عليه
-prep0|No mistakes recorded on this topic yet.|Bu mavzuda hali xato qayd etilmagan.|По этой теме ошибок пока нет.|لا أخطاء مسجلة في هذا الموضوع.
-last_note|Note from the last session|Oldingi uchrashuv xulosasi|Заметка с прошлой встречи|ملاحظة الجلسة السابقة
-time_left|Time left|Qolgan vaqt|Осталось|الوقت المتبقي
-start_s|Start session|Uchrashuvni boshlash|Начать встречу|بدء الجلسة
-on_screen|On {n}'s screen|{n}ning ekranida|На экране: {n}|على شاشة {n}
+hours_p|Tap the times when you are free. Students can book only those.|Bo‘sh vaqtlaringizni bosib belgilang. O‘quvchilar faqat shu vaqtlarga yoziladi.|Отметьте время, когда вы свободны. Студенты смогут записаться только на него.|حدد الأوقات التي تكون فيها متفرغًا، وسيحجز الطلاب منها فقط.
+hours_sum|{f} free · {b} booked|{f} ta bo‘sh · {b} ta band|свободно: {f} · занято: {b}|{f} متاحة · {b} محجوزة
+h_open|free|bo‘sh|свободно|متاح
+h_closed|not available|ishlamayman|не работаю|غير متاح
+h_booked|student booked|o‘quvchi yozilgan|записан студент|محجوز لطالب
+prep_t|What the student finds hard|O‘quvchi nimada qiynalyapti|Что даётся трудно|ما الذي يصعب على الطالب
+prep0|No mistakes in this topic yet.|Bu mavzuda hali xato qilmagan.|По этой теме ошибок пока нет.|لا أخطاء في هذا الموضوع بعد.
+last_note|After the last lesson you wrote|Oldingi darsdan keyin yozilgan|Запись после прошлого занятия|ما كُتب بعد الدرس السابق
+time_left|Time left|Qolgan vaqt|Осталось времени|الوقت المتبقي
+start_s|Start the lesson|Darsni boshlash|Начать занятие|بدء الدرس
+on_screen|{n} sees this question|{n} hozir shu savolni ko‘ryapti|{n} сейчас видит этот вопрос|يرى {n} هذا السؤال الآن
 rm_think|Thinking…|O‘ylayapti…|Думает…|يفكر…
-rm_right|Right answer|To‘g‘ri javob|Верный ответ|إجابة صحيحة
-rm_wrong|Wrong answer|Noto‘g‘ri javob|Неверный ответ|إجابة خاطئة
-right_is|Only you see this: the right answer is {a}.|Buni faqat siz ko‘rasiz: to‘g‘ri javob — {a}.|Видите только вы: верный ответ — {a}.|لا يراه غيرك: الجواب الصحيح {a}.
-rm_show|Show the explanation to the student|Izohni o‘quvchiga ko‘rsatish|Показать объяснение студенту|عرض الشرح للطالب
-rm_qs|Practice questions|Mashq savollari|Вопросы для практики|أسئلة التدريب
-rm_qs_p|Questions on the student's weak rules come first.|O‘quvchining zaif qoidalari bo‘yicha savollar birinchi turadi.|Сначала вопросы по слабым правилам студента.|تظهر أولًا أسئلة القواعد الضعيفة.
+rm_right|Correct|To‘g‘ri javob berdi|Ответил(а) верно|أجاب إجابة صحيحة
+rm_wrong|Wrong|Noto‘g‘ri javob berdi|Ответил(а) неверно|أجاب إجابة خاطئة
+right_is|The correct answer is {a}. The student does not see this.|To‘g‘ri javob: {a}. Buni o‘quvchi ko‘rmaydi.|Правильный ответ: {a}. Студент этого не видит.|الإجابة الصحيحة {a}، ولا يرى الطالب ذلك.
+rm_show|Show the explanation|Izohni ko‘rsatish|Показать объяснение|عرض الشرح
+rm_qs|Questions for practice|Mashq uchun savollar|Вопросы для практики|أسئلة للتدريب
+rm_qs_p|Questions on the student's mistakes come first.|Avval o‘quvchi xato qilgan qoidalar bo‘yicha savollar turadi.|Сначала идут вопросы по ошибкам студента.|تأتي أولًا أسئلة القواعد التي أخطأ فيها الطالب.
 rm_send|Send|Yuborish|Отправить|إرسال
-rm_on|On screen|Ekranda|На экране|على الشاشة
-finish_s|Finish session|Uchrashuvni yakunlash|Завершить встречу|إنهاء الجلسة
-note_st|Note for the student and the lecturer|O‘quvchi va ma’ruzachi uchun xulosa|Заметка студенту и лектору|ملاحظة للطالب والمحاضر
-note_ph|What is clear now, what to do next|Nima tushunarli bo‘ldi, keyingi qadam nima|Что теперь понятно, что делать дальше|ما الذي اتضح وما الخطوة التالية
-done_ok|Session saved|Uchrashuv saqlandi|Встреча сохранена|حُفظت الجلسة
-on_track|On track|Yaxshi ketyapti|Всё в порядке|يسير جيدًا
-n_report|{s} finished the {tp} test ({x}%)|{s} {tp} testini tugatdi ({x}%)|{s}: тест {tp} сдан ({x}%)|أنهى {s} اختبار {tp} ({x}%)
-n_ref|{s} was sent to you: {tp}|{s} sizga yuborildi: {tp}|К вам направлен студент: {s}, {tp}|أُحيل إليك {s}: {tp}
-n_refs|{by} recommends a support session: {tp}|{by} yordamchi bilan mashg‘ulotni tavsiya qildi: {tp}|{by} рекомендует встречу с ассистентом: {tp}|{by} يوصي بجلسة دعم: {tp}
-n_invite|{by} invites you to a session: {tp}|{by} sizni uchrashuvga taklif qildi: {tp}|{by} приглашает на встречу: {tp}|{by} يدعوك إلى جلسة: {tp}
-n_booked|{s} booked a session: {d} · {tp}|{s} uchrashuv belgiladi: {d} · {tp}|{s}: запись на {d} · {tp}|حجز {s} جلسة: {d} · {tp}
-n_cancel|{s} cancelled the session: {d}|{s} uchrashuvni bekor qildi: {d}|{s}: встреча отменена, {d}|ألغى {s} الجلسة: {d}
-n_rate|{s} rated your session {x}/5|{s} uchrashuvni {x}/5 baholadi|{s}: оценка встречи {x}/5|قيّم {s} جلستك {x}/5
-n_ask|{s} asked a question: {tp}|{s} savol berdi: {tp}|{s}: новый вопрос, {tp}|طرح {s} سؤالًا: {tp}
-n_reply|{by} answered your question: {tp}|{by} savolingizga javob berdi: {tp}|{by}: ответ на ваш вопрос, {tp}|أجاب {by} عن سؤالك: {tp}
-n_review|{by} checked your report: {tp}|{by} hisobotingizni tekshirdi: {tp}|{by}: отчёт проверен, {tp}|راجع {by} تقريرك: {tp}
+rm_on|On the screen|Ekranda|На экране|على الشاشة
+finish_s|Finish the lesson|Darsni tugatish|Завершить занятие|إنهاء الدرس
+note_st|Your conclusion for the student|O‘quvchi uchun xulosangiz|Ваш вывод для студента|خلاصتك للطالب
+note_ph|What became clear? What to do next?|Nimani tushunib oldi? Endi nima qilsin?|Что стало понятно? Что делать дальше?|ما الذي اتضح؟ وماذا يفعل بعد ذلك؟
+done_ok|The lesson is saved|Dars saqlandi|Занятие сохранено|حُفظ الدرس
+on_track|Doing well|Yaxshi o‘qiyapti|Занимается хорошо|يسير جيدًا
+n_report|{s} took the {tp} test: {x}%|{s} «{tp}» testini topshirdi: {x}%|{s}: тест «{tp}», результат {x}%|أدى {s} اختبار «{tp}»: {x}%
+n_ref|{s} needs your help: {tp}|{s}ga yordamingiz kerak: {tp}|{s}: нужна ваша помощь, {tp}|يحتاج {s} إلى مساعدتك: {tp}
+n_refs|{by} advises you to take an extra lesson: {tp}|{by} sizga qo‘shimcha dars olishni maslahat berdi: {tp}|{by} советует вам доп. занятие: {tp}|ينصحك {by} بدرس إضافي: {tp}
+n_invite|{by} invites you to an extra lesson: {tp}|{by} sizni qo‘shimcha darsga taklif qildi: {tp}|{by} приглашает на доп. занятие: {tp}|يدعوك {by} إلى درس إضافي: {tp}
+n_booked|{s} booked an extra lesson: {d} · {tp}|{s} qo‘shimcha darsga yozildi: {d} · {tp}|{s}: запись на доп. занятие, {d} · {tp}|حجز {s} درسًا إضافيًا: {d} · {tp}
+n_cancel|{s} cancelled the extra lesson: {d}|{s} qo‘shimcha darsni bekor qildi: {d}|{s}: доп. занятие отменено, {d}|ألغى {s} الدرس الإضافي: {d}
+n_rate|{s} rated your lesson {x} out of 5|{s} darsingizga 5 dan {x} baho qo‘ydi|{s}: оценка вашего занятия {x} из 5|قيّم {s} درسك بـ{x} من 5
+n_ask|{s} has a question: {tp}|{s} savol yubordi: {tp}|{s}: новый вопрос, {tp}|أرسل {s} سؤالًا: {tp}
+n_reply|{by} answered your question|{by} savolingizga javob berdi|{by}: ответ на ваш вопрос|أجاب {by} عن سؤالك
+n_review|{by} checked your homework: {tp}|{by} uy vazifangizni tekshirdi: {tp}|{by}: ваше задание проверено, {tp}|راجع {by} واجبك: {tp}
 n_ann|New message from {by}|{by}dan yangi xabar|Новое сообщение: {by}|رسالة جديدة من {by}
-n_video|Lesson recording added: {tp}|Dars yozuvi qo‘shildi: {tp}|Добавлена запись урока: {tp}|أُضيف تسجيل الدرس: {tp}
-n_start|{by} started the session. Join now|{by} uchrashuvni boshladi. Qo‘shiling|{by}: встреча началась, входите|بدأ {by} الجلسة، انضم الآن
-n_done|{by} wrote a note about your session|{by} uchrashuv xulosasini yozdi|{by}: заметка о встрече готова|كتب {by} ملاحظة عن جلستك
+n_video|The lesson video is ready: {tp}|Dars videosi joylandi: {tp}|Видео урока готово: {tp}|أُضيف فيديو الدرس: {tp}
+n_start|{by} is waiting for you. Join the lesson|{by} sizni kutyapti. Darsga kiring|{by} ждёт вас. Войдите на занятие|{by} بانتظارك. ادخل إلى الدرس
+n_done|{by} wrote a conclusion about your extra lesson|{by} qo‘shimcha darsingiz bo‘yicha xulosa yozdi|{by}: вывод по вашему доп. занятию|كتب {by} خلاصة درسك الإضافي
 n_paid|{s} paid {x}|{s} {x} to‘ladi|{s}: оплата {x}|دفع {s} {x}
 n_paidok|Your payment of {x} is confirmed|{x} to‘lovingiz tasdiqlandi|Ваш платёж {x} подтверждён|تأكد دفعك {x}
-n_remind|Payment reminder: {x}|To‘lov eslatmasi: {x}|Напоминание об оплате: {x}|تذكير بالدفع: {x}
-n_late|{s}: payment is overdue|{s}: to‘lov muddati o‘tgan|{s}: оплата просрочена|{s}: دفعة متأخرة
-n_group|You are assigned to group {g}|Sizga {g} guruhi biriktirildi|Вам назначена группа {g}|أُسندت إليك المجموعة {g}
-n_newst|New student in {g}: {s}|{g} guruhida yangi o‘quvchi: {s}|Новый студент в {g}: {s}|طالب جديد في {g}: {s}
-over_t|Course overview|Kurslar holati|Обзор курсов|نظرة عامة على الدورات
+n_remind|Payment reminder: {x}|To‘lovni eslatib qo‘yamiz: {x}|Напоминаем об оплате: {x}|تذكير بالدفع: {x}
+n_late|{s} is late with a payment|{s} to‘lovni kechiktirdi|{s}: оплата задерживается|تأخر {s} في الدفع
+n_group|You will teach group {g}|Sizga {g} guruhi biriktirildi|Вам назначена группа {g}|أُسندت إليك المجموعة {g}
+n_newst|New student in {g}: {s}|{g} guruhiga yangi o‘quvchi qo‘shildi: {s}|В группе {g} новый студент: {s}|طالب جديد في {g}: {s}
+over_t|How the courses are going|Kurslar qanday ketyapti|Как идут курсы|كيف تسير الدورات
 in_groups|in {n} groups|{n} ta guruhda|в группах: {n}|في {n} مجموعات
-pass_mark|pass mark {p}%|o‘tish bali {p}%|порог {p}%|درجة النجاح {p}%
-sup_x|{b} of {n} slots, next 7 days|7 kunda {n} vaqtdan {b} tasi band|{b} из {n} окон на 7 дней|{b} من {n} موعدًا خلال 7 أيام
-rev_t|Payments received|Tushgan to‘lovlar|Поступления|المدفوعات المستلمة
+pass_mark|70% or more|kamida {p}% to‘plaganlar|{p}% и выше|{p}% فأكثر
+sup_x|{b} of {n} free times booked for 7 days|7 kunlik {n} ta vaqtdan {b} tasi band|занято {b} из {n} окон на 7 дней|حُجز {b} من {n} موعدًا خلال 7 أيام
+rev_t|Money received|Tushgan to‘lovlar|Полученные платежи|المبالغ المستلمة
 rev_p|Million so‘m by month|Oylar bo‘yicha, million so‘m|По месяцам, млн сум|بالمليون سوم شهريًا
-todo|Needs a decision|Hal qilish kerak|Требует решения|يحتاج قرارًا
-late_n|{n} overdue payments|{n} ta kechikkan to‘lov|Просроченных платежей: {n}|{n} مدفوعات متأخرة
-risk_n|{n} students need attention|{n} o‘quvchiga e’tibor kerak|Студентов требуют внимания: {n}|{n} طلاب بحاجة إلى متابعة
-activity|Latest activity|So‘nggi harakatlar|Последние события|آخر النشاط
-new_group|New group|Yangi guruh|Новая группа|مجموعة جديدة
-team|Teaching team|O‘qituvchilar jamoasi|Команда|فريق التدريس
-team_p|Every group has a lecturer and a support teacher. Changes appear in their app at once.|Har bir guruhda ma’ruzachi va yordamchi o‘qituvchi bor. O‘zgarish ularning ilovasida darhol ko‘rinadi.|В каждой группе есть лектор и ассистент. Изменения сразу видны в их приложении.|لكل مجموعة محاضر ومعلم مساند، وتظهر التغييرات في تطبيقهم فورًا.
+todo|Needs your attention|E’tiboringiz kerak|Требует внимания|يحتاج إلى انتباهك
+late_n|{n} late payments|{n} ta to‘lov kechikkan|Просроченных платежей: {n}|{n} دفعات متأخرة
+risk_n|{n} students need help|{n} nafar o‘quvchiga yordam kerak|Студентам нужна помощь: {n}|{n} طلاب يحتاجون إلى مساعدة
+activity|What happened recently|So‘nggi yangiliklar|Что нового|آخر المستجدات
+new_group|Open a new group|Yangi guruh ochish|Открыть новую группу|فتح مجموعة جديدة
+team|Teachers|O‘qituvchilar|Преподаватели|المعلمون
+team_p|Each group has two teachers. They see a change right away.|Har bir guruhda ikki o‘qituvchi bo‘ladi. O‘zgarishni ular darhol ko‘radi.|В каждой группе два преподавателя. Изменения они видят сразу.|لكل مجموعة معلمان، ويريان أي تغيير فورًا.
 add_student|Add a student|O‘quvchi qo‘shish|Добавить студента|إضافة طالب
 add|Add|Qo‘shish|Добавить|إضافة
 added_ok|Student added|O‘quvchi qo‘shildi|Студент добавлен|أُضيف الطالب
-disc|University student, 35% discount|Universitet talabasi, 35% chegirma|Студент вуза, скидка 35%|طالب جامعي، خصم 35%
-empty_g|No students yet. Add the first one.|Hali o‘quvchi yo‘q. Birinchisini qo‘shing.|Студентов пока нет.|لا طلاب بعد.
+disc|University student (35% discount)|Universitet talabasi (35% chegirma)|Студент вуза (скидка 35%)|طالب جامعي (خصم 35%)
+empty_g|No students yet. Add the first one.|Hali o‘quvchi yo‘q. Birinchisini qo‘shing.|Студентов пока нет. Добавьте первого.|لا يوجد طلاب بعد. أضف الأول.
 timetable|Timetable|Dars jadvali|Расписание|الجدول
 teachers|Teachers|O‘qituvchilar|Преподаватели|المعلمون
-find_st|Search by name or group|Ism yoki guruh bo‘yicha qidirish|Поиск по имени или группе|بحث بالاسم أو المجموعة
-reviewed_n|Reports checked|Tekshirilgan hisobotlar|Проверено отчётов|تقارير روجعت
-received|Received|Tushgan|Получено|المستلم
-expected|Expected|Kutilmoqda|Ожидается|المتوقع
+find_st|Name or group|Ism yoki guruh|Имя или группа|الاسم أو المجموعة
+reviewed_n|Homework checked|Tekshirgan vazifalari|Проверено заданий|واجبات راجعها
+received|Received|Tushdi|Получено|المستلم
+expected|Expected|Tushishi kerak|Ожидается|المتوقع
 pay_n|{n} payments|{n} ta to‘lov|платежей: {n}|{n} مدفوعات
-late_rule|Overdue payments get a reminder only. The system never adds a charge for delay.|Kechikkan to‘lovga faqat eslatma yuboriladi. Tizim kechikish uchun hech qachon ustama qo‘shmaydi.|При просрочке — только напоминание. Система никогда не начисляет плату за задержку.|يُرسل تذكير فقط عند التأخر، ولا يضيف النظام أي زيادة مقابل التأخير.
+late_rule|We only remind about late payments. Nothing is ever added to the debt.|Kechikkan to‘lov haqida faqat eslatamiz. Qarz ustiga hech qachon ustama qo‘shilmaydi.|О просрочке мы только напоминаем. К долгу никогда ничего не добавляется.|نكتفي بالتذكير عند التأخر، ولا تُضاف أي زيادة على الدين أبدًا.
 yf_open|Not paid|To‘lanmagan|Не оплачено|غير مدفوع
 yf_paid|Paid|To‘langan|Оплачено|مدفوع
 yf_all|All|Hammasi|Все|الكل
 remind|Remind|Eslatish|Напомнить|تذكير
 remind_ok|Reminder sent|Eslatma yuborildi|Напоминание отправлено|أُرسل التذكير
-mark_paid|Mark paid|To‘landi|Оплачено|تأكيد الدفع
-supq_p|How the one-to-one sessions are used and rated.|Yakka uchrashuvlardan qanday foydalanilmoqda va qanday baholanmoqda.|Как используются и оцениваются индивидуальные встречи.|كيف تُستخدم الجلسات الفردية وتُقيَّم.
-top_topics|Most requested topics|Eng ko‘p so‘ralgan mavzular|Самые запрашиваемые темы|أكثر المواضيع طلبًا
-top_topics_p|Shows what the lectures should explain better.|Ma’ruzada nimani yaxshiroq tushuntirish kerakligini ko‘rsatadi.|Показывает, что стоит лучше объяснять на лекциях.|يبين ما يحتاج شرحًا أوضح في المحاضرات.
+mark_paid|Paid|To‘landi|Оплачено|تم الدفع
+supq_p|How often students take extra lessons and how they rate them.|O‘quvchilar qo‘shimcha darslarga qanchalik qatnashyapti va qanday baholayapti.|Как часто студенты берут доп. занятия и как их оценивают.|مدى إقبال الطلاب على الدروس الإضافية وتقييمهم لها.
+top_topics|Topics students ask for most|Eng ko‘p so‘ralayotgan mavzular|Чаще всего просят темы|أكثر المواضيع طلبًا
+top_topics_p|These may need a clearer explanation in the main lesson.|Bularni asosiy darsda batafsilroq tushuntirish kerak bo‘lishi mumkin.|Возможно, их стоит подробнее объяснять на основном уроке.|قد تحتاج إلى شرح أوضح في الدرس الأساسي.
 by_ast|By teacher|O‘qituvchilar bo‘yicha|По преподавателям|حسب المعلم
-all_s|All sessions|Barcha uchrashuvlar|Все встречи|كل الجلسات
-content_p|What is ready and which questions students find hardest.|Nima tayyor va qaysi savollar eng qiyin.|Что готово и какие вопросы самые трудные.|ما الجاهز وأي الأسئلة أصعب.
-topics_ready|syllabus topics ready|dastur mavzusi tayyor|тем программы готово|مواضيع جاهزة
-questions_n|Questions with explanations|Izohli savollar|Вопросов с объяснением|أسئلة مشروحة
-syl_t|CPSS syllabus|CPSS dasturi|Программа CPSS|منهج CPSS
-syl_p|Parts and weights from the AAOIFI study text, 2024 edition.|Qismlar va ulushlar AAOIFI o‘quv matnidan, 2024-yil nashri.|Части и веса из учебника AAOIFI, издание 2024.|الأجزاء والأوزان من كتاب أيوفي، طبعة 2024.
+all_s|All extra lessons|Barcha qo‘shimcha darslar|Все доп. занятия|كل الدروس الإضافية
+content_p|What is ready and which questions are the hardest.|Nimalar tayyor va qaysi savollar eng qiyin.|Что готово и какие вопросы самые трудные.|ما الجاهز وأي الأسئلة أصعب.
+topics_ready|topics ready|mavzu tayyor|тем готово|مواضيع جاهزة
+questions_n|Questions with explanations|Izohli savollar|Вопросов с объяснением|أسئلة مع شرح
+syl_t|CPSS programme|CPSS dasturi|Программа CPSS|برنامج CPSS
+syl_p|From the official AAOIFI study text, 2024 edition.|AAOIFI rasmiy o‘quv qo‘llanmasidan, 2024-yil nashri.|Из официального учебника AAOIFI, издание 2024 года.|من الكتاب الدراسي الرسمي لأيوفي، طبعة 2024.
 ready|Ready|Tayyor|Готово|جاهز
 ready_t|Ready topics|Tayyor mavzular|Готовые темы|المواضيع الجاهزة
 rcq|(rules · cards · questions)|(qoida · kartochka · savol)|(правила · карточки · вопросы)|(قواعد · بطاقات · أسئلة)
 hard_q|Hardest questions|Eng qiyin savollar|Самые трудные вопросы|أصعب الأسئلة
-hard_q_p|Based on topic tests.|Mavzu testlari asosida.|По результатам тестов.|حسب اختبارات المواضيع.
-month_t|Management report|Rahbariyat uchun hisobot|Отчёт для руководства|تقرير للإدارة
-m_learn|Groups and learning results|Guruhlar va o‘qish natijalari|Группы и результаты|المجموعات والنتائج
+hard_q_p|According to the test results.|Test natijalariga ko‘ra.|По результатам тестов.|بحسب نتائج الاختبارات.
+month_t|Report for management|Rahbariyat uchun hisobot|Отчёт для руководства|تقرير للإدارة
+m_learn|How the groups study|Guruhlar qanday o‘qiyapti|Как учатся группы|كيف تدرس المجموعات
 m_money|Payments|To‘lovlar|Платежи|المدفوعات
-m_weak|Rules students get wrong most often|O‘quvchilar eng ko‘p xato qiladigan qoidalar|Правила с наибольшим числом ошибок|القواعد الأكثر خطأً
-m_risk|Students who need attention|E’tibor kerak bo‘lgan o‘quvchilar|Студенты, требующие внимания|طلاب بحاجة إلى متابعة
-set_brand|Your brand|Sizning brendingiz|Ваш бренд|علامتكم
-brand_l|Name shown in all three apps and on reports|Uchala ilova va hisobotlarda chiqadigan nom|Название во всех приложениях и отчётах|الاسم في التطبيقات الثلاثة والتقارير
-brand_p|"Mezon Academy" is a placeholder name.|«Mezon Academy» — vaqtinchalik nom.|«Mezon Academy» — временное название.|«Mezon Academy» اسم مؤقت.
-set_sup|Support sessions|Yakka uchrashuvlar|Индивидуальные встречи|جلسات الدعم
-set_quota|Sessions per student per week|Bir o‘quvchiga haftasiga nechta uchrashuv|Встреч на студента в неделю|جلسات لكل طالب أسبوعيًا
-set_cancel|Free cancellation, hours before start|Bepul bekor qilish, necha soat oldin|Бесплатная отмена, часов до начала|الإلغاء المجاني، ساعات قبل البدء
+m_weak|The hardest rules for students|O‘quvchilar eng ko‘p qiynalayotgan qoidalar|Самые трудные для студентов правила|أصعب القواعد على الطلاب
+m_risk|Students who need help|Yordam kerak bo‘lgan o‘quvchilar|Студенты, которым нужна помощь|طلاب يحتاجون إلى مساعدة
+set_brand|Name of your centre|Markazingiz nomi|Название вашего центра|اسم مركزكم
+brand_l|This name appears in all three apps and in the reports|Bu nom uchala ilova va hisobotlarda chiqadi|Это название видно во всех приложениях и отчётах|يظهر هذا الاسم في التطبيقات الثلاثة والتقارير
+brand_p|You can change this name at any time.|Bu nomni istalgan vaqtda o‘zgartirish mumkin.|Это название можно изменить в любой момент.|يمكن تغيير هذا الاسم في أي وقت.
+demo_note|Demo version. This is not an official Al Muamalat service. Names, results and payments are made up.|Demo versiya. Bu Al Muamalatning rasmiy xizmati emas. Ismlar, natijalar va to‘lovlar o‘ylab topilgan.|Демоверсия. Это не официальный сервис Al Muamalat. Имена, результаты и платежи вымышлены.|نسخة تجريبية وليست خدمة رسمية من Al Muamalat. الأسماء والنتائج والمدفوعات غير حقيقية.
+set_sup|Extra lessons|Qo‘shimcha darslar|Дополнительные занятия|الدروس الإضافية
+set_quota|How many extra lessons a student can take a week|Bir o‘quvchi haftasiga nechta qo‘shimcha dars olishi mumkin|Сколько доп. занятий в неделю может взять студент|كم درسًا إضافيًا يحق للطالب أسبوعيًا
+set_cancel|How many hours before the start a lesson can be cancelled freely|Dars boshlanishidan necha soat oldin bemalol bekor qilish mumkin|За сколько часов до начала можно свободно отменить занятие|قبل كم ساعة يمكن إلغاء الدرس بحرية
 group_name|Group name|Guruh nomi|Название группы|اسم المجموعة
 course|Course|Kurs|Курс|الدورة
 days_l|Lesson days|Dars kunlari|Дни занятий|أيام الدروس
 start_d|Start date|Boshlanish sanasi|Дата начала|تاريخ البدء
-cap|Places|O‘rinlar soni|Мест|المقاعد
-create|Create group|Guruh ochish|Создать группу|إنشاء المجموعة
-pick_day|Choose at least one lesson day.|Kamida bitta dars kunini tanlang.|Выберите хотя бы один день.|اختر يومًا واحدًا على الأقل.
-name_used|This group name already exists.|Bunday guruh nomi bor.|Такая группа уже есть.|اسم المجموعة موجود.
-group_ok|Group created. Both teachers are notified|Guruh ochildi. Ikkala o‘qituvchiga xabar yuborildi|Группа создана, преподаватели уведомлены|أُنشئت المجموعة وأُبلغ المعلمان
-rep_title|Homework report|Uy vazifasi hisoboti|Отчёт о домашнем задании|تقرير الواجب
-lb_note|Points reward effort and accuracy and start again every Monday. "Around me" shows the top three and your neighbours.|Ball mehnat va aniqlik uchun beriladi, har dushanba yangidan boshlanadi. «Atrofimda» — birinchi uchlik va qo‘shnilaringiz.|Баллы — за усилия и точность, каждый понедельник с нуля. «Рядом» — тройка лидеров и соседи.|النقاط للجهد والدقة وتبدأ من جديد كل إثنين. «حولي» يعرض الثلاثة الأوائل وجيرانك.`;
-const I18N={en:{_name:"English"},uz:{_name:"O‘zbekcha"},ru:{_name:"Русский"},ar:{_name:"العربية"}};
+cap|Number of places|O‘rinlar soni|Количество мест|عدد المقاعد
+create|Open the group|Guruhni ochish|Открыть группу|فتح المجموعة
+pick_day|Choose at least one day.|Kamida bitta kunni tanlang.|Выберите хотя бы один день.|اختر يومًا واحدًا على الأقل.
+name_used|A group with this name already exists.|Bunday nomli guruh bor.|Группа с таким названием уже есть.|توجد مجموعة بهذا الاسم.
+group_ok|The group is open. Both teachers have been told.|Guruh ochildi. Ikkala o‘qituvchiga ham xabar berildi.|Группа открыта. Оба преподавателя получили сообщение.|فُتحت المجموعة وأُبلغ المعلمان.
+nav_results|My results|Natijalarim|Мои результаты|نتائجي
+nav_profile|Profile|Profil|Профиль|حسابي
+nav_rep|Reports|Hisobotlar|Отчёты|التقارير
+rules_tip|Tap a rule to read it in full. Mark it when it is clear.|To‘liq o‘qish uchun qoidani bosing. Tushunsangiz, belgilab qo‘ying.|Нажмите на правило, чтобы прочитать полностью. Отметьте, когда станет понятно.|اضغط القاعدة لقراءتها كاملة، ثم علّمها عند فهمها.
+q5_t|5 quick questions|5 ta tezkor savol|5 быстрых вопросов|5 أسئلة سريعة
+q5_p|About 3 minutes. Topics you have already studied.|3 daqiqacha vaqt oladi. O‘tilgan mavzulardan.|Около 3 минут. По пройденным темам.|نحو 3 دقائق من المواضيع التي درستها.
+q5_s|Start|Boshlash|Начать|ابدأ
+hw_now|To do now|Hozirgi vazifa|Сейчас|الواجب الحالي
+hw_done|Done|Bajarilgan|Выполнено|المنجز
+hw_later|Next topics|Keyingi mavzular|Следующие темы|المواضيع القادمة
+hw_rep|Repeat|Takrorlash|Повторение|المراجعة
+more_an|Detailed analysis|Batafsil tahlil|Подробный анализ|تحليل مفصل
+bk_booked2|Booked|Belgilangan|Назначено|محجوز
+wz_step|Step {i} of 3|{i}-qadam, jami 3 ta|Шаг {i} из 3|الخطوة {i} من 3
+wz_check|Check and confirm|Tekshirib, tasdiqlang|Проверьте и подтвердите|راجع ثم أكّد
+add_cal|Add to calendar|Taqvimga qo‘shish|Добавить в календарь|إضافة إلى التقويم
+step_cards_n|Cards|Kartochkalar|Карточек|البطاقات
+how_t|How the app works|Ilovadan qanday foydalaniladi|Как пользоваться приложением|كيف تستخدم التطبيق
+how_ok|Got it|Tushunarli|Понятно|فهمت
+hs1|After each lesson do the homework in 4 steps: learn, cards, practice, test.|Har bir darsdan keyin uy vazifasini 4 qadamda bajaring: o‘rganish, kartochkalar, mashq va test.|После каждого урока выполняйте задание в 4 шага: теория, карточки, практика, тест.|بعد كل درس أنجز الواجب في أربع خطوات: الشرح ثم البطاقات ثم التدريب ثم الاختبار.
+hs2|If something is unclear, book an extra lesson of 20 or 30 minutes.|Biror narsa tushunarsiz bo‘lsa, 20 yoki 30 daqiqalik qo‘shimcha darsga yoziling.|Если что-то непонятно, запишитесь на дополнительное занятие на 20 или 30 минут.|إن لم يتضح لك شيء فاحجز درسًا إضافيًا لمدة 20 أو 30 دقيقة.
+hs3|Your progress and the teacher's comments are in "My results".|Natijalaringiz va o‘qituvchi izohlari «Natijalarim» bo‘limida turadi.|Ваши успехи и комментарии преподавателя — в разделе «Мои результаты».|تجد تقدمك وتعليقات المعلم في «نتائجي».
+hl1|"Today" shows your next lesson and who needs help.|«Bugun» bo‘limida keyingi darsingiz va yordam kerak bo‘lgan o‘quvchilar ko‘rinadi.|В разделе «Сегодня» видны ближайший урок и студенты, которым нужна помощь.|يعرض قسم «اليوم» درسك القادم ومن يحتاج إلى مساعدة.
+hl2|The app checks the homework. You only write a comment.|Uy vazifasini ilova tekshiradi. Siz faqat izoh yozasiz.|Задания проверяет приложение. Вы только пишете комментарий.|يصحح التطبيق الواجبات، وتكتب أنت التعليق فقط.
+hl3|If a student is struggling, send them to the support teacher with one tap.|O‘quvchi qiynalayotgan bo‘lsa, uni bir bosishda yordamchi o‘qituvchiga yuboring.|Если студенту трудно, направьте его к ассистенту одним нажатием.|إن واجه طالب صعوبة فأحله إلى المعلم المساعد بضغطة واحدة.
+ha1|Mark your free time. Students book extra lessons themselves.|Bo‘sh vaqtingizni belgilang. O‘quvchilar qo‘shimcha darsga o‘zlari yoziladi.|Отметьте свободное время. Студенты запишутся на доп. занятия сами.|حدد أوقات فراغك، ويحجز الطلاب الدروس الإضافية بأنفسهم.
+ha2|During the lesson, send questions to the student's screen and see the answer at once.|Dars paytida o‘quvchining ekraniga savol yuboring va javobini darhol ko‘ring.|Во время занятия отправляйте вопросы на экран студента и сразу видьте ответ.|أثناء الدرس أرسل الأسئلة إلى شاشة الطالب وشاهد إجابته فورًا.
+ha3|At the end, write a short conclusion. The student and the main teacher will see it.|Oxirida qisqacha xulosa yozing. Uni o‘quvchi va asosiy o‘qituvchi ko‘radi.|В конце напишите короткий вывод. Его увидят студент и основной преподаватель.|في النهاية اكتب خلاصة قصيرة يراها الطالب والمعلم الرئيسي.
+hd1|Open groups and choose two teachers for each.|Guruh oching va har biriga ikki o‘qituvchi tanlang.|Открывайте группы и назначайте по два преподавателя.|افتح المجموعات واختر لكل منها معلمَين.
+hd2|Follow payments and remind those who are late.|To‘lovlarni kuzating, kechikkanlarga eslatma yuboring.|Следите за оплатой и напоминайте тем, кто задерживает.|تابع المدفوعات وذكّر المتأخرين.
+hd3|Download a one-page report for management every month.|Har oy rahbariyat uchun bir sahifalik hisobotni yuklab oling.|Каждый месяц скачивайте отчёт для руководства на одну страницу.|نزّل كل شهر تقريرًا من صفحة واحدة للإدارة.
+prac_q|practice question|mashq savoli|учебный вопрос|سؤال تدريبي
+hadith_b|Hadith of Bilal|Bilol (r.a.) hadisi|Хадис о Билале|حديث بلال`;
+const I18N={en:{_name:"English"},uz:{_name:"O‘zbekcha"},uzc:{_name:"Ўзбекча"},ru:{_name:"Русский"},ar:{_name:"العربية"}};
 K.split("\n").forEach(l=>{const p=l.split("|");if(p.length<5)return;I18N.en[p[0]]=p[1];I18N.uz[p[0]]=p[2];I18N.ru[p[0]]=p[3];I18N.ar[p[0]]=p[4]});
+
+/* Uzbek Latin -> Cyrillic, applied to what is on screen when the reader chooses Kirill */
+const CX={kalkulyator:"калькулятор",aksiya:"акция",iyul:"июль",iyun:"июнь",yanvar:"январь",fevral:"февраль",aprel:"апрель",sentabr:"сентябрь",oktabr:"октябрь",noyabr:"ноябрь",dekabr:"декабрь",kompyuter:"компьютер"};
+const CM={a:"а",b:"б",c:"к",d:"д",e:"е",f:"ф",g:"г",h:"ҳ",i:"и",j:"ж",k:"к",l:"л",m:"м",n:"н",o:"о",p:"п",q:"қ",r:"р",s:"с",t:"т",u:"у",v:"в",w:"в",x:"х",y:"й",z:"з"};
+const KEEP=/^(AAOIFI|CPSS|SS|PDF|USD|EUR|UZS|VIN|LIBOR|CSV|IMBT|HJ|IB|Payme|Click|Uzum|Telegram|YouTube|Zoom|Excel|English|A|B|C|D|t)$/;
+function cyrW(w){if(KEEP.test(w))return w;const lo=w.toLowerCase();for(const k in CX)if(lo.startsWith(k)){const r=CX[k].replace(/ь$/,lo.length>k.length?"":"ь")+cyrW(w.slice(k.length));return w[0]!==lo[0]?r[0].toUpperCase()+r.slice(1):r}
+ let s=lo.replace(/[‘ʻ`]/g,"‘").replace(/[’ʼ']/g,"’").replace(/tsiya/g,"ция").replace(/tsenz/g,"ценз").replace(/protsent/g,"процент"),o="";
+ for(let i=0;i<s.length;i++){const c=s[i],n=s[i+1],p=s[i-1];if((c==="o"||c==="g")&&n==="‘"){o+=c==="o"?"ў":"ғ";i++}else if(c==="s"&&n==="h"){o+="ш";i++}else if(c==="c"&&n==="h"){o+="ч";i++}else if(c==="y"&&n==="o"&&s[i+2]==="‘"){o+="йў";i+=2}else if(c==="y"&&"aoue".includes(n||"-")){o+={a:"я",o:"ё",u:"ю",e:"е"}[n];i++}else if(c==="e")o+=!p||/[aouie‘’-]/.test(p)&&p!=="’"?"э":"е";else if(c==="’")o+="ъ";else o+=CM[c]||c}
+ if(w===w.toUpperCase()&&w.length>1&&/[A-Z]{2}/.test(w))return o.toUpperCase();return w[0]!==lo[0]?o[0].toUpperCase()+o.slice(1):o}
+const cyrS=s=>/[A-Za-z]/.test(s)?s.replace(/Al Muamalat|https?:\S+|[A-Z]{1,5}-\d+|\d+[A-Za-z]\b|[A-Za-z‘’ʻʼ'`]+/g,m=>/^Al Mu|^http|\d/.test(m)?m:cyrW(m)):s;
+function cyrDom(r){const skip=e=>e&&e.closest&&e.closest('[lang=en],[lang=ar],[lang=ru],[translate=no],script,style,textarea,.star');if(r.nodeType===3){if(!skip(r.parentElement)){const v=cyrS(r.data);if(v!==r.data)r.data=v}return}if(r.nodeType!==1||skip(r))return;
+ const w=document.createTreeWalker(r,4),a=[];while(w.nextNode())a.push(w.currentNode);a.forEach(n=>{if(!skip(n.parentElement)){const v=cyrS(n.data);if(v!==n.data)n.data=v}});[r,...r.querySelectorAll("[placeholder],[title],[aria-label]")].forEach(e=>["placeholder","title","aria-label"].forEach(k=>{const v=e.getAttribute&&e.getAttribute(k);if(v&&!skip(e)){const z=cyrS(v);if(z!==v)e.setAttribute(k,z)}}))}
 
 /* ===== core: utilities, language, dates, shared data ===== */
 const IDLE=120,PASS=70,TESTN=10,LANGS=["uz","en","ru","ar"],FS=[15,17,19,22],THEMES=["light","warm","dark"],GOALS=[15,30,45,60];
-const SKEY="if-student-v2",KEY={student:SKEY,teacher:"if-teacher-v2"+(new URLSearchParams(location.search).get("slot")||""),admin:"if-admin-v2"}[APP],DBK="if-platform-v2",DBV=4;
+const SKEY="if-student-v2",KEY={student:SKEY,teacher:"if-teacher-v2"+(new URLSearchParams(location.search).get("slot")||""),admin:"if-admin-v2"}[APP],DBK="if-platform-v2",DBV=6;
 const USER={id:"s0",name:"Alijon Valiyev",first:"Alijon",pass:"Alijon25"};
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
 const esc=s=>String(s==null?"":s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
@@ -1561,8 +1627,9 @@ const pct=(a,b)=>b?Math.round(a/b*100):0,avgOf=a=>a.length?Math.round(a.reduce((
 const nf=n=>Math.round(n).toLocaleString(S.lang==="en"?"en-US":"ru-RU").replace(/\u00a0/g," "),som=n=>nf(n)+" "+t("som");
 const cut=(s,n)=>s.length>n?s.slice(0,n-1).replace(/\s+\S*$/,"").replace(/[\s,;:(«—-]+$/,"")+"…":s;
 const ini=n=>n.split(" ").slice(0,2).map(w=>w[0]).join("");
-function applyPrefs(){const h=document.documentElement;h.lang=S.lang==="uz"?"uz-Latn":S.lang;h.dir=S.lang==="ar"?"rtl":"ltr";h.dataset.theme=S.theme;h.dataset.app=APP;h.style.fontSize=FS[S.fs]+"px"}
-const brand=()=>DB&&DB.set.brand||"Mezon Academy";
+function applyPrefs(){const h=document.documentElement;h.lang=S.lang==="uz"?"uz-Latn":S.lang;h.dir=S.lang==="ar"?"rtl":"ltr";h.dataset.theme=S.theme;h.dataset.app=APP;h.dataset.cyr=S.lang==="uz"&&S.cyr?1:"";h.style.fontSize=FS[S.fs]+"px"}
+const refT=r=>r.replace(/Study text/g,t("study_text")).replace(/practice (Q\d+)/g,(m,q)=>t("prac_q")+" "+q).replace("Hadith of Bilal",t("hadith_b")).replace(/Mock QID/g,"AAOIFI №").replace(" (scope)","");
+const brand=()=>DB&&DB.set.brand||"Al Muamalat";
 
 /* ===== student engine (also used to seed demo data) ===== */
 function fresh(){return{v:2,lang:"uz",theme:"light",fs:1,qmode:"exam",goal:30,logged:false,time:{},xp:{},tp:Object.fromEntries(T.map(x=>[x.id,{rules:{},cards:{},ans:{},tests:[],pi:0}])),log:[],rev:{},reports:[],test:null}}
@@ -1586,7 +1653,7 @@ function makeReport(id,rid,R,pc,ok){const tp=byId[id],x=st(id),pr=tp.qs.filter(q
 function shuffle(a){a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
 function weakRules(answers){const g={};answers.forEach(a=>{const q=QB[a.q];if(!q)return;const k=q.tp+"|"+q.rule;g[k]=g[k]||{tp:q.tp,r:q.rule,n:0,w:0};g[k].n++;if(a.a!==q.a)g[k].w++});return Object.values(g).filter(x=>x.w).sort((a,b)=>b.w/b.n-a.w/a.n||b.w-a.w)}
 
-function seedStudent(){const keep=lsGet(SKEY)||{},base=fresh();["lang","theme","fs","qmode","goal","logged"].forEach(k=>{if(keep[k]!=null)base[k]=keep[k]});const bak=S;S=base;
+function seedStudent(){const keep=lsGet(SKEY)||{},base=fresh();["lang","cyr","theme","fs","qmode","goal","logged"].forEach(k=>{if(keep[k]!=null)base[k]=keep[k]});const bak=S;S=base;
  [[-6,1740,{riba:1740},{learn:900,cards:300,practice:540}],[-5,2280,{riba:1500,ss31:780},{practice:600,test:720,learn:960}],[-4,1260,{ss31:1260},{learn:900,cards:360}],[-3,2460,{ss31:2460},{practice:1100,test:820,review:540}],[-2,900,{ss25:900},{learn:900}],[-1,2040,{ss25:1500,ss31:540},{learn:700,cards:300,practice:500,review:540}],[0,660,{ss25:660},{practice:660}]].forEach(([o,tt,tp,act])=>{S.time[dkey(o)]={t:tt,tp,act}});
  const day=(o,h)=>kd(dkey(o),(h||19)+":00").getTime(),alt=q=>(q.a+1)%(q.type==="tf"?2:4);
  const prac=(id,wrong,unsure,o)=>{const tp=byId[id];tp.rules.forEach((_,i)=>st(id).rules[i]=1);tp.cards.forEach((_,i)=>st(id).cards[i]=1);tp.qs.forEach((q,i)=>record(q,wrong.includes(q.id)?alt(q):q.a,unsure.includes(q.id)?"u":"s","practice",20000,day(o)+i*6e4));st(id).pi=tp.qs.length};
@@ -1605,7 +1672,7 @@ function cells(a,b){const o=[];let[h,m]=a.split(":").map(Number);const[H,M]=b.sp
 const ALLC=cells("09:00","22:00");
 function groupDates(days,past,fut){const a=[],b=[];for(let i=1;a.length<past;i++){const k=dkey(-i);if(days.includes(dow(k)))a.unshift(k)}for(let i=0;b.length<fut;i++){const k=dkey(i);if(days.includes(dow(k)))b.push(k)}return a.concat(b)}
 function buildDB(keepSet){const R=rng(11),pick=a=>a[Math.floor(R()*a.length)];const s0=seedStudent();
- const db={v:DBV,seed:dkey(),rev:1,set:Object.assign({brand:"Mezon Academy",quota:2,cancelH:12,pass:70,examDate:""},keepSet||{}),
+ const db={v:DBV,seed:dkey(),rev:1,set:Object.assign({brand:"Al Muamalat",quota:2,cancelH:12,pass:70,examDate:""},keepSet||{}),
  staff:[{id:"L1",role:"lecturer",name:"Anvar Salimov",pass:"Anvar25",sp:{en:"Lead lecturer, CPSS",uz:"Bosh ma’ruzachi, CPSS",ru:"Ведущий лектор, CPSS",ar:"المحاضر الرئيس، CPSS"}},{id:"L2",role:"lecturer",name:"Kamron Yusupov",pass:"Kamron25",sp:{en:"Lecturer, Islamic banking",uz:"Ma’ruzachi, Islomiy bank ishi",ru:"Лектор, исламский банкинг",ar:"محاضر، المصرفية الإسلامية"}},
   {id:"A1",role:"assistant",name:"Nilufar Rashidova",pass:"Nilufar25",sp:{en:"Support teacher",uz:"Yordamchi o‘qituvchi",ru:"Ассистент преподавателя",ar:"معلمة مساندة"}},{id:"A2",role:"assistant",name:"Otabek Sobirov",pass:"Otabek25",sp:{en:"Support teacher",uz:"Yordamchi o‘qituvchi",ru:"Ассистент преподавателя",ar:"معلم مساند"}}],
  courses:[{id:"cpss",name:{en:"CPSS exam preparation",uz:"CPSS imtihoniga tayyorlov",ru:"Подготовка к CPSS",ar:"التحضير لاختبار CPSS"},price:5500000,lessons:30},{id:"ibf",name:{en:"Islamic banking for bank staff",uz:"Bank xodimlari uchun Islomiy bank ishi",ru:"Исламский банкинг для сотрудников банков",ar:"المصرفية الإسلامية لموظفي البنوك"},price:4200000,lessons:16}],
@@ -1675,6 +1742,56 @@ const usedQuota=(sid,k)=>DB.bookings.filter(b=>b.s===sid&&weekOf(b.date)===weekO
 const myNotes=()=>DB.notes.filter(n=>n.to===ME()||(APP==="student"&&n.to===stu(USER.id).g)).sort((a,b)=>b.ts-a.ts),unread=()=>myNotes().filter(n=>!n.rd[ME()]).length;
 function noteText(n){const v=n.v||{};return t(n.k,{s:v.s?stu(v.s).name:"",by:v.by?who(v.by):"",tp:v.tp?tpFull(v.tp):"",d:v.date?rel(v.date)+", "+v.time:"",x:v.x!=null?v.x:"",g:v.g?(grp(v.g)||{}).name:""})}
 
+/* short plain headline for every rule: en | uz | ru | ar */
+const RT={riba:`Extra charged for time on a loan is Riba|Qarzda vaqt evaziga olingan ortiqcha pul ribodir|Надбавка за время по займу — это риба|الزيادة على القرض مقابل الأجل ربا
+Six ribawi items: equal and hand to hand|Olti xil mol: teng miqdorda va qo‘lma-qo‘l|Шесть товаров: поровну и из рук в руки|الأصناف الستة: مثلًا بمثل ويدًا بيد
+Three cases of exchange|Almashtirishning uch holati|Три случая обмена|حالات المبادلة الثلاث
+Money by itself does not earn profit|Pul o‘z-o‘zidan foyda keltirmaydi|Деньги сами по себе не приносят прибыль|النقود لا تدرّ ربحًا بذاتها
+Any benefit agreed for the lender is Riba|Qarz beruvchiga shart qilingan har qanday manfaat ribodir|Любая выгода, оговорённая для кредитора, — риба|كل منفعة مشروطة للمقرض ربا
+What a valid contract consists of|To‘g‘ri shartnoma nimalardan iborat|Из чего состоит действительный договор|أركان العقد الصحيح
+Valid, void and voidable contracts|Sahih, botil va fosid shartnomalar|Действительный, ничтожный и порочный договор|العقد الصحيح والباطل والفاسد
+When a promise becomes binding|Va’da qachon majburiy bo‘ladi|Когда обещание становится обязательным|متى يصبح الوعد ملزمًا`,
+ss31:`Gharar spoils a contract only with 4 conditions|G‘arar shartnomani faqat 4 shart bilan buzadi|Гарар портит договор только при 4 условиях|لا يفسد الغرر العقد إلا بأربعة شروط
+Three degrees of Gharar|G‘ararning uch darajasi|Три степени гарара|درجات الغرر الثلاث
+Gharar in a secondary part is forgiven|Ikkinchi darajali qismdagi g‘arar kechiriladi|Гарар во второстепенной части прощается|يُغتفر الغرر في التابع
+Gharar is allowed when there is real need|Haqiqiy zarurat bo‘lsa, g‘ararga ruxsat bor|При реальной нужде гарар допускается|يجوز الغرر عند الحاجة المعتبرة
+When the agreement itself is unclear|Kelishuvning o‘zi noaniq bo‘lsa|Когда неясно само соглашение|الغرر في صيغة العقد
+When the goods are unclear|Tovar noaniq bo‘lsa|Когда неясен сам товар|الغرر في المبيع
+The price must be clear|Narx aniq bo‘lishi kerak|Цена должна быть ясной|يجب أن يكون الثمن معلومًا
+Other cases that make a sale void|Savdoni botil qiladigan boshqa holatlar|Другие случаи, когда продажа ничтожна|حالات أخرى تبطل البيع
+Easier rules for pledge, guarantee and agency|Garov, kafillik va vakillikdagi yengilliklar|Послабления для залога, поручительства и агентства|التخفيف في الرهن والكفالة والوكالة`,
+ss25:`Four ways to combine contracts|Shartnomalarni birlashtirishning to‘rt usuli|Четыре способа объединить договоры|أربع صور لجمع العقود
+How prices and terms can be set|Narx va shartlar qanday belgilanadi|Как задаются цены и условия|كيف تُحدد الأثمان والشروط
+Combining contracts is allowed in principle|Shartnomalarni birlashtirish aslida joiz|Объединять договоры в принципе можно|الأصل جواز جمع العقود
+Ban 1: a sale tied to a loan|1-taqiq: qarzga bog‘langan savdo|Запрет 1: продажа, связанная с займом|المنع الأول: بيع مشروط بقرض
+Bans 2 and 3: a trick or an excuse for Riba|2- va 3-taqiq: ribo uchun hiyla yoki bahona|Запреты 2 и 3: уловка или предлог для рибы|المنع الثاني والثالث: حيلة الربا وذريعته
+Ban 4: contracts that contradict each other|4-taqiq: bir-biriga zid shartnomalar|Запрет 4: договоры, которые противоречат друг другу|المنع الرابع: العقود المتضادة
+Easier rules for a secondary contract|Qo‘shimcha shartnomaga beriladigan yengilliklar|Послабления для второстепенного договора|التخفيف في العقد التابع
+Arranging things in advance: when it is allowed|Oldindan kelishib olish qachon joiz|Когда можно договариваться заранее|متى تجوز المواطأة
+Written arrangements and promises are binding|Yozilgan kelishuv va va’dalar majburiy|Записанные договорённости и обещания обязательны|المواطأة والوعود المكتوبة ملزمة`,
+ss1:`Three conditions of currency exchange|Valyuta almashtirishning uch sharti|Три условия обмена валюты|شروط الصرف الثلاثة
+Forwards and futures are forbidden|Forvard va fyuchers taqiqlangan|Форварды и фьючерсы запрещены|العقود الآجلة والمستقبليات محرمة
+Permitted ways to protect against rate changes|Kurs o‘zgarishidan himoyalanishning joiz yo‘llari|Дозволенные способы защиты от скачков курса|طرق التحوط الجائزة
+Paying a debt in another currency|Qarzni boshqa valyutada to‘lash|Погашение долга в другой валюте|وفاء الدين بعملة أخرى
+Only the part handed over is valid|Faqat topshirilgan qismi haqiqiy bo‘ladi|Действительна только переданная часть|يصح الصرف فيما قُبض فقط
+What counts as receiving the money|Pul qachon qabul qilingan hisoblanadi|Когда деньги считаются полученными|متى يُعد المال مقبوضًا
+Acting through an agent, phone or app|Vakil, telefon yoki ilova orqali kelishish|Сделка через агента, телефон или приложение|التعاقد بالوكيل أو الهاتف أو التطبيق
+A promise may bind only one side|Va’da faqat bir tarafni majburlashi mumkin|Обещание может обязывать только одну сторону|لا يُلزم الوعد إلا طرفًا واحدًا
+Money transfers are fine, margin trading is not|Pul o‘tkazish joiz, marja savdosi joiz emas|Переводы можно, маржинальную торговлю нельзя|التحويل جائز والمتاجرة بالهامش ممنوعة`,
+ss8:`The client applies and the bank checks the offer|Mijoz ariza beradi, bank taklifni o‘rganadi|Клиент подаёт заявку, банк изучает предложение|طلب العميل ودراسة العرض
+The bank buys from a third party|Bank tovarni uchinchi shaxsdan oladi|Банк покупает у третьего лица|تشتري المؤسسة من طرف ثالث
+Where Murabahah cannot be used|Murobaha qo‘llanmaydigan holatlar|Где мурабаху применять нельзя|حيث لا تجوز المرابحة
+The promise may bind only the client|Va’da faqat mijozni majburlashi mumkin|Обещание может обязывать только клиента|يجوز أن يُلزم الوعد العميل وحده
+Which fees the bank may take|Bank qaysi haqlarni olishi mumkin|Какие комиссии может брать банк|الرسوم التي تجوز للمؤسسة
+Deposit before the sale and down payment at the sale|Savdodan oldingi garov va savdodagi zaklad|Задаток до продажи и аванс при продаже|هامش الجدية والعربون
+First the bank owns, then it sells|Bank avval egalik qiladi, keyin sotadi|Сначала банк владеет, потом продаёт|تتملك المؤسسة أولًا ثم تبيع
+The bank carries the risk until it sells|Sotguncha xatar bankning zimmasida|До продажи риск несёт банк|تتحمل المؤسسة المخاطر حتى البيع
+Which costs may be added to the price|Tannarxga qaysi xarajatlar kiradi|Какие расходы входят в себестоимость|ما يدخل في التكلفة
+Price and profit are fixed at signing|Narx va foyda imzolashda qat’iy belgilanadi|Цена и прибыль фиксируются при подписании|يُحدد الثمن والربح عند التوقيع
+What is allowed after the sale|Savdodan keyin nimalar joiz|Что допустимо после продажи|ما يجوز بعد البيع`};
+for(const k in RT)RT[k]=RT[k].split("\n").map(l=>{const p=l.split("|");return{en:p[0],uz:p[1],ru:p[2],ar:p[3]}});
+const rT=(tp,i)=>L(RT[tp][i]);
+
 /* ---------- visual guides ---------- */
 const VS={g:[true,true,true,true]};
 function gharChecker(){const lab=["v_g1","v_g2","v_g3","v_g4"],all=VS.g.every(Boolean);
@@ -1718,18 +1835,25 @@ const SM={d:["done","✓"],p:["prog","●"],f:["fail","✗"],n:["new","–"],o:[
 function cellSt(s,g,tp){const p=DB.prog[s].st[tp];if(p.s==="d")return"d";if(p.best>=0&&p.best<PASS)return"f";return given(g).includes(tp)&&hwOverdue(g,tp)?"o":p.s}
 const stMark=(c,x)=>`<span class="st ${c}" title="${t("st_"+SM[c][0])}">${x!=null&&x>=0?x:SM[c][1]}</span>`;
 
-function shell(o){const p=route()[0],main=NAV().filter(n=>!n.h),n5=APP==="student"?main.slice(0,5):main.slice(0,4).concat({r:"more",i:"menu",k:"nav_more",on:["more","settings"].concat(main.slice(4).flatMap(n=>n.on||[n.r])),b:main.slice(4).reduce((a,n)=>a+(n.b||0),0)});const li=(n,m)=>`<a href="#/${n.r}" class="${n.on?n.on.includes(p):p===n.r?"on":""}${(n.on?n.on.includes(p):p===n.r)?" on":""}">${ic(n.i)}<span>${t(n.k)}</span>${badge(n.b)}</a>`;
- return `<header class="top"><div class="tl">${o.back?`<a class="iconbtn" href="#/${o.back}" aria-label="${t("back")}"><span class="flip">←</span></a>`:`<span class="logo">${STAR}</span>`}<div class="tt"><h1>${esc(o.title||brand())}</h1>${o.back?"":`<span>${t("app_"+(APP==="teacher"&&staff(S.uid).role==="assistant"?"assistant":APP))}</span>`}</div></div>
- <div class="tr">${APP==="student"?`<span class="pill" id="pill"></span>`:""}<button class="iconbtn" data-a="bell" aria-label="${t("notifications")}">${ic("bell")}${badge(unread())}</button><button class="iconbtn" data-a="quick" aria-label="${t("display")}">${ic("aa")}</button></div></header>
- <div class="wrap"><nav class="side" aria-label="${t("nav")}">${NAV().filter(n=>!n.m).map(n=>li(n)).join("")}<div class="me">${av(meName())}<div><b>${esc(meName())}</b><button class="linkbtn" data-a="logout">${t("logout")}</button></div></div></nav><nav class="bot" aria-label="${t("nav")}">${n5.map(n=>li(n)).join("")}</nav><main id="main">${o.body}</main></div>`}
+function shell(o){const p=route()[0],on=n=>(n.on||[n.r]).includes(p),li=n=>`<a href="#/${n.r}" class="${on(n)?"on":""}" ${on(n)?'aria-current="page"':""}>${ic(n.i)}<span>${t(n.k)}</span>${badge(n.b)}</a>`,me=p==="profile";
+ return `<header class="top"><div class="tl">${o.back?`<a class="iconbtn" href="#/${o.back}" aria-label="${t("back")}"><span class="flip">←</span></a>`:`<span class="logo">${STAR}</span>`}<div class="tt"><h1>${esc(o.back?o.title:brand())}</h1>${o.back?"":`<span>${t("app_"+(APP==="teacher"&&staff(S.uid).role==="assistant"?"assistant":APP))} · Demo</span>`}</div></div>
+ <div class="tr">${APP==="student"?`<span class="pill" id="pill"></span>`:""}<button class="iconbtn" data-a="bell" aria-label="${t("notifications")}">${ic("bell")}${badge(unread())}</button><a class="mebtn ${me?"on":""}" href="#/profile" aria-label="${t("nav_profile")}">${esc(ini(meName()))}</a></div></header>
+ <div class="wrap"><nav class="side" aria-label="${t("nav")}">${NAV().map(li).join("")}<a href="#/profile" class="mel ${me?"on":""}">${av(meName())}<span>${esc(meName())}</span></a></nav><nav class="bot" aria-label="${t("nav")}">${NAV().map(li).join("")}</nav><main id="main">${o.body}<p class="dnote noprint">${t("demo_note")}</p></main></div>`}
+/* second-level choice inside one section */
+const sub=(items)=>{const h=location.hash.replace(/^#\/?/,"")||"home";return `<nav class="sub">${items.map(([r,k])=>`<a href="#/${r}" class="${h.split("/")[0]===r?"on":""}">${t(k)}</a>`).join("")}</nav>`};
+const howCard=(p,x)=>`<section class="card how"><div class="row spread"><h3>${t("how_t")}</h3>${x?`<button class="linkbtn" data-a="howOk">${t("how_ok")}</button>`:""}</div><ol>${[1,2,3].map(i=>`<li>${t(p+i)}</li>`).join("")}</ol></section>`;
+const howP=()=>APP==="student"?"hs":APP==="admin"?"hd":staff(S.uid).role==="assistant"?"ha":"hl",howTop=()=>S.how===1?howCard(howP(),1):"";
+const linkRow=(r,i,k,x)=>`<a class="srow lrow" href="#/${r}">${ic(i,"big")}<span class="grow"><b>${t(k)}</b>${x?`<span class="muted small">${x}</span>`:""}</span>${arrow}</a>`;
+const vProfile=(o)=>`<section class="card prof">${av(meName(),"xl")}<div class="grow"><h2>${esc(meName())}</h2><p class="muted">${o.sub}</p></div><button class="btn ghost sm" data-a="logout">${t("logout")}</button></section>${o.top||""}<section class="card">${prefRows()}</section>${o.mid||""}${howCard(howP())}<section class="card"><h3>${t("reset")}</h3><p class="muted small">${t("reset_p")}</p><div class="row"><button class="btn ghost danger" data-a="reset">${t("reset")}</button>${o.end||""}</div></section>`;
 
 function vLogin(){const ac=ACCOUNTS();return `<div class="login"><div class="lcard"><div class="lhead">${STAR}<div><h1>${esc(brand())}</h1><p>${t(APP==="teacher"?"app_teach":"app_"+APP)}</p></div></div>
- <div class="langrow">${LANGS.map(l=>`<button class="chip ${S.lang===l?"on":""}" data-a="lang" data-v="${l}">${I18N[l]._name}</button>`).join("")}</div>
+ <div class="langrow">${langChips()}</div>
  <form id="lf"><label>${t("full_name")}<input id="lu" autocomplete="username" required placeholder="${t("name_ph")}"></label><label>${t("password")}<span class="pw"><input id="lp" type="password" autocomplete="current-password" required><button type="button" class="iconbtn sm" data-a="pw" aria-label="${t("show_pw")}">${ic("eye")}</button></span></label><p class="err" id="lerr" role="alert"></p><button class="btn wide" type="submit">${t("login")}</button></form>
- <div class="demoacc"><span class="muted small">${t("demo_acc")}</span>${ac.map((a,i)=>`<button class="card dacc" data-a="fill" data-v="${i}">${av(a.name)}<span><b>${esc(a.name)}</b><span class="muted small">${a.label}</span></span>${arrow}</button>`).join("")}</div></div></div>`}
-function doLogin(e){e.preventDefault();const u=$("#lu").value.trim().replace(/\s+/g," ").toLowerCase(),p=$("#lp").value,a=ACCOUNTS().find(a=>a.name.toLowerCase()===u&&a.pass===p);if(a){S.logged=true;S.uid=a.id;save(true);location.hash="#/home";render()}else{$("#lerr").textContent=t("login_err");$("#lp").value="";$("#lp").focus()}}
+ <div class="demoacc"><span class="muted small">${t("demo_acc")}</span>${ac.map((a,i)=>`<button class="card dacc" data-a="fill" data-v="${i}">${av(a.name)}<span><b>${esc(a.name)}</b><span class="muted small">${a.label}</span></span>${arrow}</button>`).join("")}</div><p class="dnote">${t("demo_note")}</p></div></div>`}
+function doLogin(e){e.preventDefault();const u=$("#lu").value.trim().replace(/\s+/g," ").toLowerCase(),p=$("#lp").value,a=ACCOUNTS().find(a=>(a.name.toLowerCase()===u||cyrS(a.name).toLowerCase()===u)&&a.pass===p);if(a){S.logged=true;S.uid=a.id;if(S.how==null)S.how=1;save(true);location.hash="#/home";render()}else{$("#lerr").textContent=t("login_err");$("#lp").value="";$("#lp").focus()}}
 
-const prefRows=()=>`<h3>${t("language")}</h3><div class="chips">${LANGS.map(l=>`<button class="chip ${S.lang===l?"on":""}" data-a="lang" data-v="${l}">${I18N[l]._name}</button>`).join("")}</div>
+const curL=()=>S.lang==="uz"&&S.cyr?"uzc":S.lang,langChips=()=>["uz","uzc","en","ru","ar"].map(l=>`<button class="chip ${curL()===l?"on":""}" translate="no" data-a="lang" data-v="${l}">${I18N[l]._name}</button>`).join(""),setL=v=>{S.cyr=v==="uzc"?1:0;S.lang=v==="uzc"?"uz":v};
+const prefRows=()=>`<h3>${t("language")}</h3><div class="chips">${langChips()}</div>
  <h3>${t("theme")}</h3><div class="chips">${THEMES.map(x=>`<button class="chip ${S.theme===x?"on":""}" data-a="theme" data-v="${x}"><i class="sw sw-${x}"></i>${t("th_"+x)}</button>`).join("")}</div>
  <h3>${t("text_size")}</h3><div class="chips">${FS.map((f,i)=>`<button class="chip ${S.fs===i?"on":""}" data-a="fs" data-v="${i}" style="font-size:${f}px" aria-label="${f}px">Aa</button>`).join("")}</div>`;
 function quick(){modal(`<h2>${t("display")}</h2>${prefRows()}<div class="row end"><button class="btn" data-a="closeM">${t("done")}</button></div>`)}
@@ -1738,19 +1862,19 @@ function bell(){const ns=myNotes().slice(0,20);modal(`<h2>${t("notifications")}<
 /* ---- lesson slides, made from the course content ---- */
 let PR=null;
 function slidesOf(id){const x=byId[id],o=[];o.push(`<div class="s-title">${STAR}<span class="code">${x.code}</span><h2>${esc(tpName(id))}</h2><p>${t("part")} ${x.part} · ${t("weight")}: ${x.weight}</p></div>`);
- o.push(`<h2>${t("sl_idea")}</h2><p class="s-big">${esc(L(x.overview))}</p>`);x.rules.forEach((r,i)=>o.push(`<div class="s-ref"><span class="code">${esc(r.ref)}</span><span class="muted">${t("rule")} ${i+1}/${x.rules.length}</span></div><p class="s-big">${esc(L(r.t))}</p>`));
+ o.push(`<h2>${t("sl_idea")}</h2><p class="s-big">${esc(L(x.overview))}</p>`);x.rules.forEach((r,i)=>o.push(`<div class="s-ref"><span class="code">${esc(refT(r.ref))}</span><span class="muted">${t("rule")} ${i+1}/${x.rules.length}</span></div><h2>${esc(rT(id,i))}</h2><p class="s-big">${esc(L(r.t))}</p>`));
  o.push(`<h2>${t("visual")}</h2><div class="vis">${VIS[x.visual]()}</div>`);o.push(`<h2>${esc(L(x.example.title))}</h2><p class="s-big">${esc(L(x.example.body))}</p>`);o.push(`<h2>${t("traps")}</h2><ul class="s-list">${L(x.traps).map(s=>`<li>${esc(s)}</li>`).join("")}</ul>`);
  x.qs.filter(q=>q.src==="teacher"||q.src==="mock"||q.src==="review").slice(0,3).forEach(q=>o.push({q}));return o}
 function present(id){PR={id,i:0,s:slidesOf(id),a:null};drawPR()}
 function drawPR(){let d=$("#pres");if(!PR){d&&d.remove();document.body.style.overflow="";return}if(!d){d=document.createElement("div");d.id="pres";d.className="pres";document.body.appendChild(d)}document.body.style.overflow="hidden";const s=PR.s[PR.i],n=PR.s.length;
- let h=s;if(s.q){const q=s.q,op=q.type==="tf"?[t("true"),t("false")]:L(q.o);h=`<div class="s-ref"><span class="code">${t("sl_check")}</span><span class="muted">${esc(q.ref)}</span></div><p class="s-big"><b>${esc(L(q.q))}</b></p><div class="opts">${op.map((o,j)=>`<button class="opt ${PR.a!=null?(j===q.a?"right":j===PR.a?"wrong":""):""}" data-a="prAns" data-v="${j}" ${PR.a!=null?"disabled":""}><span class="l">${"ABCD"[j]}</span><span>${esc(o)}</span></button>`).join("")}</div>${PR.a!=null?`<div class="fb ok"><p>${esc(L(q.why))}</p></div>`:""}`}
+ let h=s;if(s.q){const q=s.q,op=q.type==="tf"?[t("true"),t("false")]:L(q.o);h=`<div class="s-ref"><span class="code">${t("sl_check")}</span><span class="muted">${esc(refT(q.ref))}</span></div><p class="s-big"><b>${esc(L(q.q))}</b></p><div class="opts">${op.map((o,j)=>`<button class="opt ${PR.a!=null?(j===q.a?"right":j===PR.a?"wrong":""):""}" data-a="prAns" data-v="${j}" ${PR.a!=null?"disabled":""}><span class="l">${"ABCD"[j]}</span><span>${esc(o)}</span></button>`).join("")}</div>${PR.a!=null?`<div class="fb ok"><p>${esc(L(q.why))}</p></div>`:""}`}
  d.innerHTML=`<div class="ptop"><b>${esc(tpFull(PR.id))}</b><span>${PR.i+1} / ${n}</span><button class="iconbtn" data-a="prClose" aria-label="${t("close")}">✕</button></div><div class="pbody"><div class="pslide">${h}</div></div><div class="pnav"><button class="btn ghost" data-a="prGo" data-v="-1" ${PR.i?"":"disabled"}><span class="flip">←</span> ${t("prev")}</button><div class="bar"><i style="width:${(PR.i+1)/n*100}%"></i></div><button class="btn" data-a="prGo" data-v="1">${PR.i<n-1?t("next"):t("done")} ${arrow}</button></div>`;$$(".calc").forEach(calcUpdate)}
 
 /* ---- question block used in practice, test, review and the session room ---- */
 function qView(q,opt){const lg=S.qmode==="exam"?"en":S.lang,alt=S.qmode==="exam"?S.lang:"en",show=opt.tr,opts=q.type==="tf"?[tLang("true",lg),tLang("false",lg)]:q.o[lg],ui=q.type==="tf"?[tLang("true",alt),tLang("false",alt)]:q.o[alt];
  return `<div class="q"><div class="chips"><span class="chip ro src-${q.src}">${t("src_"+q.src)}</span><span class="chip ro">${t("tag_"+q.tag)}</span></div><p class="qt" dir="${lg==="ar"?"rtl":"ltr"}" lang="${lg}">${esc(q.q[lg])}</p>
  ${lg!==alt?`<button class="linkbtn" data-a="tr">${ic("globe","tiny")} ${show?t("hide_tr"):t(S.qmode==="exam"?"show_tr":"show_en")}</button>${show?`<p class="qalt" dir="${alt==="ar"?"rtl":"ltr"}" lang="${alt}">${esc(q.q[alt])}</p>`:""}`:""}
- <div class="opts">${opts.map((o,j)=>{const c=opt.shown?(j===q.a?"right":j===opt.sel?"wrong":""):opt.sel===j?"sel":"";return `<button class="opt ${c}" aria-pressed="${opt.sel===j}" data-a="${opt.act||"pick"}" data-v="${j}" ${opt.shown||opt.ro?"disabled":""}><span class="l">${"ABCD"[j]}</span><span dir="${lg==="ar"?"rtl":"ltr"}">${esc(o)}${show&&lg!==alt?`<em class="oalt" dir="${alt==="ar"?"rtl":"ltr"}">${esc(ui[j])}</em>`:""}</span>${opt.shown&&j===q.a?ic("check","tiny"):""}</button>`}).join("")}</div></div>`}
+ <div class="opts">${opts.map((o,j)=>{const c=opt.shown?(j===q.a?"right":j===opt.sel?"wrong":""):opt.sel===j?"sel":"";return `<button class="opt ${c}" aria-pressed="${opt.sel===j}" data-a="${opt.act||"pick"}" data-v="${j}" ${opt.shown||opt.ro?"disabled":""}><span class="l">${"ABCD"[j]}</span><span lang="${lg}" dir="${lg==="ar"?"rtl":"ltr"}">${esc(o)}${show&&lg!==alt?`<em class="oalt" lang="${alt}" dir="${alt==="ar"?"rtl":"ltr"}">${esc(ui[j])}</em>`:""}</span>${opt.shown&&j===q.a?ic("check","tiny"):""}</button>`}).join("")}</div></div>`}
 
 /* ---- PDF report ---- */
 function repAnalysis(r){const by={},cal={ss:0,sw:0,us:0,uw:0},wk={};r.answers.forEach(a=>{const q=QB[a.q],c=a.a===q.a;by[q.tag]=by[q.tag]||{n:0,c:0};by[q.tag].n++;if(c)by[q.tag].c++;cal[(a.conf==="u"?"u":"s")+(c?"s":"w")]++;if(!c)wk[q.rule]=1});return{by,cal,weak:Object.keys(wk).map(Number),strong:[...new Set(r.answers.filter(a=>a.a===QB[a.q].a).map(a=>QB[a.q].rule))].filter(i=>!wk[i])}}
@@ -1760,9 +1884,9 @@ function paper(r){const tp=byId[r.tp],A=repAnalysis(r),pass=r.pc>=PASS,wrong=r.a
  <div class="pscore"><div class="pbig ${pass?"pass":"fail"}"><b>${r.pc}%</b><span>${r.ok}/${r.n}</span></div><div><p class="pst ${pass?"pass":"fail"}">${pass?t("rep_pass"):t("rep_fail",{p:PASS})}</p><p>${t("attempt")}: <b>${r.attempt}</b> · ${t("rep_testtime")}: <b>${fclock(r.secs)}</b> · ${t("rep_topictime")}: <b>${fmin(r.time.tot)}</b></p><p class="small">${["learn","cards","practice","test","review"].filter(k=>r.time.act[k]).map(k=>t("step_"+k)+": "+fmin(r.time.act[k])).join(" · ")}</p></div></div>
  <h4>${t("rep_prep")}</h4><table class="ptbl"><tr><th>${t("step_learn")}</th><th>${t("step_cards")}</th><th>${t("step_practice")}</th></tr><tr><td>${t("understood",{n:r.rules,m:r.rulesN})}</td><td>${r.cards}/${r.cardsN} ${t("known")}</td><td>${r.prOk}/${r.prN} ${t("correct_l")} (${pct(r.prOk,r.prN)}%)</td></tr></table>
  <div class="pcols"><div><h4>${t("rep_skills")}</h4><table class="ptbl">${Object.keys(A.by).map(k=>`<tr><td>${t("tag_"+k)}</td><td class="num">${A.by[k].c}/${A.by[k].n}</td><td class="barc"><span style="width:${pct(A.by[k].c,A.by[k].n)}%"></span></td></tr>`).join("")}</table></div><div><h4>${t("rep_conf")}</h4><table class="ptbl">${["ss","sw","us","uw"].map(k=>`<tr><td>${t("cal_"+k)}</td><td class="num ${k==="sw"?"warnc":""}">${A.cal[k]}</td></tr>`).join("")}</table></div></div>
- <div class="pcols"><div><h4>${t("strengths")}</h4><ul>${A.strong.slice(0,4).map(i=>`<li><b>${esc(tp.rules[i].ref)}</b> · ${esc(cut(L(tp.rules[i].t),110))}</li>`).join("")||"<li>–</li>"}</ul></div><div><h4>${t("weaknesses")}</h4><ul>${A.weak.map(i=>`<li><b>${esc(tp.rules[i].ref)}</b> · ${esc(cut(L(tp.rules[i].t),110))}</li>`).join("")||`<li>${t("none_weak")}</li>`}</ul></div></div>
+ <div class="pcols"><div><h4>${t("strengths")}</h4><ul>${A.strong.slice(0,4).map(i=>`<li><b>${esc(refT(tp.rules[i].ref))}</b> · ${esc(rT(tp.id,i))}</li>`).join("")||"<li>–</li>"}</ul></div><div><h4>${t("weaknesses")}</h4><ul>${A.weak.map(i=>`<li><b>${esc(refT(tp.rules[i].ref))}</b> · ${esc(rT(tp.id,i))}</li>`).join("")||`<li>${t("none_weak")}</li>`}</ul></div></div>
  ${wrong.length>2?`<div class="html2pdf__page-break"></div>`:""}<h4>${t("rep_mistakes")} (${wrong.length})</h4>${wrong.length?`<ol class="pmis">${wrong.map(a=>{const q=QB[a.q],o=q.type==="tf"?[t("true"),t("false")]:L(q.o);return `<li><p>${esc(L(q.q))}</p><p class="small">${t("your_ans")}: <b>${a.a>=0?"ABCD"[a.a]+") "+esc(o[a.a]):t("no_answer")}</b> · ${t("correct_ans")}: <b>${"ABCD"[q.a]}) ${esc(o[q.a])}</b></p><p class="small muted">${esc(L(q.why))} <b>[${esc(q.ref.replace(/ · Mock.*/,""))}]</b></p></li>`}).join("")}</ol>`:`<p>${t("no_mistakes")}</p>`}
- <h4>${t("recommend")}</h4><p>${pass?(A.weak.length?t("rec_pass_weak"):t("rec_pass")):t("rec_fail")}</p><div class="psign"><div><span>${t("teacher_comment")}</span><div class="pline">${esc(L(r.cm))}</div></div><div><span>${t("teacher_sign")}</span><div class="pline">${r.rv?esc(staff(r.by||g.lec).name):""}</div></div></div><footer class="pf">${t("rep_foot")}</footer></article>`}
+ <h4>${t("recommend")}</h4><p>${pass?(A.weak.length?t("rec_pass_weak"):t("rec_pass")):t("rec_fail")}</p><div class="psign"><div><span>${t("teacher_comment")}</span><div class="pline">${esc(L(r.cm))}</div></div><div><span>${t("teacher_sign")}</span><div class="pline">${r.rv?esc(staff(r.by||g.lec).name):""}</div></div></div><footer class="pf">${t("rep_foot")} ${t("demo_note")}</footer></article>`}
 const addScript=src=>new Promise((ok,no)=>{const s=document.createElement("script");s.src=src;s.onload=ok;s.onerror=no;document.head.appendChild(s)});
 async function pdf(name){const el=$("#paper");toast(t("pdf_making"));try{if(!window.html2pdf)await addScript("../assets/html2pdf.bundle.min.js").catch(()=>addScript("https://cdn.jsdelivr.net/npm/html2pdf.js@0.10.1/dist/html2pdf.bundle.min.js"));
  await html2pdf().set({margin:[8,8,10,8],filename:name.replace(/[^\w.-]+/g,"_")+".pdf",image:{type:"jpeg",quality:.95},html2canvas:{scale:2,backgroundColor:"#ffffff",windowWidth:900},jsPDF:{unit:"mm",format:"a4"},pagebreak:{mode:["css","legacy"],avoid:["li","tr",".pscore",".psign","h4"]}}).from(el).save()}catch(e){toast(t("pdf_fallback"));setTimeout(()=>print(),400)}}
@@ -1774,14 +1898,13 @@ function bars(rows,o){o=o||{};const mx=Math.max(o.goal||0,...rows.map(r=>r.v),1)
 const hbar=(l,p,x,c)=>`<div class="hb"><span class="hl">${l}</span>${bar(p||0,c)}<span class="hv">${p==null?"–":p+"%"}</span>${x?`<span class="muted small hs">${x}</span>`:""}</div>`;
 const lesTitle=l=>`${t("lesson")} ${l.i} · ${esc(tpFull(l.tp))}`;
 const bkSt=b=>b.st==="booked"&&bEnd(b)<Date.now()?"wait":b.st;
-const stChip=(k,c)=>`<span class="status ${c}">${t(k)}</span>`,bkChip=b=>{const s=bkSt(b);return stChip("bk_"+s,{booked:"prog",wait:"new",done:"done",cancelled:"new",noshow:"fail"}[s])};
+const stChip=(k,c)=>`<span class="status ${c}">${t(k)}</span>`,bkChip=b=>{const s=bkSt(b);return stChip("bk_"+s+(s==="booked"&&APP!=="student"?"2":""),{booked:"prog",wait:"new",done:"done",cancelled:"new",noshow:"fail"}[s])};
 const thread=q=>`<div class="thread"><div class="msg"><b>${esc(stu(q.s).name)}</b><p>${esc(L(q.q))}</p><span class="muted small">${ago(q.ts)}</span></div>${q.rep.map(r=>`<div class="msg rep"><b>${esc(who(r.by))}</b><p>${esc(L(r.tx))}</p><span class="muted small">${ago(r.ts)}</span></div>`).join("")}</div>`;
 const embed=u=>{const m=String(u).match(/(?:youtu\.be\/|v=|embed\/|live\/|shorts\/)([\w-]{11})/);return m?`<div class="yt"><iframe src="https://www.youtube-nocookie.com/embed/${m[1]}" title="${t("video_t")}" allowfullscreen loading="lazy"></iframe></div>`:`<a class="btn" href="${esc(/^https?:/.test(u)?u:"#")}" target="_blank" rel="noopener">${ic("play")} ${t("watch")}</a>`};
 
-const moreView=()=>`<div class="list">${NAV().filter(n=>n.h||NAV().filter(x=>!x.h).indexOf(n)>3).map(n=>`<a class="card mrow" href="#/${n.r}">${ic(n.i,"big")}<b>${t(n.k)}</b>${badge(n.b)}${arrow}</a>`).join("")}<button class="card mrow" data-a="logout">${ic("out","big")}<b>${t("logout")}</b></button></div>`;
 /* ---- actions and rendering shared by all apps ---- */
 const reQuick=f=>{f();save(true);const m=$(".modal .chips");render();if(m)quick()};
-const ACT={lang:b=>reQuick(()=>S.lang=b.dataset.v),theme:b=>reQuick(()=>S.theme=b.dataset.v),fs:b=>reQuick(()=>S.fs=+b.dataset.v),quick:()=>quick(),bell:()=>bell(),closeM:()=>{closeModal();render()},pw:()=>{const i=$("#lp");i.type=i.type==="password"?"text":"password"},
+const ACT={lang:b=>reQuick(()=>setL(b.dataset.v)),howOk:()=>{S.how=0;save(true);render()},theme:b=>reQuick(()=>S.theme=b.dataset.v),fs:b=>reQuick(()=>S.fs=+b.dataset.v),quick:()=>quick(),bell:()=>bell(),closeM:()=>{closeModal();render()},pw:()=>{const i=$("#lp");i.type=i.type==="password"?"text":"password"},
  fill:b=>{const a=ACCOUNTS()[+b.dataset.v];$("#lu").value=a.name;$("#lp").value=a.pass;$("#lf").requestSubmit()},logout:()=>{S.logged=false;save(true);location.hash="#/home";render()},
  present:b=>present(b.dataset.v),prClose:()=>{PR=null;drawPR()},prGo:b=>{const n=PR.i+(+b.dataset.v);if(n>=PR.s.length)PR=null;else if(n>=0){PR.i=n;PR.a=null}drawPR()},prAns:b=>{PR.a=+b.dataset.v;drawPR()},
  pdf:b=>pdf(b.dataset.v),print:()=>print(),gh:b=>{VS.g[+b.dataset.v]=!VS.g[+b.dataset.v];$$(".gchk").forEach(e=>e.outerHTML=gharChecker())},soon:()=>toast(t("demo_only")),
@@ -1793,16 +1916,18 @@ document.addEventListener("submit",e=>{e.preventDefault();if(e.target.id==="lf")
 document.addEventListener("keydown",e=>{if(e.key==="Escape"){if(PR){PR=null;drawPR()}closeModal()}if(PR&&(e.key==="ArrowRight"||e.key==="ArrowLeft"))ACT.prGo({dataset:{v:(e.key==="ArrowRight")===(S.lang!=="ar")?1:-1}});if(!PR&&/^[1-4]$/.test(e.key)&&!/INPUT|TEXTAREA|SELECT/.test(document.activeElement.tagName)){const o=$$(".opt:not([disabled])")[+e.key-1];if(o)o.click()}});
 addEventListener("hashchange",()=>{closeModal();render();scrollTo(0,0)});
 let lastUn=0;
-function render(){applyPrefs();const app=$("#app");if(!S.logged){app.innerHTML=vLogin();return}const y=scrollY,o=APP!=="student"&&route()[0]==="more"?{title:t("nav_more"),body:moreView()}:VIEW(route());app.innerHTML=shell(o);document.title=(o.title||t("app_"+APP))+" · "+brand();$$(".calc").forEach(calcUpdate);$$(".tbl.resp").forEach(b=>{const h=[...b.rows[0].cells].map(x=>x.textContent);[...b.rows].slice(1).forEach(r=>[...r.cells].forEach((c,i)=>{if(i&&h[i]&&!c.children.length&&c.textContent)c.dataset.l=h[i]}))});scrollTo(0,y);if(typeof after==="function")after();lastUn=unread()}
+function render(){applyPrefs();const app=$("#app");if(!S.logged){app.innerHTML=vLogin();return}const y=scrollY,o=VIEW(route());app.innerHTML=shell(o);document.title=(o.title||t("app_"+APP))+" · "+brand();$$(".calc").forEach(calcUpdate);$$(".tbl.resp").forEach(b=>{const h=[...b.rows[0].cells].map(x=>x.textContent);[...b.rows].slice(1).forEach(r=>[...r.cells].forEach((c,i)=>{if(i&&h[i]&&(!c.children.length||c.children.length===1&&c.querySelector(".status"))&&c.textContent)c.dataset.l=h[i]}))});scrollTo(0,y);if(typeof after==="function")after();lastUn=unread()}
 /* another app changed the shared data: refresh this one */
 addEventListener("storage",e=>{if(e.key===DBK){const u=lastUn;dbLoad();if(!S.logged){render();return}const n=unread(),f=document.activeElement;if(n>u){const x=myNotes()[0];toast(noteText(x))}if((f&&/INPUT|TEXTAREA|SELECT/.test(f.tagName))||$(".modal")||PR){lastUn=n;return}render()}else if(e.key===KEY&&APP==="student"&&e.newValue){S=Object.assign(fresh(),JSON.parse(e.newValue));render()}});
 setInterval(()=>{if(S&&S.logged&&!$(".modal")&&!PR&&!/INPUT|TEXTAREA|SELECT/.test((document.activeElement||{}).tagName)&&["home","sessions","support"].includes(route()[0]))render()},6e4);
-function boot(def){S=APP==="student"?null:Object.assign({lang:"uz",theme:"light",fs:1,qmode:"exam",logged:false,uid:null},lsGet(KEY)||{});if(!S)S=fresh();dbLoad();if(APP==="student")S=Object.assign(fresh(),lsGet(SKEY)||{});const q=new URLSearchParams(location.search);if(LANGS.includes(q.get("lang")))S.lang=q.get("lang");if(q.get("demo")){const a=ACCOUNTS()[+q.get("demo")-1];if(a){S.logged=true;S.uid=a.id;save(true)}}render()}
+new MutationObserver(ms=>{if(S&&S.lang==="uz"&&S.cyr)ms.forEach(m=>m.type==="characterData"?cyrDom(m.target):m.addedNodes.forEach(cyrDom))}).observe(document.documentElement,{childList:true,subtree:true,characterData:true});
+function boot(def){S=APP==="student"?null:Object.assign({lang:"uz",theme:"light",fs:1,qmode:"exam",logged:false,uid:null},lsGet(KEY)||{});if(!S)S=fresh();dbLoad();if(APP==="student")S=Object.assign(fresh(),lsGet(SKEY)||{});const q=new URLSearchParams(location.search);if(LANGS.concat("uzc").includes(q.get("lang")))setL(q.get("lang"));if(q.get("demo")){const a=ACCOUNTS()[+q.get("demo")-1];if(a){S.logged=true;S.uid=a.id;save(true)}}render()}
 
 /* ===== administrator app ===== */
 const ME=()=>"admin",ACCOUNTS=()=>[{id:"admin",name:"Sherzod Aminov",pass:"Admin25",label:t("role_admin")}],meName=()=>"Sherzod Aminov";
 const late=()=>DB.pay.filter(p=>p.st==="late"||(p.st==="due"&&p.due<dkey()));
-const NAV=()=>[{r:"home",i:"chart",k:"nav_over"},{r:"groups",i:"users",k:"nav_groups",on:["groups","group"]},{r:"people",i:"teach",k:"nav_people"},{r:"payments",i:"card",k:"nav_pay",b:late().length},{r:"support",i:"video",k:"nav_supq"},{r:"content",i:"book",k:"nav_content"},{r:"report",i:"file",k:"nav_month"},{r:"settings",i:"gear",k:"nav_settings",h:1}];
+const NAV=()=>[{r:"home",i:"home",k:"nav_over"},{r:"groups",i:"teach",k:"nav_groups",on:["groups","group"]},{r:"people",i:"users",k:"nav_people",on:["people","support"]},{r:"payments",i:"card",k:"nav_pay",b:late().length},{r:"report",i:"file",k:"nav_rep",on:["report","content"]}];
+const SB1=[["people","nav_people"],["support","nav_supq"]],SB2=[["report","nav_month"],["content","nav_content"]];
 const doneRate=ss=>{const a=ss.flatMap(s=>given(s.g).map(tp=>DB.prog[s.id]&&DB.prog[s.id].st[tp].s==="d"));return pct(a.filter(Boolean).length,a.length)},passRate=ss=>{const ids=ss.map(s=>s.id),r=DB.reports.filter(x=>ids.includes(x.s));return pct(r.filter(x=>x.pc>=PASS).length,r.length)},attG=ss=>avgOf(ss.map(s=>attPct(s.id)).filter(x=>x!=null)),recvd=()=>DB.pay.filter(p=>p.st==="paid").reduce((a,p)=>a+p.amt,0),mln=v=>(v/1e6).toFixed(v<1e7?1:0).replace(".0","").replace(".",S.lang==="en"||S.lang==="ar"?".":",")+" "+t("mln");
 const supUse=()=>{const A=DB.staff.filter(s=>s.role==="assistant");let free=0,bk=0;A.forEach(a=>{for(let i=0;i<7;i++){const k=dkey(i);free+=freeSlots(a.id,k).length;bk+=DB.bookings.filter(b=>b.a===a.id&&b.date===k&&b.st==="booked").length}});return{free,bk,p:pct(bk,free+bk)}};
 const months=()=>{const n=new Date();return DB.hist.map(h=>{const d=new Date(n.getFullYear(),n.getMonth()+h.m,1);return{l:fdate(d,{month:"short"}),v:h.v}}).concat([{l:fdate(n,{month:"short"}),v:recvd(),on:1}])};
@@ -1810,9 +1935,9 @@ const rating=a=>{const r=DB.bookings.filter(b=>b.a===a&&b.rate).map(b=>b.rate);r
 function gRow(g){const ss=inG(g.id),n=nextLesson(g.id);return `<tr><td><a href="#/group/${g.id}"><b>${esc(g.name)}</b></a><br><span class="muted small">${esc(L(course(g.course).name))}</span></td><td>${esc(staff(g.lec).name)}<br><span class="muted small">+ ${esc(staff(g.ast).name)}</span></td><td>${ss.length}/${g.cap}</td><td>${ss.length&&given(g.id).length?doneRate(ss)+"%":"–"}</td><td>${attG(ss)??"–"}${attG(ss)!=null?"%":""}</td><td>${n?rel(n.date)+", "+n.time:"–"}</td></tr>`}
 const gTable=()=>`<div class="scroll"><table class="tbl resp"><tr><th>${t("group")}</th><th>${t("lecturer")} + ${t("assistant")}</th><th>${t("k_students")}</th><th>${t("k_hw")}</th><th>${t("attendance")}</th><th>${t("next_lesson")}</th></tr>${DB.groups.map(gRow).join("")}</table></div>`;
 function vOver(){const ss=DB.students,rk=ss.map(s=>({s,r:studentRisk(s)})).filter(x=>x.r.reduce((a,b)=>a+b.w,0)>=4),su=supUse(),lt=late(),ev=DB.notes.filter(n=>n.to!=="g1"||n.k==="n_ann").slice().sort((a,b)=>b.ts-a.ts).slice(0,7);
- return `<div class="hello"><p class="muted">${dLong(dkey())}</p><h2>${t("over_t")}</h2></div><section class="tiles">${kpi(ss.length,t("k_active"),t("in_groups",{n:DB.groups.length}))}${kpi(doneRate(ss)+"%",t("k_hw"))}${kpi(passRate(ss)+"%",t("k_pass"),t("pass_mark",{p:PASS}))}${kpi(attG(ss)+"%",t("attendance"))}${kpi(su.p+"%",t("k_sup"),t("sup_x",{b:su.bk,n:su.bk+su.free}))}</section>
- <div class="cols"><div><section class="card"><h3>${t("rev_t")}</h3><p class="muted small">${t("rev_p")}</p>${bars(months(),{label:t("rev_t"),f:som,s:v=>Math.round(v/1e6)})}</section></div>
- <div><section class="card"><h3>${t("todo")}</h3>${lt.length?`<a class="srow" href="#/payments">${ic("card","big")}<span class="grow"><b>${t("late_n",{n:lt.length})}</b><span class="muted small">${som(lt.reduce((a,p)=>a+p.amt,0))}</span></span>${arrow}</a>`:""}<a class="srow" href="#/people">${ic("warn","big")}<span class="grow"><b>${t("risk_n",{n:rk.length})}</b><span class="muted small">${rk.slice(0,3).map(x=>esc(x.s.name.split(" ")[0])).join(", ")}</span></span>${arrow}</a></section><section class="card"><h3>${t("activity")}</h3>${ev.map(n=>`<div class="ev"><span>${esc(noteText(n))}</span><span class="muted small">${ago(n.ts)}</span></div>`).join("")}</section></div></div><section class="card"><h3>${t("nav_groups")}</h3>${gTable()}</section>`}
+ return `<div class="hello"><p class="muted">${dLong(dkey())}</p><h2>${t("over_t")}</h2></div>${howTop()}<section class="tiles t4">${kpi(ss.length,t("k_active"),t("in_groups",{n:DB.groups.length}))}${kpi(doneRate(ss)+"%",t("k_hw"))}${kpi(passRate(ss)+"%",t("k_pass"),t("pass_mark",{p:PASS}))}${kpi(attG(ss)+"%",t("attendance"))}</section>
+ <div class="cols"><div><section class="card lead1"><h3>${t("todo")}</h3>${lt.length?`<a class="srow" href="#/payments">${ic("card","big")}<span class="grow"><b>${t("late_n",{n:lt.length})}</b><span class="muted small">${som(lt.reduce((a,p)=>a+p.amt,0))}</span></span>${arrow}</a>`:""}<a class="srow" href="#/people">${ic("warn","big")}<span class="grow"><b>${t("risk_n",{n:rk.length})}</b><span class="muted small">${rk.slice(0,3).map(x=>esc(x.s.name)).join(", ")}</span></span>${arrow}</a><a class="srow" href="#/support">${ic("video","big")}<span class="grow"><b>${t("k_sup")}: ${su.p}%</b><span class="muted small">${t("sup_x",{b:su.bk,n:su.bk+su.free})}</span></span>${arrow}</a></section><section class="card"><h3>${t("rev_t")}</h3><p class="muted small">${t("rev_p")}</p>${bars(months(),{label:t("rev_t"),f:som,s:v=>Math.round(v/1e6)})}</section></div>
+ <div><section class="card"><h3>${t("activity")}</h3>${ev.map(n=>`<div class="ev"><span>${esc(noteText(n))}</span><span class="muted small">${ago(n.ts)}</span></div>`).join("")}</section></div></div>`}
 const opt=(l,v,f)=>l.map(x=>`<option value="${x.id}" ${x.id===v?"selected":""}>${esc(f?f(x):x.name)}</option>`).join(""),byRole=r=>DB.staff.filter(s=>s.role===r);
 function vGroupsA(){return `<div class="row spread phead"><h2>${t("nav_groups")}</h2><button class="btn" data-a="newG">${ic("plus")} ${t("new_group")}</button></div><section class="card">${gTable()}</section>`}
 function vGroupA(id){const g=grp(id);if(!g)return vGroupsA();const ss=inG(id);return `<div class="phead"><h2>${esc(g.name)}</h2><p class="muted">${esc(L(course(g.course).name))}</p></div><div class="cols"><section class="card"><h3>${t("team")}</h3><label>${t("lecturer")}<select data-c="setT" data-g="${id}" data-k="lec">${opt(byRole("lecturer"),g.lec)}</select></label><label>${t("assistant")}<select data-c="setT" data-g="${id}" data-k="ast">${opt(byRole("assistant"),g.ast)}</select></label><p class="muted small">${t("team_p")}</p></section><form class="card" data-f="addS" data-g="${id}"><h3>${t("add_student")}</h3><label>${t("full_name")}<input name="n" required></label><label>${t("phone")}<input name="p" inputmode="tel" placeholder="+998 90 123-45-67" required></label><label class="ck"><input type="checkbox" name="d"> ${t("disc")}</label><button class="btn" ${ss.length>=g.cap?"disabled":""}>${t("add")}</button></form></div>
@@ -1830,14 +1955,14 @@ function vSup(){const su=supUse(),bk=DB.bookings,dn=bk.filter(b=>b.st==="done"),
  <div class="cols"><section class="card"><h3>${t("top_topics")}</h3><p class="muted small">${t("top_topics_p")}</p>${Object.entries(by).sort((a,b)=>b[1]-a[1]).map(([k,n])=>`<div class="hb"><span class="hl">${tpCode(k)}</span>${bar(n/mx*100)}<span class="hv">${n}</span></div>`).join("")}</section><section class="card"><h3>${t("by_ast")}</h3>${byRole("assistant").map(a=>{const m=bk.filter(b=>b.a===a.id);return `<div class="srow">${av(a.name)}<span class="grow"><b>${esc(a.name)}</b><span class="muted small">${t("k_done")}: ${m.filter(b=>b.st==="done").length} · ${t("k_upcoming")}: ${m.filter(b=>b.st==="booked").length} · ★ ${rating(a.id)}</span></span></div>`}).join("")}</section></div>
  <section class="card"><h3>${t("all_s")}</h3><div class="scroll"><table class="tbl resp"><tr><th>${t("date")}</th><th>${t("student")}</th><th>${t("assistant")}</th><th>${t("topic")}</th><th>${t("status")}</th></tr>${bk.slice().sort((a,b)=>bTs(b)-bTs(a)).map(b=>`<tr><td class="nw">${dShort(b.date)}, ${b.time}</td><td>${esc(stu(b.s).name)}</td><td>${esc(staff(b.a).name)}</td><td>${tpCode(b.tp)} · ${b.dur} ${t("min")}</td><td>${bkChip(b)}</td></tr>`).join("")}</table></div></section>`}
 const SYL=[["A",7,3,3],["B-1",15,10,2],["B-2",5,1,0],["B-3",7,4,0],["B-4",11,5,0],["B-5",9,8,0],["B-6",5,4,0],["B-7",10,6,0],["B-8",5,2,0],["B-9",4,4,0],["C",7,7,0],["D",10,4,0],["E",5,2,0]];
-function vContent(){const nq=T.reduce((a,x)=>a+x.qs.length,0),nc=T.reduce((a,x)=>a+x.cards.length,0),nr=T.reduce((a,x)=>a+x.rules.length,0),hard=Object.values(DB.reports.flatMap(r=>r.answers).reduce((g,a)=>{const z=g[a.q]=g[a.q]||{q:a.q,n:0,w:0};z.n++;if(a.a!==QB[a.q].a)z.w++;return g},{})).filter(x=>x.n>=5).sort((a,b)=>b.w/b.n-a.w/a.n).slice(0,4);return `<div class="phead"><h2>${t("nav_content")}</h2><p class="muted">${t("content_p")}</p></div><section class="tiles">${kpi(`${T.length} / 60`,t("topics_ready"))}${kpi(nr,t("key_rules"))}${kpi(nc,t("step_cards"))}${kpi(nq,t("questions_n"))}</section><div class="cols"><section class="card"><h3>${t("syl_t")}</h3><p class="muted small">${t("syl_p")}</p><table class="tbl"><tr><th>${t("part")}</th><th>${t("weight")}</th><th>${t("ready")}</th><th></th></tr>${SYL.map(([p,w,n,r])=>`<tr><td><b>${p}</b></td><td>${w}%</td><td>${r}/${n}</td><td class="w40">${bar(r/n*100)}</td></tr>`).join("")}</table></section><div><section class="card"><h3>${t("ready_t")}</h3>${T.map(x=>`<div class="rkrow"><span class="grow"><b>${esc(tpFull(x.id))}</b><br><span class="muted small">${x.rules.length} · ${x.cards.length} · ${x.qs.length} ${t("rcq")}</span></span><button class="btn sm ghost" data-a="present" data-v="${x.id}">${t("view")}</button></div>`).join("")}</section><section class="card"><h3>${t("hard_q")}</h3><p class="muted small">${t("hard_q_p")}</p>${hard.map(h=>`<div class="wk"><div class="row spread"><span class="code">${tpCode(QB[h.q].tp)}</span><b class="badc">${t("x_wrong",{w:h.w,n:h.n})}</b></div><p class="small">${esc(L(QB[h.q].q))}</p></div>`).join("")}</section></div></div>`}
+function vContent(){const nq=T.reduce((a,x)=>a+x.qs.length,0),nc=T.reduce((a,x)=>a+x.cards.length,0),nr=T.reduce((a,x)=>a+x.rules.length,0),hard=Object.values(DB.reports.flatMap(r=>r.answers).reduce((g,a)=>{const z=g[a.q]=g[a.q]||{q:a.q,n:0,w:0};z.n++;if(a.a!==QB[a.q].a)z.w++;return g},{})).filter(x=>x.n>=5).sort((a,b)=>b.w/b.n-a.w/a.n).slice(0,4);return `<div class="phead"><h2>${t("nav_content")}</h2><p class="muted">${t("content_p")}</p></div><section class="tiles">${kpi(`${T.length} / 60`,t("topics_ready"))}${kpi(nr,t("key_rules"))}${kpi(nc,t("step_cards_n"))}${kpi(nq,t("questions_n"))}</section><div class="cols"><section class="card"><h3>${t("syl_t")}</h3><p class="muted small">${t("syl_p")}</p><table class="tbl"><tr><th>${t("part")}</th><th>${t("weight")}</th><th>${t("ready")}</th><th></th></tr>${SYL.map(([p,w,n,r])=>`<tr><td><b>${p}</b></td><td>${w}%</td><td>${r}/${n}</td><td class="w40">${bar(r/n*100)}</td></tr>`).join("")}</table></section><div><section class="card"><h3>${t("ready_t")}</h3>${T.map(x=>`<div class="rkrow"><span class="grow"><b>${esc(tpFull(x.id))}</b><br><span class="muted small">${x.rules.length} · ${x.cards.length} · ${x.qs.length} ${t("rcq")}</span></span><button class="btn sm ghost" data-a="present" data-v="${x.id}">${t("view")}</button></div>`).join("")}</section><section class="card"><h3>${t("hard_q")}</h3><p class="muted small">${t("hard_q_p")}</p>${hard.map(h=>`<div class="wk"><div class="row spread"><span class="code">${tpCode(QB[h.q].tp)}</span><b class="badc">${t("x_wrong",{w:h.w,n:h.n})}</b></div><p class="small">${esc(L(QB[h.q].q))}</p></div>`).join("")}</section></div></div>`}
 function vMonth(){const ss=DB.students,su=supUse(),lt=late(),gw=weakRules(DB.reports.flatMap(r=>r.answers)).filter(x=>x.n>=8).slice(0,3);return `<div class="row repbar noprint"><button class="btn" data-a="pdf" data-v="Report_${dkey()}">${ic("file")} ${t("dl_pdf")}</button><button class="btn ghost" data-a="print">${t("print")}</button></div><article class="paper" id="paper"><header class="ph"><div class="pl">${STAR}<div><b>${esc(brand())}</b><span>${t("month_t")}</span></div></div><div class="pr"><span>${fdate(Date.now(),{day:"numeric",month:"long",year:"numeric"})}</span><span>${t("demo_data")}</span></div></header>
  <h4>${t("m_learn")}</h4><table class="ptbl"><tr><th>${t("group")}</th><th>${t("lecturer")}</th><th>${t("assistant")}</th><th>${t("k_students")}</th><th>${t("k_hw")}</th><th>${t("k_pass")}</th><th>${t("attendance")}</th></tr>${DB.groups.map(g=>{const s=inG(g.id);return `<tr><td><b>${esc(g.name)}</b></td><td>${esc(staff(g.lec).name)}</td><td>${esc(staff(g.ast).name)}</td><td>${s.length}</td><td>${s.length&&given(g.id).length?doneRate(s)+"%":"–"}</td><td>${DB.reports.some(r=>stu(r.s).g===g.id)?passRate(s)+"%":"–"}</td><td>${attG(s)!=null?attG(s)+"%":"–"}</td></tr>`}).join("")}</table>
  <h4>${t("m_money")}</h4><table class="ptbl"><tr><td>${t("received")}</td><td><b>${som(recvd())}</b></td></tr><tr><td>${t("expected")}</td><td>${som(DB.pay.filter(p=>p.st!=="paid"&&!lt.includes(p)).reduce((a,p)=>a+p.amt,0))}</td></tr><tr><td>${t("pay_late")}</td><td>${som(lt.reduce((a,p)=>a+p.amt,0))} (${lt.length})</td></tr></table>
  <h4>${t("nav_supq")}</h4><table class="ptbl"><tr>${byRole("assistant").map(a=>`<th>${esc(a.name)}</th>`).join("")}</tr><tr>${byRole("assistant").map(a=>`<td>${t("k_done")}: ${DB.bookings.filter(b=>b.a===a.id&&b.st==="done").length} · ${t("k_rating")}: ${rating(a.id)}</td>`).join("")}</tr></table><p>${t("k_sup")}: <b>${su.p}%</b> (${t("sup_x",{b:su.bk,n:su.bk+su.free})})</p>
- <h4>${t("m_weak")}</h4><ul>${gw.map(x=>`<li><b>${esc(byId[x.tp].rules[x.r].ref)}</b> · ${esc(cut(L(byId[x.tp].rules[x.r].t),120))} (${t("x_wrong",{w:x.w,n:x.n})})</li>`).join("")}</ul><h4>${t("m_risk")}</h4><ul>${ss.map(s=>({s,r:studentRisk(s)})).filter(x=>x.r.reduce((a,b)=>a+b.w,0)>=5).slice(0,8).map(x=>`<li>${esc(x.s.name)} (${esc(grp(x.s.g).name)}): ${x.r.map(r=>t(r.k,r.v)).join(", ")}</li>`).join("")}</ul></article>`}
-const vSetA=()=>`<form class="card" data-f="setGo"><h3>${t("set_brand")}</h3><label>${t("brand_l")}<input name="brand" value="${esc(DB.set.brand)}" maxlength="40" required></label><p class="muted small">${t("brand_p")}</p><h3>${t("set_sup")}</h3><label>${t("set_quota")}<input name="quota" type="number" min="1" max="7" value="${DB.set.quota}"></label><label>${t("set_cancel")}<input name="cancelH" type="number" min="1" max="48" value="${DB.set.cancelH}"></label><button class="btn">${t("save")}</button></form><section class="card">${prefRows()}</section><section class="card"><h3>${t("reset")}</h3><p class="muted small">${t("reset_p")}</p><button class="btn ghost danger" data-a="reset">${t("reset")}</button></section>`;
-function VIEW(p){const m={home:()=>({body:vOver()}),groups:()=>({title:t("nav_groups"),body:vGroupsA()}),group:()=>({title:(grp(p[1])||{}).name,body:vGroupA(p[1]),back:"groups"}),people:()=>({title:t("nav_people"),body:vPeople()}),payments:()=>({title:t("nav_pay"),body:vPays()}),support:()=>({title:t("nav_supq"),body:vSup()}),content:()=>({title:t("nav_content"),body:vContent()}),report:()=>({title:t("nav_month"),body:vMonth()}),settings:()=>({title:t("nav_settings"),body:vSetA()})};return(m[p[0]]||m.home)()}
+ <h4>${t("m_weak")}</h4><ul>${gw.map(x=>`<li><b>${esc(refT(byId[x.tp].rules[x.r].ref))}</b> · ${esc(rT(x.tp,x.r))} (${t("x_wrong",{w:x.w,n:x.n})})</li>`).join("")}</ul><h4>${t("m_risk")}</h4><ul>${ss.map(s=>({s,r:studentRisk(s)})).filter(x=>x.r.reduce((a,b)=>a+b.w,0)>=5).slice(0,8).map(x=>`<li>${esc(x.s.name)} (${esc(grp(x.s.g).name)}): ${x.r.map(r=>t(r.k,r.v)).join(", ")}</li>`).join("")}</ul></article>`}
+const vSetA=()=>vProfile({sub:t("role_admin"),mid:`<form class="card" data-f="setGo"><h3>${t("set_brand")}</h3><label>${t("brand_l")}<input name="brand" value="${esc(DB.set.brand)}" maxlength="40" required></label><p class="muted small">${t("brand_p")}</p><h3>${t("set_sup")}</h3><label>${t("set_quota")}<input name="quota" type="number" min="1" max="7" value="${DB.set.quota}"></label><label>${t("set_cancel")}<input name="cancelH" type="number" min="1" max="48" value="${DB.set.cancelH}"></label><button class="btn">${t("save")}</button></form>`});
+function VIEW(p){const m={home:()=>({body:vOver()}),groups:()=>({title:t("nav_groups"),body:vGroupsA()}),group:()=>({title:(grp(p[1])||{}).name,body:vGroupA(p[1]),back:"groups"}),people:()=>({title:t("nav_people"),body:sub(SB1)+vPeople()}),payments:()=>({title:t("nav_pay"),body:vPays()}),support:()=>({title:t("nav_supq"),body:sub(SB1)+vSup()}),content:()=>({title:t("nav_content"),body:sub(SB2)+vContent()}),report:()=>({title:t("nav_month"),body:sub(SB2)+vMonth()}),settings:()=>({body:vSetA()}),profile:()=>({body:vSetA()})};return(m[p[0]]||m.home)()}
 Object.assign(ACT,{ptab:b=>{PF.tab=b.dataset.v;render()},yf:b=>{YF=b.dataset.v;render()},
  newG:()=>modal(`<form data-f="newGo"><h2>${t("new_group")}</h2><label>${t("group_name")}<input name="n" required value="CPSS-14"></label><label>${t("course")}<select name="c">${opt(DB.courses,"cpss",x=>L(x.name))}</select></label><div class="two"><label>${t("lecturer")}<select name="l">${opt(byRole("lecturer"),"L1")}</select></label><label>${t("assistant")}<select name="a">${opt(byRole("assistant"),"A2")}</select></label></div><fieldset><legend>${t("days_l")}</legend><div class="chips">${[1,2,3,4,5,6,0].map(d=>`<label class="chip ckb"><input type="checkbox" name="d" value="${d}" ${[2,4].includes(d)?"checked":""}>${S.lang==="uz"?UZD[d]:fday(addK("2026-12-27",d),{weekday:"short"})}</label>`).join("")}</div></fieldset><div class="two"><label>${t("time")}<input name="t" type="time" value="19:00" required></label><label>${t("start_d")}<input name="s" type="date" value="${dkey(7)}" min="${dkey()}" required></label></div><label>${t("cap")}<input name="cap" type="number" min="4" max="40" value="16"></label><p class="err" id="ge" role="alert"></p><div class="row end"><button type="button" class="btn ghost" data-a="closeM">${t("cancel")}</button><button class="btn">${t("create")}</button></div></form>`),
  newGo:f=>{const days=[...f.querySelectorAll("[name=d]:checked")].map(x=>+x.value),nm=f.n.value.trim();if(!days.length||DB.groups.some(g=>g.name===nm)){$("#ge").textContent=days.length?t("name_used"):t("pick_day");return}const id="g"+Date.now().toString(36),plan=["intro","riba","ss31","ss25","ss1","ss8","ss30","ss20"];let k=f.s.value;const ds=[];while(ds.length<plan.length){if(days.includes(dow(k)))ds.push(k);k=addK(k,1)}
